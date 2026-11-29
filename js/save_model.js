@@ -1,6 +1,6 @@
 import { walkingEdgeRefsOf } from './models/walking_access.js?v=10';
 import { cablewayEdgeIdsOf } from './models/cableway_access.js?v=3';
-import { footprintRingsFor } from './models/building_footprint.js?v=4';
+import { footprintRingsFor } from './models/building_footprint.js?v=8';
 
 export function citizenProductivity(citizen) {
   const base = 0.5 * (

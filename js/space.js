@@ -10,6 +10,20 @@ export const PROPELLANT_FAMILIES = Object.freeze({
   proton: Object.freeze(['udmh', 'n2o4']),
 });
 
+// Exact float32 propellant split constants from SOVIET64.exe (0x140314fda / 0x14031500b):
+// total rocket fuelCapacity splits into 0.333 fuel + 0.666 oxidizer.
+export const PROPELLANT_FUEL_RATIO = Math.fround(0.333);
+export const PROPELLANT_OXIDIZER_RATIO = Math.fround(0.666);
+
+export const MIR_STATION_PRESET_IDS = Object.freeze([
+  'rocket_proton_mir_core',
+  'rocket_proton_mir_kvant-1',
+  'rocket_proton_mir_kvant-2',
+  'rocket_proton_mir_kristall',
+  'rocket_proton_mir_spektr',
+  'rocket_proton_mir_priroda',
+]);
+
 export const SPACE_MATERIAL_KEYS = Object.freeze([
   'steel', 'aluminium', 'plastics', 'ecomponents', 'mcomponents',
   'eletronics', 'fabric', 'chemicals', 'explosives',
@@ -22,10 +36,92 @@ function positiveNumber(value) {
   return Number.isFinite(n) && n > 0 ? n : 0;
 }
 
+// Exact production recipes verified in SOVIET64.exe (0x14041a50d..0x14041ae05).
+// Space hardware INIs omit $COST_RESOURCE and derive manufacturing materials
+// and workdays from $MOVEMENT_EMPTY_WEIGHT (with flat fabric amounts).
+export function spaceHardwareProductionRecipe(item) {
+  if (!item) return {};
+  const explicit = item.costResources && typeof item.costResources === 'object'
+    ? Object.entries(item.costResources).filter(([, v]) => positiveNumber(v) > 0)
+    : [];
+  if (explicit.length > 0) return Object.fromEntries(explicit);
+  // Commercial border payloads ($SPACE_CARGO_EAST / $SPACE_CARGO_WEST) are
+  // picked up at customs rather than manufactured in the Republic.
+  if (item.spaceRole === 'spacecraft' && (item.spaceCargo === 'east' || item.spaceCargo === 'west')) {
+    return {};
+  }
+  const w = Math.fround(positiveNumber(item.emptyWeight));
+  if (!w) return {};
+  if (item.spaceRole === 'rocket') {
+    return { workers: Math.fround(55 * w) };
+  }
+  if (item.spaceRole === 'rocket-part') {
+    return {
+      workers: Math.fround(55 * w),
+      steel: Math.fround(0.15 * w),
+      aluminium: Math.fround(0.55 * w),
+      plastics: Math.fround(0.12 * w),
+      fabric: Math.fround(0.008),
+      mcomponents: Math.fround(0.1 * w),
+      ecomponents: Math.fround(0.05 * w),
+      eletronics: Math.fround(0.03 * w),
+    };
+  }
+  if (item.spaceRole === 'spacecraft') {
+    return {
+      workers: Math.fround(55 * w),
+      steel: Math.fround(0.1 * w),
+      aluminium: Math.fround(0.65 * w),
+      plastics: Math.fround(0.2 * w),
+      fabric: Math.fround(0.02),
+      mcomponents: Math.fround(0.2 * w),
+      ecomponents: Math.fround(0.2 * w),
+      eletronics: Math.fround(0.1 * w),
+    };
+  }
+  return {};
+}
+
+export function propellantsFromTotalFuel(totalFuel, spaceSize = null, propellantFamily = null) {
+  const f = Math.fround(positiveNumber(totalFuel));
+  if (!f) return {};
+  const isProton = spaceSize === 'big' || propellantFamily === 'proton';
+  if (isProton) {
+    return {
+      udmh: Math.fround(f * PROPELLANT_FUEL_RATIO),
+      n2o4: Math.fround(f * PROPELLANT_OXIDIZER_RATIO),
+    };
+  }
+  return {
+    kerosene: Math.fround(f * PROPELLANT_FUEL_RATIO),
+    lox: Math.fround(f * PROPELLANT_OXIDIZER_RATIO),
+  };
+}
+
+export function lookupSpaceHardware(hardwareById, ref) {
+  if (!hardwareById || !ref) return null;
+  if (hardwareById.has(ref)) return hardwareById.get(ref);
+  const lower = String(ref).toLowerCase();
+  if (hardwareById.has(lower)) return hardwareById.get(lower);
+  const stripped = String(ref).replace(/^dlc\d+_/i, '');
+  if (hardwareById.has(stripped)) return hardwareById.get(stripped);
+  const strippedLower = stripped.toLowerCase();
+  if (hardwareById.has(strippedLower)) return hardwareById.get(strippedLower);
+  for (const item of hardwareById.values()) {
+    if (!item?.id) continue;
+    const idLower = item.id.toLowerCase();
+    if (idLower === lower || idLower === strippedLower) return item;
+    if (item.dlc && `${item.dlc}_${item.id}`.toLowerCase() === lower) return item;
+  }
+  return null;
+}
+
 function inferPropellantFamily(item) {
   const fuels = Object.keys(item?.fuelCapacities ?? {}).map(k => k.toLowerCase());
   if (fuels.includes('udmh') || fuels.includes('n2o4')) return 'proton';
   if (fuels.includes('kerosene') || fuels.includes('lox')) return 'r7';
+  if (item?.spaceSize === 'big') return 'proton';
+  if (item?.spaceSize === 'small') return 'r7';
   const id = String(item?.id ?? '').toLowerCase();
   if (id.includes('proton')) return 'proton';
   if (id.includes('r7') || id.includes('sputnik') || id.includes('vostok') || id.includes('soyuz') || id.includes('molniya') || id.includes('progress')) {
@@ -65,7 +161,20 @@ export function classifySpaceHardware(items = []) {
     if (item.spaceCargo === 'east' || item.spaceCargo === 'west') contracts.push(item);
   }
 
-  return { byId, rockets, parts, spacecraft, contracts };
+  rockets.sort((a, b) => {
+    const aExcl = a.purchaseExclude ? 1 : 0;
+    const bExcl = b.purchaseExclude ? 1 : 0;
+    if (aExcl !== bExcl) return aExcl - bExcl;
+    const aSize = a.spaceSize === 'big' ? 1 : 0;
+    const bSize = b.spaceSize === 'big' ? 1 : 0;
+    if (aSize !== bSize) return aSize - bSize;
+    return spaceItemName(a, 'en').localeCompare(spaceItemName(b, 'en'), 'en');
+  });
+
+  const playableRockets = rockets.filter(r => !r.purchaseExclude);
+  const variantRockets = rockets.filter(r => r.purchaseExclude);
+
+  return { byId, rockets, playableRockets, variantRockets, parts, spacecraft, contracts };
 }
 
 function addCostBucket(targetMaterials, costResources, multiplier = 1) {
@@ -101,9 +210,11 @@ export function resolveRocketBlueprint(rocket, hardwareById = new Map(), {
 } = {}) {
   if (!rocket) return null;
   const partCounts = new Map();
+  const embeddedRefs = new Set();
   for (const partId of rocket.rocketParts ?? []) {
     if (!partId) continue;
     partCounts.set(partId, (partCounts.get(partId) ?? 0) + 1);
+    embeddedRefs.add(partId);
   }
   if (spacecraftId) {
     partCounts.set(spacecraftId, (partCounts.get(spacecraftId) ?? 0) + 1);
@@ -115,33 +226,44 @@ export function resolveRocketBlueprint(rocket, hardwareById = new Map(), {
 
   const materials = {};
   const propellants = {};
-  let workdays = 0;
+  let assemblyWorkdays = 0;
+  let partsWorkdays = 0;
   let hasAnyCost = false;
   let hasAnyFuel = false;
   const resolvedParts = [];
   const missingPartIds = [];
   let partsMissingCost = 0;
+  let summedPartFuelCapacity = 0;
 
-  const ownCost = addCostBucket(materials, rocket.costResources, 1);
-  workdays += ownCost.workdays;
+  const ownRecipe = spaceHardwareProductionRecipe(rocket);
+  const ownCost = addCostBucket(materials, ownRecipe, 1);
+  assemblyWorkdays += ownCost.workdays;
   if (ownCost.hasAny) hasAnyCost = true;
   if (addFuelBucket(propellants, rocket.fuelCapacities, 1)) hasAnyFuel = true;
 
   for (const [partId, count] of partCounts.entries()) {
-    const part = hardwareById.get(partId);
+    const part = lookupSpaceHardware(hardwareById, partId);
     if (!part) {
       missingPartIds.push(partId);
       resolvedParts.push({
         id: partId, count, found: false, de: partId, en: partId,
-        spaceRole: null, spaceSize: null, oversize: false, costResources: {},
+        spaceRole: null, spaceSize: null, spaceCargo: null,
+        oversize: false, borderPayload: false, embedded: embeddedRefs.has(partId),
+        workdays: 0, costResources: {},
       });
       continue;
     }
-    const added = addCostBucket(materials, part.costResources, count);
-    workdays += added.workdays;
+    const borderPayload = part.spaceRole === 'spacecraft'
+      && (part.spaceCargo === 'east' || part.spaceCargo === 'west');
+    const recipe = spaceHardwareProductionRecipe(part);
+    const added = addCostBucket(materials, recipe, count);
+    partsWorkdays += added.workdays;
     if (added.hasAny) hasAnyCost = true;
-    else partsMissingCost += 1;
+    else if (!borderPayload) partsMissingCost += 1;
     if (addFuelBucket(propellants, part.fuelCapacities, count)) hasAnyFuel = true;
+    if (part.spaceRole === 'rocket-part') {
+      summedPartFuelCapacity += positiveNumber(part.fuelCapacity) * count;
+    }
     resolvedParts.push({
       id: part.id,
       count,
@@ -152,10 +274,23 @@ export function resolveRocketBlueprint(rocket, hardwareById = new Map(), {
       spaceSize: part.spaceSize ?? null,
       spaceCargo: part.spaceCargo ?? null,
       oversize: Boolean(part.oversize),
-      costResources: { ...part.costResources },
+      borderPayload,
+      embedded: embeddedRefs.has(partId),
+      fuelCapacity: positiveNumber(part.fuelCapacity),
+      workdays: added.workdays,
+      costResources: { ...recipe },
     });
   }
 
+  const inferredFamily = inferPropellantFamily({ ...rocket, fuelCapacities: propellants });
+  const totalFuelCapacity = positiveNumber(rocket.fuelCapacity) || summedPartFuelCapacity;
+  if (!hasAnyFuel && totalFuelCapacity > 0) {
+    const derived = propellantsFromTotalFuel(totalFuelCapacity, rocket.spaceSize, inferredFamily);
+    if (addFuelBucket(propellants, derived, 1)) hasAnyFuel = true;
+  }
+
+  const workdays = assemblyWorkdays + partsWorkdays;
+  const embeddedSpacecraft = resolvedParts.filter(p => p.embedded && p.spaceRole === 'spacecraft');
   const hasParts = resolvedParts.length > 0;
   let dataCompleteness = 'unavailable';
   if (hasAnyCost || hasAnyFuel) {
@@ -171,12 +306,17 @@ export function resolveRocketBlueprint(rocket, hardwareById = new Map(), {
     source: 'game-file',
     spaceSize: rocket.spaceSize ?? null,
     spaceCargo: rocket.spaceCargo ?? resolvedParts.find(p => p.spaceCargo)?.spaceCargo ?? null,
+    unlockedBy: rocket.unlockedBy ?? null,
     propellantFamily: inferPropellantFamily({ ...rocket, fuelCapacities: propellants }),
+    totalFuelCapacity,
     orbitalLimits: rocket.orbitalLimits ? { ...rocket.orbitalLimits } : null,
+    embeddedSpacecraft,
     resolvedParts,
     missingPartIds,
     materials,
     propellants,
+    assemblyWorkdays,
+    partsWorkdays,
     workdays,
     hasParts,
     dataCompleteness,
@@ -419,7 +559,7 @@ export function evaluateLaunchProgram(rows = [], hardwareById = new Map(), eco =
     if (!count) continue;
     const blueprint = row.custom
       ? customLaunchBlueprint(row.custom)
-      : resolveRocketBlueprint(hardwareById.get(row.rocketId), hardwareById, {
+      : resolveRocketBlueprint(lookupSpaceHardware(hardwareById, row.rocketId), hardwareById, {
         spacecraftId: row.spacecraftId ?? null,
       });
     if (!blueprint) continue;

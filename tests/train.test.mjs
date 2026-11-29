@@ -231,12 +231,12 @@ test('unmatched wagons do not mistake construction materials for cargo', () => {
   assert.equal(vehicleCargoCapacity(covered, 'Elektronik-Bauteile'), 0);
 });
 
-test('current game data gives exact capacities to 89 of 120 train wagons', () => {
+test('current game data gives exact capacities to 91 of 123 train wagons', () => {
   const wagons = merged.filter(vehicle =>
     ['Güterwagon', 'Passagierwagen'].includes(vehicle.attrs.Typ));
-  assert.equal(wagons.length, 120);
+  assert.equal(wagons.length, 123);
   assert.equal(wagons.filter(vehicle =>
-    vehicle.provenance?.cargoCapacities === 'game-file').length, 89);
+    vehicle.provenance?.cargoCapacities === 'game-file').length, 91);
 
   const hopper = byName.get('Schüttgutwagen');
   assert.equal(vehicleCargoCapacity(hopper, 'Kohle'), 50);
@@ -365,7 +365,7 @@ test('a game vehicle keeps the origin the game file states', () => {
   // A game-only vehicle has no spreadsheet row, so before this the origin came
   // out absent and every one of the 579 such vehicles was priced as Soviet.
   const gameOnly = merged.filter(vehicle => vehicle.gameOnly);
-  assert.equal(gameOnly.length, 656, 'the size of the game-only pool moved');
+  assert.equal(gameOnly.length, 693, 'the size of the game-only pool moved');
   const withOrigin = merged.filter(vehicle => Number.isInteger(vehicle.gameCountryId));
   assert.ok(withOrigin.length >= gameOnly.length,
     `only ${withOrigin.length} entries carry the country the game states`);

@@ -1,4 +1,4 @@
-import { STRINGS } from './i18n.js?v=235';
+import { STRINGS } from './i18n.js?v=239';
 import { recordToPrices, resourceHistoryKeys } from './statsini.js?v=30';
 import { parseLiveStatsFile } from './live_stats.js?v=4';
 import { Economy, evaluatePlan, evaluateCity, evaluateCityProductivityScenarios, evaluateVehicleProduction, recommendVehicleProduction, vehicleBlueprintQuote, vehicleProductionGroup, vehicleProductionRecipe, buildingPlanningAuthority, profitPerWorkerAfterLabor, workerCostForType, CABLES, QUALITY_BUILDINGS_DE, lowTechPoints, FIELD_SIZES } from './calc.js?v=63';
@@ -57,14 +57,14 @@ import {
 import { mapLayerReport } from './models/map_layer_report.js?v=7';
 import {
   CATEGORY_MARKS, buildTypeCategoryIndex, categoryForSaveType,
-} from './models/building_category.js?v=6';
+} from './models/building_category.js?v=10';
 import { republicTrendAlerts } from './models/republic_trends.js?v=2';
 import { isTheme, nextTheme, resolveTheme, themeAttribute } from './ui/theme.js?v=2';
 import {
   productionBufferStatus, productionBufferAlerts, summarizeOccupiedBuildingPollution,
   buildSchematicMap, activeConstructionProjects, filterConstructionProjects,
   filterCitizenDiagnostics, isBorderPostType, isFrontierBuilding, isExternalAirLinkType,
-} from './save_model.js?v=47';
+} from './save_model.js?v=50';
 import {
   buildRepublicModel, compareObservedSnapshots, republicAlerts, visibleRepublicAlerts,
   alertCategory, alertGroup, filterRepublicAlerts, groupRepublicAlerts,
@@ -103,7 +103,7 @@ import { mergeVanillaCityCatalog } from './models/vanilla_city_catalog.js?v=12';
 import { buildVehicleRoutes } from './models/vehicle_routes.js?v=3';
 import { buildingHeightSamples } from './models/water_level.js?v=3';
 import { transitReachFrom } from './models/transit_reach.js?v=4';
-import { mergedFootprints } from './models/building_footprint.js?v=3';
+import { mergedFootprints } from './models/building_footprint.js?v=7';
 import {
   buildMapTransportLines,
   mapCountOrDash,
@@ -123,9 +123,9 @@ import {
   SaveFolderValidationError,
   orchestrateWorkshopCatalog,
   parseMapLayersInWorker,
-} from './adapters/save_folder_adapter.js?v=40';
-import { matchSaveBuilding } from './adapters/save_projection.js?v=39';
-import { bootstrapRuntime } from './bootstrap.js?v=22';
+} from './adapters/save_folder_adapter.js?v=43';
+import { matchSaveBuilding } from './adapters/save_projection.js?v=43';
+import { bootstrapRuntime } from './bootstrap.js?v=24';
 import { getRuntimeConfig, hasSaveWorkspace } from './runtime/runtime_config.js?v=4';
 import {
   COMMAND_SECTIONS, sectionForTab, tabsForSection, surfaceState,
@@ -135,8 +135,8 @@ import {
 import {
   classifySpaceHardware, resolveRocketBlueprint, customLaunchBlueprint,
   evaluateLaunchCost, evaluateLaunchCadence, evaluateLaunchProgram,
-  spaceItemName, PROPELLANT_FAMILIES, SPACE_MATERIAL_KEYS,
-} from './space.js?v=2';
+  spaceItemName, PROPELLANT_FAMILIES, SPACE_MATERIAL_KEYS, MIR_STATION_PRESET_IDS,
+} from './space.js?v=6';
 
 const RUNTIME_CONFIG = getRuntimeConfig();
 const APP_RUNTIME = bootstrapRuntime({ config: RUNTIME_CONFIG });
@@ -7365,7 +7365,10 @@ function renderSpace() {
   let blueprint = null;
   if (activeMode === 'catalog') {
     if (!sp.rocketId || !catalog.byId.has(sp.rocketId)) {
-      sp.rocketId = catalog.rockets[0]?.id ?? null;
+      const preferred = catalog.byId.get('rocket_r7_8K71PS_Sputnik1')
+        ?? catalog.playableRockets?.[0]
+        ?? catalog.rockets[0];
+      sp.rocketId = preferred?.id ?? null;
     }
     const rocket = sp.rocketId ? catalog.byId.get(sp.rocketId) : null;
     blueprint = resolveRocketBlueprint(rocket, catalog.byId, {
@@ -7429,11 +7432,22 @@ function renderSpace() {
 
   let configPanel;
   if (activeMode === 'catalog') {
+    const playable = catalog.playableRockets ?? catalog.rockets.filter(r => !r.purchaseExclude);
+    const variants = catalog.variantRockets ?? catalog.rockets.filter(r => r.purchaseExclude);
+    const r7List = playable.filter(r => r.spaceSize !== 'big');
+    const protonList = playable.filter(r => r.spaceSize === 'big');
+    const optFor = r => el('option', {
+      value: r.id, selected: r.id === sp.rocketId,
+    }, spaceItemName(r, state.lang));
+    const rocketGroups = [
+      r7List.length ? el('optgroup', { label: t('spaceGroupR7') }, ...r7List.map(optFor)) : null,
+      protonList.length ? el('optgroup', { label: t('spaceGroupProton') }, ...protonList.map(optFor)) : null,
+      variants.length ? el('optgroup', { label: t('spaceGroupVariants') }, ...variants.map(optFor)) : null,
+    ].filter(Boolean);
     const rocketSel = el('select', {
       onchange: e => { sp.rocketId = e.target.value; update(); },
-    }, ...catalog.rockets.map(r => el('option', {
-      value: r.id, selected: r.id === sp.rocketId,
-    }, spaceItemName(r, state.lang))));
+    }, ...(rocketGroups.length ? rocketGroups : catalog.rockets.map(optFor)));
+    const hasEmbeddedShip = (blueprint?.embeddedSpacecraft?.length ?? 0) > 0;
     const scOptions = [
       el('option', { value: '', selected: !sp.spacecraftId }, t('spaceNone')),
       ...catalog.spacecraft.map(s => el('option', {
@@ -7444,6 +7458,53 @@ function renderSpace() {
       onchange: e => { sp.spacecraftId = e.target.value || null; update(); },
     }, ...scOptions);
 
+    const mirAvailable = MIR_STATION_PRESET_IDS.every(id => catalog.byId.has(id));
+    const researchObj = blueprint?.unlockedBy
+      ? DATA.research.find(r => r.key === blueprint.unlockedBy)
+      : null;
+    const researchLabel = researchObj
+      ? (researchObj[state.lang] || researchObj.en || researchObj.key)
+      : (blueprint?.unlockedBy ?? null);
+    const isBig = blueprint?.spaceSize === 'big';
+    const partsHallWorkers = isBig ? 600 : 300;
+    const assemblyHallWorkers = isBig ? 800 : 400;
+    const prodFactor = sp.productivity || 1;
+    const partsDays = blueprint?.partsWorkdays ? blueprint.partsWorkdays / (partsHallWorkers * prodFactor) : 0;
+    const assemblyDays = blueprint?.assemblyWorkdays ? blueprint.assemblyWorkdays / (assemblyHallWorkers * prodFactor) : 0;
+    const limitsText = blueprint?.orbitalLimits
+      ? [
+        blueprint.orbitalLimits.maxHeight != null ? `${fmt(blueprint.orbitalLimits.maxHeight, 0)} km` : null,
+        blueprint.orbitalLimits.inclination?.length ? `${blueprint.orbitalLimits.inclination.join('–')}° incl.` : null,
+        blueprint.orbitalLimits.ascendingNode?.length ? `${blueprint.orbitalLimits.ascendingNode.join('–')}° asc.` : null,
+      ].filter(Boolean).join(' · ')
+      : null;
+
+    const metaCards = blueprint ? el('div', { class: 'summarybar' },
+      el('div', { class: 'stat' },
+        el('span', {}, t('spaceTotalFuel')),
+        el('strong', {}, blueprint.totalFuelCapacity > 0
+          ? `${fmt(blueprint.totalFuelCapacity, 1)} t (${blueprint.propellantFamily === 'proton' ? 'UDMH + N2O4' : 'Kerosene + LOX'})`
+          : '—')),
+      el('div', { class: 'stat' },
+        el('span', {}, t('spaceHallDays')),
+        el('strong', {}, `${t('spacePartsHall')}: ${fmt(partsDays, 1)} d · ${t('spaceAssemblyHall')}: ${fmt(assemblyDays, 1)} d`)),
+      researchLabel ? el('div', { class: 'stat' },
+        el('span', {}, t('spaceResearchUnlock')),
+        el('strong', {}, researchLabel)) : null,
+      limitsText ? el('div', { class: 'stat' },
+        el('span', {}, t('spaceOrbitalLimits')),
+        el('strong', {}, limitsText)) : null,
+      blueprint.spaceCargo ? el('div', { class: 'stat' },
+        el('span', {}, t('spaceSpacecraft')),
+        el('strong', {}, blueprint.spaceCargo === 'west' ? t('spaceContractWest') : t('spaceContractEast'))) : null) : null;
+
+    const roleLabel = p => {
+      if (p.borderPayload) return t('spaceBorderPayload');
+      if (p.spaceRole === 'rocket-part') return t('spaceRolePart');
+      if (p.spaceRole === 'spacecraft') return t('spaceRoleShip');
+      return p.spaceRole ?? '—';
+    };
+    const hallLabel = size => (size === 'big' ? t('spaceHallBig') : size === 'small' ? t('spaceHallSmall') : '—');
     const partsTable = blueprint?.resolvedParts?.length
       ? el('table', { class: 'data' },
         el('thead', {}, el('tr', {},
@@ -7451,19 +7512,21 @@ function renderSpace() {
           el('th', { class: 'r' }, t('spacePartQty')),
           el('th', {}, t('spacePartRole')),
           el('th', {}, t('spacePartHall')),
+          el('th', { class: 'r' }, t('spaceWorkdays')),
           el('th', {}, t('spacePartOversize')))),
         el('tbody', {}, blueprint.resolvedParts.map(p => el('tr', {},
           el('td', {}, state.lang === 'de' ? p.de : p.en),
           el('td', { class: 'r' }, fmt(p.count, 0)),
-          el('td', {}, p.spaceRole ?? '—'),
-          el('td', {}, p.spaceSize ?? '—'),
+          el('td', {}, roleLabel(p)),
+          el('td', {}, hallLabel(p.spaceSize)),
+          el('td', { class: 'r' }, p.workdays > 0 ? fmt(p.workdays, 0) : '—'),
           el('td', {}, p.oversize ? '✓' : '—')))))
       : null;
 
     configPanel = el('div', {},
       el('div', { class: 'settingsbar' },
         el('label', {}, `${t('spaceRocket')} `, rocketSel),
-        el('label', {}, `${t('spaceSpacecraft')} `, spacecraftSel),
+        el('label', {}, `${hasEmbeddedShip ? t('spaceExtraPayload') : t('spaceSpacecraft')} `, spacecraftSel),
         el('button', {
           onclick: () => {
             sp.program.push({
@@ -7475,7 +7538,23 @@ function renderSpace() {
             });
             update();
           },
-        }, `+ ${t('spaceAddToProgram')}`)),
+        }, `+ ${t('spaceAddToProgram')}`),
+        mirAvailable ? el('button', {
+          onclick: () => {
+            const stamp = Date.now();
+            for (const rid of MIR_STATION_PRESET_IDS) {
+              sp.program.push({
+                id: `${rid}::${stamp}`,
+                rocketId: rid,
+                spacecraftId: null,
+                count: 1,
+                contractPayout: null,
+              });
+            }
+            update();
+          },
+        }, `+ ${t('spaceMirPreset')}`) : null),
+      metaCards,
       partsTable ? el('h3', {}, t('spacePartsTitle')) : null,
       partsTable);
   } else {
@@ -7569,6 +7648,10 @@ function renderSpace() {
       costBasis: sp.costBasis || 'opportunity',
       workerType: sp.workerType || 'guest',
     });
+    const totalResourceEntries = [
+      ...Object.entries(programResult.totals.propellants),
+      ...Object.entries(programResult.totals.materials),
+    ].filter(([, amt]) => amt > 0);
     programPanel = el('div', {},
       el('h3', {}, t('spaceProgramTitle')),
       sp.program.length
@@ -7595,7 +7678,11 @@ function renderSpace() {
               el('td', { class: 'r' }, el('strong', {}, fmt(programResult.totals.launches, 0))),
               el('td', { class: 'r' }, el('strong', {}, fmt(programResult.totals.workdays, 0))),
               el('td', { class: 'r' }, el('strong', {}, programResult.totals.costCompleteness === 'unavailable' ? '—' : fmtMoney(programResult.totals.totalCost))),
-              el('td', {}, el('button', { onclick: () => { sp.program = []; update(); } }, t('spaceClearProgram')))))))
+              el('td', {}, el('button', { onclick: () => { sp.program = []; update(); } }, t('spaceClearProgram')))))),
+          totalResourceEntries.length ? el('div', { class: 'summarybar' },
+            ...totalResourceEntries.map(([key, amt]) => el('div', { class: 'stat' },
+              el('span', {}, resLabel(key)),
+              el('strong', {}, `${fmt(amt, 2)} t`)))) : null)
         : el('p', { class: 'hint' }, t('spaceProgramEmpty')));
   }
 

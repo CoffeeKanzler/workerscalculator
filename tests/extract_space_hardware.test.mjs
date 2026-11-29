@@ -101,3 +101,59 @@ test('extractor parses DLC5 rockets, parts, spacecraft, contracts, and splits th
   assert.equal(vehicleSupportsCargo(pool[0], 'Liquid oxygen'), true);
   assert.equal(vehicleSupportsCargo(pool[0], 'UDMH'), false);
 });
+
+test('extractor handles $ROCKET_PART_SCALE, $ROCKET_PART_NODE_INDEX, and enriches rocket fuelCapacity', () => {
+  const root = mkdtempSync(path.join(os.tmpdir(), 'workers-dlc5-nodes-'));
+  const vroot = path.join(root, 'dlc5', 'vehicles');
+  const writeScript = (dir, lines) => {
+    mkdirSync(path.join(vroot, dir), { recursive: true });
+    writeFileSync(path.join(vroot, dir, 'script.ini'), lines.join('\n'));
+  };
+
+  writeScript('rocket_test', [
+    '$SPACE_ROCKET_BIG',
+    '$NAME_STR "Proton Test"',
+    '$MOVEMENT_EMPTY_WEIGHT 37',
+    '$ROCKET_PART DLC5_part_stage',
+    '$ROCKET_PART_NODE_INDEX DLC5_part_upper 0',
+    '$ROCKET_PART_NODE_INDEX DLC5_part_upper 1',
+    '$ROCKET_PART_NODE_INDEX DLC5_part_upper 2',
+    '$ROCKET_PART_SCALE DLC5_ship_payload',
+  ]);
+  writeScript('part_stage', [
+    '$SPACE_ROCKETPART_BIG',
+    '$NAME_STR "Stage 1"',
+    '$MOVEMENT_EMPTY_WEIGHT 30',
+    '$FUEL_CAPACITY 200',
+  ]);
+  writeScript('part_upper', [
+    '$SPACE_ROCKETPART_BIG',
+    '$NAME_STR "Upper Stage"',
+    '$MOVEMENT_EMPTY_WEIGHT 2',
+    '$FUEL_CAPACITY 21',
+  ]);
+  writeScript('ship_payload', [
+    '$SPACE_SHIP_BIG',
+    '$NAME_STR "Payload"',
+    '$MOVEMENT_EMPTY_WEIGHT 10',
+    '$FUEL_CAPACITY 5',
+  ]);
+
+  const parsed = runPython([
+    'import json, sys',
+    'from tools.extract_from_gamefiles import extract_vehicles, attach_names, split_space_hardware, enrich_space_hardware',
+    'items = extract_vehicles(sys.argv[1])',
+    'attach_names(items, {})',
+    '_, space = split_space_hardware(items)',
+    'enrich_space_hardware(space, sys.argv[1])',
+    'print(json.dumps(space))',
+  ].join('; '), [root]);
+  rmSync(root, { recursive: true, force: true });
+
+  const rocket = parsed.find(x => x.id === 'rocket_test');
+  // Physical part list counts nodeIdx <= 0 once (not 3x)
+  assert.deepEqual(rocket.rocketParts, ['DLC5_part_stage', 'DLC5_part_upper', 'DLC5_ship_payload']);
+  // Aggregated fuelCapacity follows SOVIET64.exe 0x140415e50 (sums rocket-part nodes, skips SPACE_SHIP)
+  assert.equal(rocket.fuelCapacity, 263);
+  assert.equal(rocket._rocketPartNodes, undefined);
+});

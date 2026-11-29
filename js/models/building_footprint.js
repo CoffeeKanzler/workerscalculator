@@ -15,7 +15,7 @@ export function rotateLocalPoint(x, z, rotationY) {
   return { x: x * cos + z * sin, z: z * cos - x * sin };
 }
 
-const PACK_PREFIXES = ['cwc', 'dlc1', 'dlc2', 'dlc3', 'elc2', 'elc3', 'elc4',
+const PACK_PREFIXES = ['cwc', 'dlc1', 'dlc2', 'dlc3', 'dlc4', 'dlc5', 'elc2', 'elc3', 'elc4',
   'campaign1', 'campaign2'];
 
 // The save writes DLC and mirrored buildings with prefixes the dataset does not

@@ -12,7 +12,7 @@ import {
   summarizeResidenceDetails,
   summarizeResidenceOccupancy,
   summarizeVehicleLines,
-} from '../save_model.js?v=26';
+} from '../save_model.js?v=29';
 import {
   createEvidence,
   createEvidenceCollection,
@@ -77,7 +77,7 @@ function defaultCity() {
 // the dlc1, dlc2 and dlc3 definitions we already hold could never be reached.
 // MIRRORZ_ is the game's own mirror-placement prefix, not a mod, and is
 // stripped first so a mirrored building resolves to the same definition.
-const DLC_PREFIXES = ['CWC', 'DLC1', 'DLC2', 'DLC3'];
+const DLC_PREFIXES = ['CWC', 'DLC1', 'DLC2', 'DLC3', 'DLC4', 'DLC5'];
 
 function saveTypeCandidates(type) {
   const clean = type.replace(/^MIRRORZ_/, '');

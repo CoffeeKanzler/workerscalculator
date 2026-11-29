@@ -378,6 +378,7 @@ def parse_vehicle(path, category):
     single_horse_power = 0.0
     road_recipe_malformed = False
     rocket_parts = []
+    rocket_part_nodes = []
     allowed_resources = []
     cost_resources = {}
     fuel_capacities = {}
@@ -416,8 +417,18 @@ def parse_vehicle(path, category):
                 v['spaceCargo'] = 'east'
             elif key == 'SPACE_CARGO_WEST':
                 v['spaceCargo'] = 'west'
-            elif key == 'ROCKET_PART' and args:
+            elif key in ('ROCKET_PART', 'ROCKET_PART_SCALE') and args:
                 rocket_parts.append(args[0])
+                rocket_part_nodes.append(args[0])
+            elif key in ('ROCKET_PART_NODE_INDEX', 'ROCKET_PART_NODE_INDEX_SCALE') and args:
+                # Multi-node rocket parts repeat the same physical part with
+                # node indices 0, 1, 2... Manufacturing/BOM counts only
+                # nodeIdx <= 0 (SOVIET64.exe 0x140314e91), while rocket fuel
+                # aggregation sums every part node (0x140415e50).
+                node_idx = int(float(args[1])) if len(args) >= 2 else 0
+                if node_idx <= 0:
+                    rocket_parts.append(args[0])
+                rocket_part_nodes.append(args[0])
             elif key in ('FUEL_CAPACITY', 'FUEL_CAPACITY_NOSUPPLY') and args:
                 if len(args) >= 2:
                     try:
@@ -483,6 +494,8 @@ def parse_vehicle(path, category):
         del v['trainSet']
     if rocket_parts:
         v['rocketParts'] = rocket_parts
+    if rocket_part_nodes:
+        v['_rocketPartNodes'] = rocket_part_nodes
     if allowed_resources:
         v['allowedResources'] = allowed_resources
     if cost_resources:
@@ -510,12 +523,72 @@ def is_space_hardware(vehicle):
     return bool(vehicle.get('spaceRole') or vehicle.get('spaceCargo'))
 
 
+def load_vehicle_research_unlocks(media):
+    """Map lowercased $UNLOCK_VEHICLE_IDENT tokens -> research key."""
+    path = os.path.join(media, 'research', 'research.ini')
+    if not os.path.isfile(path):
+        return {}
+    unlocks = {}
+    current = None
+    with open(path, encoding='utf-8', errors='replace') as fh:
+        for raw in fh:
+            line = raw.split('//', 1)[0].strip().lstrip('\ufeff')
+            if not line.startswith('$'):
+                continue
+            parts = line[1:].split()
+            if not parts:
+                continue
+            if parts[0] == 'RESEARCH' and len(parts) >= 2:
+                current = parts[1]
+            elif parts[0] == 'UNLOCK_VEHICLE_IDENT' and len(parts) >= 2 and current:
+                unlocks[parts[1].lower()] = current
+    return unlocks
+
+
+def enrich_space_hardware(space_items, media=None):
+    """Attach research unlocks and game-exact aggregated rocket fuelCapacity."""
+    unlocks = load_vehicle_research_unlocks(media) if media else {}
+    by_key = {}
+    for item in space_items:
+        ident = item.get('id')
+        if not ident:
+            continue
+        by_key[ident.lower()] = item
+        dlc = item.get('dlc')
+        if dlc:
+            by_key[f'{dlc}_{ident}'.lower()] = item
+
+    for item in space_items:
+        ident = item.get('id', '')
+        dlc = item.get('dlc')
+        candidates = [f'{dlc}_{ident}'.lower(), ident.lower()] if dlc else [ident.lower()]
+        for cand in candidates:
+            if cand in unlocks:
+                item['unlockedBy'] = unlocks[cand]
+                break
+
+        nodes = item.pop('_rocketPartNodes', None)
+        if item.get('spaceRole') == 'rocket' and 'fuelCapacity' not in item and nodes:
+            # SOVIET64.exe 0x140415e50 sums part.fuelCapacity over every
+            # rocket-part node entry (SPACE_ROCKETPART / SPACE_ROCKETPART_BIG),
+            # excluding SPACE_SHIP payloads.
+            total_fuel = 0.0
+            for ref in nodes:
+                part = by_key.get(ref.lower())
+                if part and part.get('spaceRole') == 'rocket-part':
+                    total_fuel += float(part.get('fuelCapacity', 0.0) or 0.0)
+            if total_fuel > 0:
+                item['fuelCapacity'] = round(total_fuel, 4)
+    return space_items
+
+
 def split_space_hardware(vehicles):
     regular, space = [], []
     for vehicle in vehicles:
         if is_space_hardware(vehicle):
             space.append(vehicle)
         else:
+            vehicle.pop('_rocketPartNodes', None)
             regular.append(vehicle)
     return regular, space
 
@@ -621,6 +694,7 @@ def build_dataset(buildings, repo_root, loc):
         'cement_plant': 'Zementwerk klein',
         'cwc/CementPlant': 'Zementwerk groß',
         'cwc/chemical_plant_big': 'Chemieanlage groß',
+        'dlc5/refinery': 'Ölraffinerie',
     }
 
     def norm(name):
@@ -708,6 +782,7 @@ def build_dataset(buildings, repo_root, loc):
         NAME_OVERRIDES = {
             'cwc/CementPlant': ('Zementwerk groß', 'Cement plant large'),
             'cwc/chemical_plant_big': ('Chemieanlage groß', 'Chemical plant large'),
+            'dlc5/refinery': ('Ölraffinerie (Kerosin)', 'Oil refinery (Kerosene)'),
         }
         name_de = g.get('de') or g['nameStr']
         name_en = g.get('en') or g.get('nameStr') or name_de
@@ -960,6 +1035,7 @@ def main():
     all_vehicles = extract_vehicles(media)
     attach_names(all_vehicles, loc)
     vehicles, space_hardware = split_space_hardware(all_vehicles)
+    enrich_space_hardware(space_hardware, media)
     with open(os.path.join(outdir, 'vehicles_raw.json'), 'w') as f:
         json.dump(vehicles, f, ensure_ascii=False, indent=1)
     from collections import Counter

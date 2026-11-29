@@ -325,13 +325,13 @@
   "water": 1.3,
   "hotwater": 0.0,
   "wastePerWorker": 0.6,
-  "workdays": 2233.775148259904,
+  "workdays": 2233.7751482599037,
   "gravel": 25.995305113477404,
-  "bricks": 158.04390613352086,
-  "steel": 19.755488266690108,
+  "bricks": 158.0439061335208,
+  "steel": 19.7554882666901,
   "concrete": 33.793896647520626,
   "asphalt": 20.796244090781922,
-  "boards": 52.68130204450695,
+  "boards": 52.681302044506936,
   "panels": 0.0,
   "ecomponents": 0.0,
   "mcomponents": 7.3
@@ -393,11 +393,11 @@
   "wastePerWorker": 0.6,
   "workdays": 3129.219556837746,
   "gravel": 55.129203730050016,
-  "bricks": 112.63848410659531,
-  "steel": 52.08293175992284,
+  "bricks": 112.63848410659534,
+  "steel": 52.08293175992285,
   "concrete": 118.44308832647116,
   "asphalt": 44.10336298404001,
-  "boards": 37.54616136886511,
+  "boards": 37.546161368865114,
   "panels": 0.0,
   "ecomponents": 0.0,
   "mcomponents": 5.702585701118701
@@ -983,7 +983,7 @@
   "bricks": 0.0,
   "steel": 254.0438582977039,
   "concrete": 738.5826344760841,
-  "asphalt": 55.8552451602849,
+  "asphalt": 55.85524516028491,
   "boards": 0.0,
   "panels": 0.0,
   "ecomponents": 0.0,
@@ -1310,14 +1310,14 @@
   "water": 8.0,
   "hotwater": 0,
   "wastePerWorker": 0.57875,
-  "workdays": 14665.113807440363,
+  "workdays": 14665.113807440366,
   "gravel": 331.6027474417393,
-  "bricks": 441.8676572129215,
+  "bricks": 441.86765721292153,
   "steel": 273.52447247764144,
   "concrete": 431.0835716742611,
   "asphalt": 265.28219795339146,
-  "boards": 147.28921907097381,
-  "panels": 184.11152383871726,
+  "boards": 147.28921907097384,
+  "panels": 184.1115238387173,
   "ecomponents": 0,
   "mcomponents": 8.842718113195605,
   "estimated": [
@@ -1888,13 +1888,13 @@
   "workdays": 5680.940409984123,
   "gravel": 117.14088943291242,
   "bricks": 142.0381256074846,
-  "steel": 117.24256251780729,
+  "steel": 117.2425625178073,
   "concrete": 152.28315626278612,
   "asphalt": 93.71271154632993,
   "boards": 47.34604186916153,
   "panels": 59.18255233645191,
   "ecomponents": 0,
-  "mcomponents": 8.639307741478634,
+  "mcomponents": 8.639307741478635,
   "estimated": [
    "maxKW",
    "power",
@@ -1973,11 +1973,11 @@
   "wastePerWorker": 0.57875,
   "workdays": 6649.324237574736,
   "gravel": 87.42411819902682,
-  "bricks": 361.67023758520673,
+  "bricks": 361.6702375852068,
   "steel": 84.6844159132775,
   "concrete": 113.65135365873486,
   "asphalt": 69.93929455922145,
-  "boards": 120.55674586173558,
+  "boards": 120.55674586173559,
   "panels": 0,
   "ecomponents": 0,
   "mcomponents": 8.224090878151387,
@@ -2063,12 +2063,12 @@
   "wastePerWorker": 0.57875,
   "workdays": 24896.244234154714,
   "gravel": 423.62904051344583,
-  "bricks": 857.9823920076961,
+  "bricks": 857.9823920076963,
   "steel": 528.6714672419653,
   "concrete": 550.7177526674797,
   "asphalt": 338.9032324107567,
-  "boards": 285.99413066923205,
-  "panels": 357.4926633365401,
+  "boards": 285.9941306692321,
+  "panels": 357.49266333654015,
   "ecomponents": 0,
   "mcomponents": 13.748213726206853,
   "estimated": [
@@ -2298,6 +2298,441 @@
   "mcomponents": 15.343500734249973
  },
  {
+  "gameId": "dlc5/production_train",
+  "group": {
+   "de": "Fortschrittliche Industrie",
+   "en": "Advanced Industry"
+  },
+  "de": "Raketenmontagehalle",
+  "en": "Rocket assembly hall",
+  "workers": 400.0,
+  "production": [],
+  "consumption": [],
+  "measured": false,
+  "provenance": {
+   "workers": "game-file",
+   "production": "game-file",
+   "consumption": "game-file",
+   "power": "sheet-category-estimate",
+   "maxKW": "sheet-category-estimate",
+   "water": "sheet-category-estimate",
+   "hotwater": "unavailable",
+   "wastePerWorker": "sheet-category-estimate",
+   "workdays": "game-file",
+   "gravel": "game-file",
+   "bricks": "game-file",
+   "steel": "game-file",
+   "concrete": "game-file",
+   "asphalt": "game-file",
+   "boards": "game-file",
+   "panels": "game-file",
+   "ecomponents": "unavailable",
+   "mcomponents": "game-file"
+  },
+  "dlc": "dlc5",
+  "power": 95.4333,
+  "maxKW": 1599.6667,
+  "water": 8.0,
+  "hotwater": 0,
+  "wastePerWorker": 0.57875,
+  "workdays": 14665.11381653178,
+  "gravel": 331.6027474417393,
+  "bricks": 441.86765721292153,
+  "steel": 273.52447279851486,
+  "concrete": 431.0835716742611,
+  "asphalt": 265.28219795339146,
+  "boards": 147.28921907097384,
+  "panels": 184.1115238387173,
+  "ecomponents": 0,
+  "mcomponents": 8.842718180044237,
+  "estimated": [
+   "maxKW",
+   "power",
+   "wastePerWorker",
+   "water"
+  ]
+ },
+ {
+  "gameId": "dlc5/production_rocket_big",
+  "group": {
+   "de": "Fortschrittliche Industrie",
+   "en": "Advanced Industry"
+  },
+  "de": "Raketenmontagehalle (Groß)",
+  "en": "Rocket assembly hall (big)",
+  "workers": 800.0,
+  "production": [],
+  "consumption": [],
+  "measured": false,
+  "provenance": {
+   "workers": "game-file",
+   "production": "game-file",
+   "consumption": "game-file",
+   "power": "sheet-category-estimate",
+   "maxKW": "sheet-category-estimate",
+   "water": "sheet-category-estimate",
+   "hotwater": "unavailable",
+   "wastePerWorker": "sheet-category-estimate",
+   "workdays": "game-file",
+   "gravel": "game-file",
+   "bricks": "game-file",
+   "steel": "game-file",
+   "concrete": "game-file",
+   "asphalt": "game-file",
+   "boards": "game-file",
+   "panels": "game-file",
+   "ecomponents": "unavailable",
+   "mcomponents": "game-file"
+  },
+  "dlc": "dlc5",
+  "power": 190.8667,
+  "maxKW": 3199.3333,
+  "water": 16.0,
+  "hotwater": 0,
+  "wastePerWorker": 0.57875,
+  "workdays": 25162.124583872715,
+  "gravel": 690.5352553986345,
+  "bricks": 412.8217246113584,
+  "steel": 387.9257094812534,
+  "concrete": 1654.5356604723818,
+  "asphalt": 552.4282043189075,
+  "boards": 137.60724153711945,
+  "panels": 516.0271557641979,
+  "ecomponents": 0,
+  "mcomponents": 23.481505501461356,
+  "estimated": [
+   "maxKW",
+   "power",
+   "wastePerWorker",
+   "water"
+  ]
+ },
+ {
+  "gameId": "dlc5/production_rocket_small",
+  "group": {
+   "de": "Fortschrittliche Industrie",
+   "en": "Advanced Industry"
+  },
+  "de": "Raketenmontagehalle (Klein)",
+  "en": "Rocket assembly hall (small)",
+  "workers": 400.0,
+  "production": [],
+  "consumption": [],
+  "measured": false,
+  "provenance": {
+   "workers": "game-file",
+   "production": "game-file",
+   "consumption": "game-file",
+   "power": "sheet-category-estimate",
+   "maxKW": "sheet-category-estimate",
+   "water": "sheet-category-estimate",
+   "hotwater": "unavailable",
+   "wastePerWorker": "sheet-category-estimate",
+   "workdays": "game-file",
+   "gravel": "game-file",
+   "bricks": "game-file",
+   "steel": "game-file",
+   "concrete": "game-file",
+   "asphalt": "game-file",
+   "boards": "game-file",
+   "panels": "game-file",
+   "ecomponents": "unavailable",
+   "mcomponents": "game-file"
+  },
+  "dlc": "dlc5",
+  "power": 95.4333,
+  "maxKW": 1599.6667,
+  "water": 8.0,
+  "hotwater": 0,
+  "wastePerWorker": 0.57875,
+  "workdays": 10017.010809609937,
+  "gravel": 314.9071392439411,
+  "bricks": 142.16222521549219,
+  "steel": 156.86044660088112,
+  "concrete": 800.3254003597269,
+  "asphalt": 251.9257113951529,
+  "boards": 47.38740840516406,
+  "panels": 118.46852101291014,
+  "ecomponents": 0,
+  "mcomponents": 7.998317830827283,
+  "estimated": [
+   "maxKW",
+   "power",
+   "wastePerWorker",
+   "water"
+  ]
+ },
+ {
+  "gameId": "dlc5/production_vehicle",
+  "group": {
+   "de": "Fortschrittliche Industrie",
+   "en": "Advanced Industry"
+  },
+  "de": "Raketenteilherstellungshalle",
+  "en": "Rocket parts manufacturing hall",
+  "workers": 200.0,
+  "production": [],
+  "consumption": [
+   {
+    "de": "Stahl",
+    "en": "Steel",
+    "rate": 200.0
+   },
+   {
+    "de": "Kunststoffe",
+    "en": "plastics",
+    "rate": 200.0
+   },
+   {
+    "de": "Mechanik-Bauteile",
+    "en": "Mechanical components",
+    "rate": 200.0
+   },
+   {
+    "de": "Elektronik-Bauteile",
+    "en": "Electronic components",
+    "rate": 200.0
+   },
+   {
+    "de": "Stoff",
+    "en": "Fabric",
+    "rate": 200.0
+   },
+   {
+    "de": "Elektronik",
+    "en": "electronics",
+    "rate": 200.0
+   }
+  ],
+  "measured": false,
+  "provenance": {
+   "workers": "game-file",
+   "production": "game-file",
+   "consumption": "game-file",
+   "power": "sheet-category-estimate",
+   "maxKW": "sheet-category-estimate",
+   "water": "sheet-category-estimate",
+   "hotwater": "unavailable",
+   "wastePerWorker": "sheet-category-estimate",
+   "workdays": "game-file",
+   "gravel": "game-file",
+   "bricks": "game-file",
+   "steel": "game-file",
+   "concrete": "game-file",
+   "asphalt": "game-file",
+   "boards": "game-file",
+   "panels": "unavailable",
+   "ecomponents": "unavailable",
+   "mcomponents": "game-file"
+  },
+  "dlc": "dlc5",
+  "power": 47.7167,
+  "maxKW": 799.8333,
+  "water": 4.0,
+  "hotwater": 0,
+  "wastePerWorker": 0.57875,
+  "workdays": 5886.419707807934,
+  "gravel": 174.84823639805364,
+  "bricks": 203.581343390376,
+  "steel": 63.70862421265399,
+  "concrete": 330.5161152334815,
+  "asphalt": 139.8785891184429,
+  "boards": 67.860447796792,
+  "panels": 0,
+  "ecomponents": 0,
+  "mcomponents": 3.08403407930677,
+  "estimated": [
+   "maxKW",
+   "power",
+   "wastePerWorker",
+   "water"
+  ]
+ },
+ {
+  "gameId": "dlc5/production_rocket_parts_big",
+  "group": {
+   "de": "Fortschrittliche Industrie",
+   "en": "Advanced Industry"
+  },
+  "de": "Raketenteilherstellungshalle (Groß)",
+  "en": "Rocket parts manufacturing hall (big)",
+  "workers": 600.0,
+  "production": [],
+  "consumption": [
+   {
+    "de": "Stahl",
+    "en": "Steel",
+    "rate": 600.0
+   },
+   {
+    "de": "Aluminium",
+    "en": "aluminum",
+    "rate": 600.0
+   },
+   {
+    "de": "Kunststoffe",
+    "en": "plastics",
+    "rate": 600.0
+   },
+   {
+    "de": "Mechanik-Bauteile",
+    "en": "Mechanical components",
+    "rate": 600.0
+   },
+   {
+    "de": "Elektronik-Bauteile",
+    "en": "Electronic components",
+    "rate": 600.0
+   },
+   {
+    "de": "Stoff",
+    "en": "Fabric",
+    "rate": 600.0
+   },
+   {
+    "de": "Elektronik",
+    "en": "electronics",
+    "rate": 600.0
+   }
+  ],
+  "measured": false,
+  "provenance": {
+   "workers": "game-file",
+   "production": "game-file",
+   "consumption": "game-file",
+   "power": "sheet-category-estimate",
+   "maxKW": "sheet-category-estimate",
+   "water": "sheet-category-estimate",
+   "hotwater": "unavailable",
+   "wastePerWorker": "sheet-category-estimate",
+   "workdays": "game-file",
+   "gravel": "game-file",
+   "bricks": "game-file",
+   "steel": "game-file",
+   "concrete": "game-file",
+   "asphalt": "game-file",
+   "boards": "game-file",
+   "panels": "game-file",
+   "ecomponents": "unavailable",
+   "mcomponents": "game-file"
+  },
+  "dlc": "dlc5",
+  "power": 143.15,
+  "maxKW": 2399.5,
+  "water": 12.0,
+  "hotwater": 0,
+  "wastePerWorker": 0.57875,
+  "workdays": 22710.3866987006,
+  "gravel": 670.5339496929139,
+  "bricks": 315.0723571220672,
+  "steel": 380.14218778216036,
+  "concrete": 1738.1431166864727,
+  "asphalt": 536.4271597543311,
+  "boards": 105.02411904068907,
+  "panels": 262.5602976017227,
+  "ecomponents": 0,
+  "mcomponents": 24.496227120924523,
+  "estimated": [
+   "maxKW",
+   "power",
+   "wastePerWorker",
+   "water"
+  ]
+ },
+ {
+  "gameId": "dlc5/production_rocket_parts_small",
+  "group": {
+   "de": "Fortschrittliche Industrie",
+   "en": "Advanced Industry"
+  },
+  "de": "Raketenteilherstellungshalle (Klein)",
+  "en": "Rocket parts manufacturing hall (small)",
+  "workers": 300.0,
+  "production": [],
+  "consumption": [
+   {
+    "de": "Stahl",
+    "en": "Steel",
+    "rate": 300.0
+   },
+   {
+    "de": "Aluminium",
+    "en": "aluminum",
+    "rate": 300.0
+   },
+   {
+    "de": "Kunststoffe",
+    "en": "plastics",
+    "rate": 300.0
+   },
+   {
+    "de": "Mechanik-Bauteile",
+    "en": "Mechanical components",
+    "rate": 300.0
+   },
+   {
+    "de": "Elektronik-Bauteile",
+    "en": "Electronic components",
+    "rate": 300.0
+   },
+   {
+    "de": "Stoff",
+    "en": "Fabric",
+    "rate": 300.0
+   },
+   {
+    "de": "Elektronik",
+    "en": "electronics",
+    "rate": 300.0
+   }
+  ],
+  "measured": false,
+  "provenance": {
+   "workers": "game-file",
+   "production": "game-file",
+   "consumption": "game-file",
+   "power": "sheet-category-estimate",
+   "maxKW": "sheet-category-estimate",
+   "water": "sheet-category-estimate",
+   "hotwater": "unavailable",
+   "wastePerWorker": "sheet-category-estimate",
+   "workdays": "game-file",
+   "gravel": "game-file",
+   "bricks": "sheet-category-estimate",
+   "steel": "game-file",
+   "concrete": "game-file",
+   "asphalt": "game-file",
+   "boards": "sheet-category-estimate",
+   "panels": "game-file",
+   "ecomponents": "unavailable",
+   "mcomponents": "game-file"
+  },
+  "dlc": "dlc5",
+  "power": 71.575,
+  "maxKW": 1199.75,
+  "water": 6.0,
+  "hotwater": 0,
+  "wastePerWorker": 0.57875,
+  "workdays": 7373.545333131792,
+  "gravel": 220.74568157170626,
+  "bricks": 155.9375,
+  "steel": 146.4063142857794,
+  "concrete": 664.5720849564404,
+  "asphalt": 176.596545257365,
+  "boards": 88.3125,
+  "panels": 171.63759041510107,
+  "ecomponents": 0,
+  "mcomponents": 9.046616674316406,
+  "estimated": [
+   "boards",
+   "bricks",
+   "maxKW",
+   "power",
+   "wastePerWorker",
+   "water"
+  ]
+ },
+ {
   "gameId": "dlc3/h_carpenter",
   "group": {
    "de": "Fortschrittliche Industrie",
@@ -2438,11 +2873,11 @@
   "water": 8.0,
   "hotwater": 0,
   "wastePerWorker": 0.57875,
-  "workdays": 8513.715334736187,
+  "workdays": 8513.715334736185,
   "gravel": 241.24788758932735,
   "bricks": 98.55424601156156,
-  "steel": 206.46455561361194,
-  "concrete": 985.0663537052393,
+  "steel": 206.46455561361188,
+  "concrete": 985.0663537052391,
   "asphalt": 192.99831007146187,
   "boards": 32.851415337187184,
   "panels": 0,
@@ -2923,13 +3358,13 @@
   "workdays": 23681.229464151787,
   "gravel": 445.730113026236,
   "bricks": 413.23785930031346,
-  "steel": 607.9360361385327,
+  "steel": 607.9360361385326,
   "concrete": 2473.456002060543,
   "asphalt": 356.5840904209888,
   "boards": 137.7459531001045,
   "panels": 0.0,
   "ecomponents": 0.0,
-  "mcomponents": 26.21358339336812
+  "mcomponents": 26.213583393368115
  },
  {
   "gameId": "coal_mine",
@@ -3215,16 +3650,16 @@
   "water": 0.4,
   "hotwater": 0.0,
   "wastePerWorker": 0.6,
-  "workdays": 4018.4406173260677,
+  "workdays": 4018.440617326067,
   "gravel": 42.95411427406067,
-  "bricks": 199.56602600177666,
-  "steel": 95.28245818842763,
+  "bricks": 199.5660260017766,
+  "steel": 95.2824581884276,
   "concrete": 55.840348556278876,
   "asphalt": 34.36329141924854,
-  "boards": 66.52200866725889,
+  "boards": 66.52200866725887,
   "panels": 0.0,
   "ecomponents": 0.0,
-  "mcomponents": 3.1045203573937092
+  "mcomponents": 3.104520357393708
  },
  {
   "gameId": "oil_mine",
@@ -3334,16 +3769,87 @@
   "water": 10.0,
   "hotwater": 0.0,
   "wastePerWorker": 0.6,
-  "workdays": 10835.00894124023,
+  "workdays": 10835.008941240234,
   "gravel": 161.88518701949548,
   "bricks": 0.0,
-  "steel": 296.7081577393341,
+  "steel": 296.7081577393342,
   "concrete": 210.4507431253441,
   "asphalt": 129.50814961559638,
   "boards": 0.0,
   "panels": 0.0,
   "ecomponents": 0.0,
-  "mcomponents": 61.81419952902794
+  "mcomponents": 61.814199529027945
+ },
+ {
+  "gameId": "dlc5/refinery",
+  "group": {
+   "de": "Fossile Brennstoffe",
+   "en": "Fossil fuels"
+  },
+  "de": "Ölraffinerie (Kerosin)",
+  "en": "Oil refinery (Kerosene)",
+  "workers": 400.0,
+  "production": [
+   {
+    "de": "Treibstoff",
+    "en": "fuel",
+    "rate": 72.0
+   },
+   {
+    "de": "Bitumen",
+    "en": "bitumen",
+    "rate": 40.0
+   },
+   {
+    "de": "Petroleum",
+    "en": "Kerosene",
+    "rate": 60.0
+   }
+  ],
+  "consumption": [
+   {
+    "de": "Öl",
+    "en": "oil",
+    "rate": 228.0
+   }
+  ],
+  "measured": false,
+  "provenance": {
+   "workers": "game-file",
+   "production": "game-file",
+   "consumption": "game-file",
+   "power": "sheet-scaled",
+   "maxKW": "sheet-scaled",
+   "water": "sheet-scaled",
+   "hotwater": "sheet-scaled",
+   "wastePerWorker": "sheet-scaled",
+   "workdays": "game-file",
+   "gravel": "game-file",
+   "bricks": "sheet-scaled",
+   "steel": "game-file",
+   "concrete": "game-file",
+   "asphalt": "sheet-scaled",
+   "boards": "sheet-scaled",
+   "panels": "sheet-scaled",
+   "ecomponents": "sheet-scaled",
+   "mcomponents": "game-file"
+  },
+  "dlc": "dlc5",
+  "power": 28.8,
+  "maxKW": 488.0,
+  "water": 8.0,
+  "hotwater": 0.0,
+  "wastePerWorker": 0.6,
+  "workdays": 10647.457718897269,
+  "gravel": 94.80354987559357,
+  "bricks": 0.0,
+  "steel": 350.547173184454,
+  "concrete": 496.4167651146455,
+  "asphalt": 107.2,
+  "boards": 0.0,
+  "panels": 0.0,
+  "ecomponents": 0.0,
+  "mcomponents": 55.36152517685718
  },
  {
   "gameId": "heating_plant_big",
@@ -3698,16 +4204,81 @@
   "water": 0.3,
   "hotwater": 0.0,
   "wastePerWorker": 0,
-  "workdays": 1650.452665878307,
+  "workdays": 1650.4526658783072,
   "gravel": 36.39408536056162,
   "bricks": 0.0,
   "steel": 77.70430000947833,
-  "concrete": 47.3123109687301,
-  "asphalt": 29.115268288449293,
+  "concrete": 47.31231096873011,
+  "asphalt": 29.115268288449297,
   "boards": 0.0,
   "panels": 0.0,
   "ecomponents": 0.0,
   "mcomponents": 2.8093659800396558
+ },
+ {
+  "gameId": "dlc5/heating_solar",
+  "group": {
+   "de": "Heizwerk",
+   "en": "Heating plant"
+  },
+  "de": "Solarwärmekraftwerk",
+  "en": "Solar heating plant",
+  "workers": 3.0,
+  "production": [
+   {
+    "de": "Heißwasser",
+    "en": "Hot water",
+    "rate": 300.0
+   }
+  ],
+  "consumption": [],
+  "measured": false,
+  "provenance": {
+   "workers": "game-file",
+   "production": "game-file",
+   "consumption": "game-file",
+   "power": "sheet-category-estimate",
+   "maxKW": "sheet-category-estimate",
+   "water": "sheet-category-estimate",
+   "hotwater": "unavailable",
+   "wastePerWorker": "sheet-category-estimate",
+   "workdays": "game-file",
+   "gravel": "game-file",
+   "bricks": "sheet-category-estimate",
+   "steel": "game-file",
+   "concrete": "game-file",
+   "asphalt": "sheet-category-estimate",
+   "boards": "sheet-category-estimate",
+   "panels": "unavailable",
+   "ecomponents": "game-file",
+   "mcomponents": "sheet-category-estimate"
+  },
+  "dlc": "dlc5",
+  "power": 6.481,
+  "maxKW": 111.3619,
+  "water": 0.06,
+  "hotwater": 0,
+  "wastePerWorker": 0.22,
+  "workdays": 511.1950440025629,
+  "gravel": 4.235383153094939,
+  "bricks": 5.4048,
+  "steel": 16.38988472195262,
+  "concrete": 14.331924878593275,
+  "asphalt": 4.7048,
+  "boards": 1.7119,
+  "panels": 0,
+  "ecomponents": 2.9966650566771618,
+  "mcomponents": 0.4886,
+  "estimated": [
+   "asphalt",
+   "boards",
+   "bricks",
+   "maxKW",
+   "mcomponents",
+   "power",
+   "wastePerWorker",
+   "water"
+  ]
  },
  {
   "gameId": "distillery",
@@ -4408,13 +4979,13 @@
   "water": 1.61,
   "hotwater": 0.0,
   "wastePerWorker": 0.6,
-  "workdays": 1575.6981663449646,
-  "gravel": 22.94706820888986,
-  "bricks": 101.12752168658551,
+  "workdays": 1575.6981663449653,
+  "gravel": 22.947068208889863,
+  "bricks": 101.12752168658552,
   "steel": 17.23392304354492,
-  "concrete": 29.831188671556816,
+  "concrete": 29.83118867155682,
   "asphalt": 16.8,
-  "boards": 33.7091738955285,
+  "boards": 33.70917389552851,
   "panels": 0.0,
   "ecomponents": 0.0,
   "mcomponents": 0.0
@@ -4486,13 +5057,13 @@
   "workdays": 16393.515228248947,
   "gravel": 390.446720328338,
   "bricks": 471.3274810791655,
-  "steel": 425.24138577449787,
+  "steel": 425.241385774498,
   "concrete": 507.5807364268394,
   "asphalt": 0.0,
   "boards": 157.10916035972184,
   "panels": 0.0,
   "ecomponents": 0.0,
-  "mcomponents": 11.180884037049852
+  "mcomponents": 11.180884037049854
  },
  {
   "gameId": "aluminium_plant",
@@ -4549,10 +5120,10 @@
   "hotwater": 0.0,
   "wastePerWorker": 0.6,
   "workdays": 18802.37465408735,
-  "gravel": 464.46423613663654,
+  "gravel": 464.4642361366365,
   "bricks": 0.0,
   "steel": 792.4923071835631,
-  "concrete": 603.8035069776275,
+  "concrete": 603.8035069776274,
   "asphalt": 0.0,
   "boards": 0.0,
   "panels": 0.0,
@@ -4839,8 +5410,8 @@
   "workdays": 9549.726616498956,
   "gravel": 142.03448924354282,
   "bricks": 141.3558244475651,
-  "steel": 241.37528526215593,
-  "concrete": 484.6930917159229,
+  "steel": 241.37528526215596,
+  "concrete": 484.693091715923,
   "asphalt": 113.62759139483425,
   "boards": 47.118608149188375,
   "panels": 0.0,
@@ -4957,7 +5528,7 @@
   "water": 0.16,
   "hotwater": 0.0,
   "wastePerWorker": 0.6,
-  "workdays": 3150.1020969154188,
+  "workdays": 3150.1020969154183,
   "gravel": 33.394353017268116,
   "bricks": 157.26083867950948,
   "steel": 74.74247335322545,
@@ -4966,7 +5537,7 @@
   "boards": 52.420279559836494,
   "panels": 0.0,
   "ecomponents": 0.0,
-  "mcomponents": 2.3752712955047963
+  "mcomponents": 2.3752712955047954
  },
  {
   "gameId": "waste_aluminiumrecycling",
@@ -5198,7 +5769,7 @@
   "water": 0.3,
   "hotwater": 0.0,
   "wastePerWorker": 0.0,
-  "workdays": 807.0437925683697,
+  "workdays": 807.0437925683698,
   "gravel": 25.53997953171581,
   "bricks": 0.0,
   "steel": 24.672202129243274,
@@ -5207,7 +5778,7 @@
   "boards": 0.0,
   "panels": 0.0,
   "ecomponents": 0.0,
-  "mcomponents": 1.7851442151054346
+  "mcomponents": 1.7851442151054353
  },
  {
   "gameId": "dlc3/waste_gravel",
@@ -5259,13 +5830,13 @@
   "water": 0.1,
   "hotwater": 0.0,
   "wastePerWorker": 0.0,
-  "workdays": 440.42916046596093,
+  "workdays": 440.4291604659609,
   "gravel": 7.348020586568948,
   "bricks": 19.73709095533765,
   "steel": 5.994528976069703,
   "concrete": 9.552426762539634,
   "asphalt": 5.878416469255159,
-  "boards": 6.579030318445883,
+  "boards": 6.5790303184458825,
   "panels": 0.0,
   "ecomponents": 0.0,
   "mcomponents": 0.7348734597192702
@@ -5327,7 +5898,7 @@
   "boards": 15.213766439839755,
   "panels": 0.0,
   "ecomponents": 0.0,
-  "mcomponents": 2.3041132160538456
+  "mcomponents": 2.304113216053845
  },
  {
   "gameId": "waste_treatment_plant_v2",
@@ -5386,7 +5957,7 @@
   "boards": 15.213766439839755,
   "panels": 0.0,
   "ecomponents": 0.0,
-  "mcomponents": 2.3041132160538456
+  "mcomponents": 2.304113216053845
  },
  {
   "gameId": "waste_aluminiumseparation",
@@ -5593,13 +6164,13 @@
   "water": 0.5,
   "hotwater": 0.0,
   "wastePerWorker": 0,
-  "workdays": 4002.7040348584906,
+  "workdays": 4002.7040348584915,
   "gravel": 75.22123560765954,
-  "bricks": 227.98498474326016,
+  "bricks": 227.98498474326018,
   "steel": 36.0708529307509,
   "concrete": 97.78760628995741,
   "asphalt": 60.176988486127634,
-  "boards": 75.99499491442005,
+  "boards": 75.99499491442006,
   "panels": 0.0,
   "ecomponents": 0.0,
   "mcomponents": 1.5776520495507045
@@ -5753,7 +6324,7 @@
   "workdays": 573.8479954091953,
   "gravel": 10.655447811691898,
   "bricks": 0.0,
-  "steel": 23.89350493096986,
+  "steel": 23.89350493096987,
   "concrete": 13.852082155199469,
   "asphalt": 8.524358249353519,
   "boards": 0.0,
@@ -6151,13 +6722,13 @@
   "water": 1.6,
   "hotwater": 0.0,
   "wastePerWorker": 0.33,
-  "workdays": 20418.14709688594,
+  "workdays": 20418.147096885943,
   "gravel": 282.6054988243413,
-  "bricks": 162.35147973099907,
+  "bricks": 162.35147973099913,
   "steel": 769.1901160665132,
-  "concrete": 367.3871484716436,
-  "asphalt": 226.08439905947301,
-  "boards": 54.11715991033303,
+  "concrete": 367.3871484716437,
+  "asphalt": 226.08439905947304,
+  "boards": 54.117159910333044,
   "panels": 0.0,
   "ecomponents": 23.932269962197953,
   "mcomponents": 47.52970540710217
@@ -6219,8 +6790,8 @@
   "asphalt": 113.76483054361636,
   "boards": 0.0,
   "panels": 0.0,
-  "ecomponents": 3.660045685804451,
-  "mcomponents": 7.320091371608902
+  "ecomponents": 3.6600456858044508,
+  "mcomponents": 7.3200913716089016
  },
  {
   "gameId": "dlc3/power_plant_coal",
@@ -6637,7 +7208,7 @@
   "steel": 75.73449962412701,
   "concrete": 202.4198421642156,
   "asphalt": 51.02464596173187,
-  "boards": 11.240845707554778,
+  "boards": 11.24084570755478,
   "panels": 0.0,
   "ecomponents": 0.0,
   "mcomponents": 9.241458828233531
@@ -6824,7 +7395,7 @@
   "boards": 15.293311298009254,
   "panels": 0.0,
   "ecomponents": 0.0,
-  "mcomponents": 7.434473463715246
+  "mcomponents": 7.434473463715248
  },
  {
   "gameId": "water_treatment_small",
@@ -7193,6 +7764,193 @@
    "wastePerWorker",
    "water"
   ]
+ },
+ {
+  "gameId": "dlc5/lox_plant",
+  "group": {
+   "de": "Weltraumindustrie",
+   "en": "Space industry"
+  },
+  "de": "Flüssigsauerstofffabrik",
+  "en": "Liquid oxygen factory",
+  "workers": 30.0,
+  "production": [
+   {
+    "de": "Flüssigsauerstoff",
+    "en": "Liquid oxygen",
+    "rate": 1.5
+   }
+  ],
+  "consumption": [],
+  "measured": false,
+  "provenance": {
+   "workers": "game-file",
+   "production": "game-file",
+   "consumption": "game-file",
+   "power": "unavailable",
+   "maxKW": "unavailable",
+   "water": "unavailable",
+   "hotwater": "unavailable",
+   "wastePerWorker": "unavailable",
+   "workdays": "game-file",
+   "gravel": "game-file",
+   "bricks": "game-file",
+   "steel": "game-file",
+   "concrete": "game-file",
+   "asphalt": "game-file",
+   "boards": "game-file",
+   "panels": "unavailable",
+   "ecomponents": "unavailable",
+   "mcomponents": "game-file"
+  },
+  "dlc": "dlc5",
+  "power": 0,
+  "maxKW": 0,
+  "water": 0,
+  "hotwater": 0,
+  "wastePerWorker": 0,
+  "workdays": 1540.6340461242178,
+  "gravel": 43.510189374810025,
+  "bricks": 24.69217251314986,
+  "steel": 24.259669547037344,
+  "concrete": 56.563246187253036,
+  "asphalt": 34.80815149984802,
+  "boards": 8.230724171049953,
+  "panels": 0,
+  "ecomponents": 0,
+  "mcomponents": 4.411072496436169
+ },
+ {
+  "gameId": "dlc5/n2o4_plant",
+  "group": {
+   "de": "Weltraumindustrie",
+   "en": "Space industry"
+  },
+  "de": "N2O4-Werk",
+  "en": "N2O4 plant",
+  "workers": 250.0,
+  "production": [
+   {
+    "de": "N2O4",
+    "en": "N2O4",
+    "rate": 6.75
+   }
+  ],
+  "consumption": [
+   {
+    "de": "Chemikalien",
+    "en": "chemicals",
+    "rate": 3.25
+   },
+   {
+    "de": "Wasser",
+    "en": "Water",
+    "rate": 42.5
+   }
+  ],
+  "measured": false,
+  "provenance": {
+   "workers": "game-file",
+   "production": "game-file",
+   "consumption": "game-file",
+   "power": "unavailable",
+   "maxKW": "unavailable",
+   "water": "unavailable",
+   "hotwater": "unavailable",
+   "wastePerWorker": "unavailable",
+   "workdays": "game-file",
+   "gravel": "game-file",
+   "bricks": "game-file",
+   "steel": "game-file",
+   "concrete": "game-file",
+   "asphalt": "game-file",
+   "boards": "game-file",
+   "panels": "unavailable",
+   "ecomponents": "unavailable",
+   "mcomponents": "game-file"
+  },
+  "dlc": "dlc5",
+  "power": 0,
+  "maxKW": 0,
+  "water": 0,
+  "hotwater": 0,
+  "wastePerWorker": 0,
+  "workdays": 4865.189611108521,
+  "gravel": 101.00266286068872,
+  "bricks": 44.19382311677405,
+  "steel": 110.98325753242665,
+  "concrete": 212.32547076631442,
+  "asphalt": 80.80213028855097,
+  "boards": 14.731274372258016,
+  "panels": 0,
+  "ecomponents": 0,
+  "mcomponents": 18.134361807814035
+ },
+ {
+  "gameId": "dlc5/udmh_plant",
+  "group": {
+   "de": "Weltraumindustrie",
+   "en": "Space industry"
+  },
+  "de": "UDMH-Werk",
+  "en": "UDMH plant",
+  "workers": 250.0,
+  "production": [
+   {
+    "de": "UDMH",
+    "en": "UDMH",
+    "rate": 3.75
+   }
+  ],
+  "consumption": [
+   {
+    "de": "Chemikalien",
+    "en": "chemicals",
+    "rate": 3.0
+   },
+   {
+    "de": "Treibstoff",
+    "en": "fuel",
+    "rate": 3.0
+   }
+  ],
+  "measured": false,
+  "provenance": {
+   "workers": "game-file",
+   "production": "game-file",
+   "consumption": "game-file",
+   "power": "unavailable",
+   "maxKW": "unavailable",
+   "water": "unavailable",
+   "hotwater": "unavailable",
+   "wastePerWorker": "unavailable",
+   "workdays": "game-file",
+   "gravel": "game-file",
+   "bricks": "game-file",
+   "steel": "game-file",
+   "concrete": "game-file",
+   "asphalt": "game-file",
+   "boards": "game-file",
+   "panels": "unavailable",
+   "ecomponents": "unavailable",
+   "mcomponents": "game-file"
+  },
+  "dlc": "dlc5",
+  "power": 0,
+  "maxKW": 0,
+  "water": 0,
+  "hotwater": 0,
+  "wastePerWorker": 0,
+  "workdays": 5592.930090710927,
+  "gravel": 149.82627186921806,
+  "bricks": 61.64969250760305,
+  "steel": 100.39878568406053,
+  "concrete": 194.77415342998347,
+  "asphalt": 119.86101749537444,
+  "boards": 20.54989750253435,
+  "panels": 0,
+  "ecomponents": 0,
+  "mcomponents": 19.310952941793783
  },
  {
   "gameId": "dlc3/h_repair_station",

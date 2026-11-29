@@ -21,7 +21,9 @@
 // mentions, which is what makes that class of mistake visible.
 export const CATEGORY_RULES = Object.freeze([
   ['industry', ['TYPE_FACTORY', 'TYPE_ENGINE', 'TYPE_FIELD', 'TYPE_FARM',
-    'TYPE_PRODUCTION_LINE', 'TYPE_SCRAPYARD',
+    'TYPE_PRODUCTION_LINE', 'TYPE_SCRAPYARD', 'TYPE_ROCKET_TESTING',
+    'SUBTYPE_ROCKET_ASSEMBLY', 'SUBTYPE_ROCKET_ASSEMBLY_BIG',
+    'SUBTYPE_ROCKET_PARTS', 'SUBTYPE_ROCKET_PARTS_BIG',
     'TYPE_MINE_COAL', 'TYPE_MINE_IRON', 'TYPE_MINE_GRAVEL', 'TYPE_MINE_URANIUM',
     'TYPE_MINE_BAUXITE', 'TYPE_MINE_OIL', 'TYPE_MINE_WOOD']],
   // Water wells are flagged as mines but they supply the republic's water, so
@@ -129,7 +131,7 @@ export function categoryForSaveType(type, index) {
   const clean = String(type).replace(/^MIRRORZ_/, '').toLowerCase();
   const direct = index.get(clean);
   if (direct) return displayGroupFor(direct);
-  for (const prefix of ['cwc', 'dlc1', 'dlc2', 'dlc3']) {
+  for (const prefix of ['cwc', 'dlc1', 'dlc2', 'dlc3', 'dlc4', 'dlc5']) {
     if (clean.startsWith(`${prefix}_`)) {
       const mapped = index.get(`${prefix}/${clean.slice(prefix.length + 1)}`);
       if (mapped) return displayGroupFor(mapped);

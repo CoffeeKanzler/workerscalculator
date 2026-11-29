@@ -164,7 +164,7 @@ test('evaluateLaunchCost computes complete cost and contract profit when propell
   assert.ok(Math.abs(cost.profitPerWorkday - cost.netProfit / 590) < 1e-9);
 });
 
-test('evaluateLaunchCadence sizes propellant plants when present and marks absent DLC5 plants unavailable', () => {
+test('evaluateLaunchCadence sizes real DLC5 propellant plants and marks absent plants unavailable', () => {
   const bp = customLaunchBlueprint({
     name: 'Quarterly R-7',
     propellantFamily: 'r7',
@@ -174,32 +174,70 @@ test('evaluateLaunchCadence sizes propellant plants when present and marks absen
   });
   const eco = economyWithSpacePrices();
 
-  // Against current pre-dlc5 production dataset: steel has a producer, lox does not yet.
-  const preDlc = evaluateLaunchCadence(bp, { launches: 4, periodDays: 365 }, gameProd, eco, { productivity: 1 });
+  // Without DLC5 buildings, steel has a producer and lox is cleanly unavailable.
+  const withoutDlc5 = gameProd.filter(b => b.dlc !== 'dlc5');
+  const preDlc = evaluateLaunchCadence(bp, { launches: 4, periodDays: 365 }, withoutDlc5, eco, { productivity: 1 });
   const loxPre = preDlc.propellantDemand.find(r => r.key === 'lox');
   const steelPre = preDlc.materialDemand.find(r => r.key === 'steel');
   assert.equal(loxPre.producer, null);
   assert.ok(steelPre.producer && steelPre.producer.neededBuildings >= 1);
   assert.ok(Math.abs(preDlc.workdaysPerDay - 8) < 1e-9);
 
-  // With a DLC5 LOX plant present, cadence sizes exact buildings and shifts.
-  const withLoxPlant = [
-    ...gameProd,
-    {
-      gameId: 'dlc5/lox_plant',
-      de: 'Flüssigsauerstofffabrik',
-      en: 'Liquid oxygen factory',
-      workers: 25,
-      production: [{ de: 'Flüssigsauerstoff', en: 'Liquid oxygen', rate: 1.5 }],
-      consumption: [],
-    },
-  ];
-  const postDlc = evaluateLaunchCadence(bp, { launches: 4, periodDays: 365 }, withLoxPlant, eco, { productivity: 1 });
+  // Against shipped DLC5 production dataset: sizes dlc5/lox_plant and dlc5/refinery directly.
+  const postDlc = evaluateLaunchCadence(bp, { launches: 4, periodDays: 365 }, gameProd, eco, { productivity: 1 });
   const loxPost = postDlc.propellantDemand.find(r => r.key === 'lox');
-  // 4 * 180 / 365 = 1.9726 t/day -> needs ceil(1.9726 / 1.5) = 2 plants, 50 workers/shift
+  const keroPost = postDlc.propellantDemand.find(r => r.key === 'kerosene');
+  // 4 * 180 / 365 = 1.9726 t/day -> needs ceil(1.9726 / 1.5) = 2 plants, 60 workers/shift (30w each)
   assert.equal(loxPost.producer.gameId, 'dlc5/lox_plant');
   assert.equal(loxPost.producer.neededBuildings, 2);
-  assert.equal(loxPost.producer.workersPerShift, 50);
+  assert.equal(loxPost.producer.workersPerShift, 60);
+  assert.equal(keroPost.producer.gameId, 'dlc5/refinery');
+  assert.equal(keroPost.producer.neededBuildings, 1);
+});
+
+test('shipped DLC5 space_hardware.json resolves all 31 rockets with exact game recipes and propellant splits', () => {
+  const shipped = JSON.parse(readFileSync(new URL('../data/game/space_hardware.json', import.meta.url), 'utf8'));
+  const catalog = classifySpaceHardware(shipped);
+  assert.equal(catalog.rockets.length, 31);
+  assert.equal(catalog.playableRockets.length, 21);
+  assert.equal(catalog.parts.length, 34);
+  assert.equal(catalog.spacecraft.length, 22);
+
+  for (const rocket of catalog.rockets) {
+    const bp = resolveRocketBlueprint(rocket, catalog.byId);
+    assert.deepEqual(bp.missingPartIds, [], `${rocket.id} has missing part refs`);
+    assert.equal(bp.dataCompleteness, 'complete', `${rocket.id} should resolve completely`);
+    assert.ok(bp.workdays > 0, `${rocket.id} should have assembly + parts workdays`);
+    assert.ok(Object.keys(bp.propellants).length === 2, `${rocket.id} should resolve fuel + oxidizer`);
+  }
+
+  // R7 - Sputnik 1: 254 t total fuel -> 0.333 kerosene / 0.666 lox
+  const sputnik = resolveRocketBlueprint(catalog.byId.get('rocket_r7_8K71PS_Sputnik1'), catalog.byId);
+  assert.equal(sputnik.propellantFamily, 'r7');
+  assert.equal(sputnik.totalFuelCapacity, 254);
+  assert.ok(Math.abs(sputnik.propellants.kerosene - Math.fround(254 * Math.fround(0.333))) < 1e-4);
+  assert.ok(Math.abs(sputnik.propellants.lox - Math.fround(254 * Math.fround(0.666))) < 1e-4);
+  assert.equal(sputnik.unlockedBy, 'space_sputnik');
+  assert.equal(sputnik.orbitalLimits.maxHeight, 220);
+
+  // Proton - Cargo (Western Countries): border payload is not manufactured, 307 t UDMH/N2O4
+  const cargoWest = resolveRocketBlueprint(catalog.byId.get('rocket_proton_cargo_west'), catalog.byId);
+  assert.equal(cargoWest.propellantFamily, 'proton');
+  assert.equal(cargoWest.spaceCargo, 'west');
+  assert.equal(cargoWest.totalFuelCapacity, 307);
+  assert.equal(cargoWest.resolvedParts.find(p => p.id === 'space_cargo_west')?.borderPayload, true);
+
+  // Full 6-launch MIR Space Station manifest rolls up all 6 Proton launches cleanly
+  const mirRows = [
+    'rocket_proton_mir_core', 'rocket_proton_mir_kvant-1', 'rocket_proton_mir_kvant-2',
+    'rocket_proton_mir_kristall', 'rocket_proton_mir_spektr', 'rocket_proton_mir_priroda',
+  ].map(rocketId => ({ rocketId, count: 1 }));
+  const eco = economyWithSpacePrices({ sellRUB: { udmh: 6000, n2o4: 4000 } });
+  const mir = evaluateLaunchProgram(mirRows, catalog.byId, eco, { currency: 'RUB' });
+  assert.equal(mir.totals.launches, 6);
+  assert.equal(mir.totals.costCompleteness, 'complete');
+  assert.ok(mir.totals.propellants.udmh > 600);
+  assert.ok(mir.totals.propellants.n2o4 > 1200);
 });
 
 test('evaluateLaunchProgram rolls up multi-launch mission manifests', () => {
