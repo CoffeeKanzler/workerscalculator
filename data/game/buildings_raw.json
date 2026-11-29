@@ -320,8 +320,8 @@
    "gravel": 390.446720328338,
    "bricks": 471.3274810791655,
    "boards": 157.10916035972184,
-   "steel": 425.241385774498,
-   "mcomponents": 11.180884037049854
+   "steel": 425.24138577449787,
+   "mcomponents": 11.180884037049852
   },
   "electricWorkerFactors": {},
   "de": "Aluminiumoxid-Fabrik",
@@ -1649,7 +1649,7 @@
    "workers": 5676.6985872832365,
    "concrete": 738.5826344760841,
    "gravel": 69.81905645035613,
-   "asphalt": 55.85524516028491,
+   "asphalt": 55.8552451602849,
    "steel": 254.0438582977039,
    "mcomponents": 5.89201437927787
   },
@@ -1684,7 +1684,7 @@
    "workers": 5444.013879500273,
    "concrete": 738.5826344760841,
    "gravel": 69.81905645035613,
-   "asphalt": 55.85524516028491,
+   "asphalt": 55.8552451602849,
    "steel": 245.8314568465405,
    "mcomponents": 4.181097410285495
   },
@@ -1719,7 +1719,7 @@
    "workers": 5444.013879500273,
    "concrete": 738.5826344760841,
    "gravel": 69.81905645035613,
-   "asphalt": 55.85524516028491,
+   "asphalt": 55.8552451602849,
    "steel": 245.8314568465405,
    "mcomponents": 4.181097410285495
   },
@@ -1761,8 +1761,8 @@
    "asphalt": 38.4807775991098,
    "bricks": 52.08388371946815,
    "boards": 17.361294573156048,
-   "steel": 45.02807348921233,
-   "mcomponents": 5.760939036233582
+   "steel": 45.02807348921232,
+   "mcomponents": 5.760939036233581
   },
   "electricWorkerFactors": {},
   "de": "Chemieanlage",
@@ -3006,13 +3006,13 @@
   "attractiveScore": 2.4,
   "storages": {},
   "constructionResources": {
-   "workers": 170.21093313941324,
-   "concrete": 8.673731872545577,
-   "gravel": 6.6721014404196755,
-   "asphalt": 5.33768115233574,
-   "steel": 3.155823518990315,
-   "prefabpanels": 3.5064705766559054,
-   "boards": 1.7532352883279527
+   "workers": 568.5386006569294,
+   "concrete": 28.91243957515193,
+   "gravel": 22.24033813473225,
+   "asphalt": 17.7922705077858,
+   "steel": 3.5064705766559054,
+   "prefabpanels": 7.012941153311811,
+   "boards": 17.53235288327953
   },
   "electricWorkerFactors": {},
   "de": "Strandcafé",
@@ -3035,13 +3035,13 @@
   "attractiveScore": 3.6,
   "storages": {},
   "constructionResources": {
-   "workers": 1294.8446312814212,
-   "concrete": 124.86495775887991,
-   "gravel": 25.517931924282784,
+   "workers": 683.4755764074428,
+   "concrete": 81.2406533353099,
+   "gravel": 24.073520683285643,
    "asphalt": 9.629408273314258,
-   "steel": 42.6910562644399,
-   "bricks": 24.312845721332707,
-   "boards": 8.104281907110902
+   "steel": 12.372757574380008,
+   "bricks": 8.172830691333584,
+   "boards": 2.7242768971111944
   },
   "electricWorkerFactors": {},
   "de": "Café - Der Ausblick",
@@ -3069,7 +3069,7 @@
    "gravel": 2.2323181941873873,
    "asphalt": 1.7858545553499097,
    "steel": 1.0570776024011104,
-   "mcomponents": 0.2202245005002313
+   "mcomponents": 0.22022450050023135
   },
   "electricWorkerFactors": {},
   "de": "Teetassen Karussell",
@@ -3081,15 +3081,15 @@
   "types": [
    "TYPE_ATTRACTION"
   ],
-  "workers": 2.0,
+  "workers": 10.0,
   "professors": 0,
   "production": {},
   "consumption": {},
   "consumptionPerSecond": {},
   "livingSpace": 0,
-  "citizenAbleServe": 17.0,
+  "citizenAbleServe": 8.0,
   "qualityOfLiving": null,
-  "attractiveScore": 3.6,
+  "attractiveScore": 4.0,
   "storages": {},
   "constructionResources": {
    "workers": 711.2254777134581,
@@ -3122,12 +3122,12 @@
   "attractiveScore": 4.8,
   "storages": {},
   "constructionResources": {
-   "workers": 2249.0527777559373,
+   "workers": 1419.273599148525,
    "concrete": 48.71380003845809,
    "gravel": 37.47215387573699,
    "asphalt": 29.977723100589593,
-   "steel": 27.96829100959721,
-   "prefabpanels": 255.31667034074238,
+   "steel": 15.20245749256009,
+   "prefabpanels": 127.65833517037119,
    "boards": 1.0297824873349054e-05
   },
   "electricWorkerFactors": {},
@@ -3339,24 +3339,24 @@
   "types": [
    "TYPE_ATTRACTION"
   ],
-  "workers": 18.0,
+  "workers": 10.0,
   "professors": 0,
   "production": {},
   "consumption": {},
   "consumptionPerSecond": {},
   "livingSpace": 0,
-  "citizenAbleServe": 5.0,
+  "citizenAbleServe": 9.0,
   "qualityOfLiving": null,
   "attractiveScore": 1.8,
   "storages": {},
   "constructionResources": {
-   "workers": 716.8670513294688,
-   "concrete": 31.076002667600534,
-   "gravel": 14.045598393912016,
-   "asphalt": 11.236478715129612,
-   "steel": 8.526503972971591,
-   "bricks": 37.285017470588855,
-   "boards": 12.42833915686295
+   "workers": 1152.6992810558122,
+   "concrete": 49.335280579686156,
+   "gravel": 28.091196787824032,
+   "asphalt": 22.472957430259225,
+   "steel": 18.268523962251557,
+   "bricks": 46.60627183823606,
+   "boards": 15.535423946078687
   },
   "electricWorkerFactors": {},
   "de": "Hallenbad",
@@ -3368,23 +3368,24 @@
   "types": [
    "TYPE_ATTRACTION"
   ],
-  "workers": 2.0,
+  "workers": 5.0,
   "professors": 0,
   "production": {},
   "consumption": {},
   "consumptionPerSecond": {},
   "livingSpace": 0,
-  "citizenAbleServe": 17.0,
+  "citizenAbleServe": 5.0,
   "qualityOfLiving": null,
   "attractiveScore": 3.1,
   "storages": {},
   "constructionResources": {
-   "workers": 168.08177274272947,
-   "concrete": 10.492068461326859,
-   "gravel": 8.070821893328352,
-   "asphalt": 6.456657514662682,
-   "steel": 1.6595098003342645,
-   "mcomponents": 0.3457312084029718
+   "workers": 348.96027394317275,
+   "concrete": 11.352415552149868,
+   "gravel": 8.73262734780759,
+   "asphalt": 6.986101878246072,
+   "bricks": 18.683216890805046,
+   "boards": 6.2277389636016816,
+   "steel": 2.3354021113506307
   },
   "electricWorkerFactors": {},
   "de": "Autoscooter",
@@ -3536,14 +3537,14 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1436.7774850158357,
+   "workers": 1436.7774850158355,
    "concrete": 24.299674870866234,
    "gravel": 18.692057592974024,
    "asphalt": 14.95364607437922,
    "bricks": 60.95486689283704,
    "boards": 20.318288964279013,
-   "steel": 29.459660441887326,
-   "mcomponents": 2.4335744996131647
+   "steel": 29.459660441887323,
+   "mcomponents": 2.4335744996131643
   },
   "electricWorkerFactors": {},
   "de": "Betonwerk",
@@ -3574,14 +3575,14 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1436.7774850158357,
+   "workers": 1436.7774850158355,
    "concrete": 24.299674870866234,
    "gravel": 18.692057592974024,
    "asphalt": 14.95364607437922,
    "bricks": 60.95486689283704,
    "boards": 20.318288964279013,
-   "steel": 29.459660441887326,
-   "mcomponents": 2.4335744996131647
+   "steel": 29.459660441887323,
+   "mcomponents": 2.4335744996131643
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_concrete_plant",
@@ -4492,9 +4493,9 @@
    "concrete": 71.33233262454453,
    "gravel": 33.248011997581,
    "asphalt": 26.5984095980648,
-   "bricks": 45.99804604530967,
-   "boards": 15.332682015103224,
-   "steel": 12.138373261956719
+   "bricks": 45.998046045309664,
+   "boards": 15.33268201510322,
+   "steel": 12.138373261956716
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_demolition_office",
@@ -5035,13 +5036,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 3424.299231531983,
+   "workers": 3424.2992315319825,
    "concrete": 300.5755750728368,
    "gravel": 28.42399832357657,
    "asphalt": 22.739198658861255,
-   "bricks": 143.7951148648294,
-   "boards": 47.931704954943136,
-   "steel": 82.19620735349129,
+   "bricks": 143.79511486482937,
+   "boards": 47.93170495494313,
+   "steel": 82.19620735349127,
    "mcomponents": 0.8973305836893107
   },
   "electricWorkerFactors": {
@@ -5238,7 +5239,7 @@
    "bricks": 32.7514354807123,
    "boards": 10.917145160237435,
    "steel": 61.21613037586856,
-   "mcomponents": 2.4450629786799674
+   "mcomponents": 2.445062978679968
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_farm",
@@ -5358,7 +5359,6 @@
    "workers": 71.44478820426276,
    "concrete": 9.038239672987878,
    "gravel": 0.2899951317065383,
-   "asphalt": 0.23199610536523063,
    "steel": 4.432959331124093
   },
   "electricWorkerFactors": {},
@@ -6011,7 +6011,6 @@
    "workers": 10.117241218198874,
    "concrete": 0.38090023847276994,
    "gravel": 0.29300018344059225,
-   "asphalt": 0.2344001467524738,
    "steel": 0.5086434192524436
   },
   "electricWorkerFactors": {},
@@ -6038,7 +6037,6 @@
    "workers": 7.088962598737766,
    "concrete": 0.3049693209800084,
    "gravel": 0.23459178536923722,
-   "asphalt": 0.18767342829538977,
    "steel": 0.3173409616177073
   },
   "electricWorkerFactors": {},
@@ -6065,7 +6063,6 @@
    "workers": 4.80226507638797,
    "concrete": 0.2233335401162881,
    "gravel": 0.17179503085868314,
-   "asphalt": 0.13743602468694652,
    "steel": 0.19780796564513087
   },
   "electricWorkerFactors": {},
@@ -6092,7 +6089,6 @@
    "workers": 4.86232009533064,
    "concrete": 0.23228306628040457,
    "gravel": 0.17867928175415737,
-   "asphalt": 0.14294342540332589,
    "steel": 0.19396718835718035
   },
   "electricWorkerFactors": {},
@@ -6484,12 +6480,12 @@
    "RESOURCE_TRANSPORT_OIL": 1.0
   },
   "constructionResources": {
-   "workers": 3543.4688742857006,
+   "workers": 3543.4688742857,
    "concrete": 456.5469202417962,
    "gravel": 95.42338152197397,
    "asphalt": 76.33870521757918,
    "steel": 96.7710500155111,
-   "mcomponents": 4.417428778646723
+   "mcomponents": 4.417428778646722
   },
   "electricWorkerFactors": {},
   "de": "Hafen für Flüssiggüter",
@@ -7062,10 +7058,10 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1650.4526658783072,
-   "concrete": 47.31231096873011,
+   "workers": 1650.452665878307,
+   "concrete": 47.3123109687301,
    "gravel": 36.39408536056162,
-   "asphalt": 29.115268288449297,
+   "asphalt": 29.115268288449293,
    "steel": 77.70430000947833,
    "mcomponents": 2.8093659800396558
   },
@@ -7127,13 +7123,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1839.5241224583065,
+   "workers": 1839.524122458306,
    "concrete": 29.20550532689103,
    "gravel": 22.465773328377715,
    "asphalt": 17.97261866270217,
-   "bricks": 110.44302014545949,
-   "boards": 36.81434004848649,
-   "steel": 21.35957590061585,
+   "bricks": 110.44302014545946,
+   "boards": 36.814340048486486,
+   "steel": 21.359575900615848,
    "mcomponents": 1.5737913296736283
   },
   "electricWorkerFactors": {},
@@ -7990,11 +7986,10 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 246.04454828350535,
-   "concrete": 38.2178280806353,
-   "gravel": 3.652805938851423,
-   "asphalt": 2.9222447510811387,
-   "steel": 11.083949340042539
+   "workers": 248.7463299502031,
+   "concrete": 38.990973815746635,
+   "gravel": 3.4261388117274767,
+   "steel": 11.43757572328277
   },
   "electricWorkerFactors": {},
   "de": "Sowjetisches Emblem",
@@ -8017,11 +8012,10 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 80.9616545440525,
-   "concrete": 12.54646957060445,
-   "gravel": 1.2240150751733874,
-   "asphalt": 0.9792120601387099,
-   "steel": 3.6280373286807235
+   "workers": 75.30546121089805,
+   "concrete": 11.830640016793655,
+   "gravel": 1.0172193925384907,
+   "steel": 3.480006461890744
   },
   "electricWorkerFactors": {},
   "de": "Sowjetisches Symbol Beton & Kupfer",
@@ -8044,11 +8038,10 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 306.41751797784775,
-   "concrete": 57.383135133182954,
-   "gravel": 5.014359410971774,
-   "asphalt": 4.011487528777419,
-   "steel": 11.560106340663555
+   "workers": 303.03225231398017,
+   "concrete": 56.812810712578944,
+   "gravel": 4.927142398248348,
+   "steel": 11.456255817012748
   },
   "electricWorkerFactors": {},
   "de": "Sowjetisches Beton Symbol",
@@ -8071,11 +8064,10 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 419.7526385955679,
-   "concrete": 68.75117711277176,
-   "gravel": 4.75864628279914,
-   "asphalt": 3.806917026239312,
-   "steel": 19.907025391633187
+   "workers": 386.34552639308276,
+   "concrete": 63.743776853482785,
+   "gravel": 4.046787209933705,
+   "steel": 18.608212471090127
   },
   "electricWorkerFactors": {},
   "de": "Roter Stern Denkmal",
@@ -9043,9 +9035,9 @@
    "concrete": 33.793896647520626,
    "gravel": 25.995305113477404,
    "asphalt": 20.796244090781922,
-   "bricks": 158.04390613352084,
-   "boards": 52.68130204450694,
-   "steel": 19.755488266690104
+   "bricks": 158.04390613352086,
+   "boards": 52.68130204450695,
+   "steel": 19.755488266690108
   },
   "electricWorkerFactors": {
    "living": 1.0
@@ -9081,9 +9073,9 @@
    "concrete": 33.793896647520626,
    "gravel": 25.995305113477404,
    "asphalt": 20.796244090781922,
-   "bricks": 158.04390613352084,
-   "boards": 52.68130204450694,
-   "steel": 19.755488266690104
+   "bricks": 158.04390613352086,
+   "boards": 52.68130204450695,
+   "steel": 19.755488266690108
   },
   "electricWorkerFactors": {
    "living": 1.0
@@ -9116,13 +9108,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 2917.1790760941885,
+   "workers": 2917.1790760941894,
    "concrete": 207.64219339439353,
    "gravel": 25.995305113477404,
    "asphalt": 20.796244090781922,
-   "bricks": 63.217562453408334,
-   "boards": 21.07252081780278,
-   "steel": 82.689350902456,
+   "bricks": 63.21756245340835,
+   "boards": 21.072520817802783,
+   "steel": 82.68935090245601,
    "mcomponents": 7.349203971333283
   },
   "electricWorkerFactors": {
@@ -9464,7 +9456,9 @@
   "qualityOfLiving": null,
   "attractiveScore": null,
   "storages": {
-   "RESOURCE_TRANSPORT_OIL": 1.0
+   "RESOURCE_TRANSPORT_OIL": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0
   },
   "constructionResources": {
    "workers": 373.91155831405723,
@@ -9494,7 +9488,9 @@
   "qualityOfLiving": null,
   "attractiveScore": null,
   "storages": {
-   "RESOURCE_TRANSPORT_OIL": 1.0
+   "RESOURCE_TRANSPORT_OIL": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0
   },
   "constructionResources": {
    "workers": 373.91155831405723,
@@ -9524,7 +9520,9 @@
   "qualityOfLiving": null,
   "attractiveScore": null,
   "storages": {
-   "RESOURCE_TRANSPORT_OIL": 1.0
+   "RESOURCE_TRANSPORT_OIL": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0
   },
   "constructionResources": {
    "workers": 553.9169444277327,
@@ -9554,7 +9552,9 @@
   "qualityOfLiving": null,
   "attractiveScore": null,
   "storages": {
-   "RESOURCE_TRANSPORT_OIL": 1.0
+   "RESOURCE_TRANSPORT_OIL": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0
   },
   "constructionResources": {
    "workers": 553.9169444277327,
@@ -9598,8 +9598,8 @@
    "asphalt": 18.21747317202197,
    "bricks": 37.733513103115754,
    "boards": 12.577837701038584,
-   "steel": 26.374109434956367,
-   "mcomponents": 4.511962561888937
+   "steel": 26.37410943495636,
+   "mcomponents": 4.511962561888936
   },
   "electricWorkerFactors": {},
   "de": "Kunststofffabrik",
@@ -9787,11 +9787,11 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 7631.57757237221,
+   "workers": 7631.577572372211,
    "concrete": 871.0824859935399,
-   "gravel": 142.20603817952042,
-   "asphalt": 113.76483054361634,
-   "steel": 287.420833941883,
+   "gravel": 142.20603817952045,
+   "asphalt": 113.76483054361636,
+   "steel": 287.4208339418831,
    "mcomponents": 7.320091371608902,
    "ecomponents": 3.660045685804451
   },
@@ -9820,11 +9820,11 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 7631.57757237221,
+   "workers": 7631.577572372211,
    "concrete": 871.0824859935399,
-   "gravel": 142.20603817952042,
-   "asphalt": 113.76483054361634,
-   "steel": 287.420833941883,
+   "gravel": 142.20603817952045,
+   "asphalt": 113.76483054361636,
+   "steel": 287.4208339418831,
    "mcomponents": 7.320091371608902,
    "ecomponents": 3.660045685804451
   },
@@ -9964,9 +9964,9 @@
    "workers": 8413.522714332685,
    "concrete": 153.72912496188926,
    "gravel": 34.90855001289643,
-   "steel": 285.70937747397335,
+   "steel": 285.7093774739734,
    "mcomponents": 9.789143917969621,
-   "ecomponents": 44.60352894852464
+   "ecomponents": 44.603528948524655
   },
   "electricWorkerFactors": {},
   "de": "Solarkraftwerk",
@@ -10051,13 +10051,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 6338.666293505062,
+   "workers": 6338.666293505063,
    "concrete": 125.15024723608057,
    "gravel": 96.26942095083122,
    "asphalt": 77.01553676066497,
-   "bricks": 419.5392839350794,
-   "boards": 139.8464279783598,
-   "steel": 52.44241049188493
+   "bricks": 419.5392839350795,
+   "boards": 139.84642797835983,
+   "steel": 52.442410491884935
   },
   "electricWorkerFactors": {},
   "de": "Gefängnis",
@@ -10095,10 +10095,10 @@
    "concrete": 550.7177526674797,
    "gravel": 423.62904051344583,
    "asphalt": 338.9032324107567,
-   "bricks": 857.9823920076963,
-   "boards": 285.9941306692321,
+   "bricks": 857.9823920076961,
+   "boards": 285.99413066923205,
    "steel": 528.6714672419653,
-   "prefabpanels": 357.49266333654015,
+   "prefabpanels": 357.4926633365401,
    "mcomponents": 13.748213726206853
   },
   "electricWorkerFactors": {
@@ -10436,7 +10436,9 @@
   "qualityOfLiving": null,
   "attractiveScore": null,
   "storages": {
-   "RESOURCE_TRANSPORT_OIL": 1.0
+   "RESOURCE_TRANSPORT_OIL": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0
   },
   "constructionResources": {
    "workers": 789.0577815055725,
@@ -10571,7 +10573,7 @@
    "workers": 638.6007635458517,
    "concrete": 83.85252192355253,
    "gravel": 24.055482452746094,
-   "steel": 15.396021490695091
+   "steel": 15.396021490695093
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_production_train",
@@ -10687,7 +10689,7 @@
   },
   "constructionResources": {
    "workers": 2255.782095780785,
-   "concrete": 240.44480405789886,
+   "concrete": 240.44480405789892,
    "gravel": 39.621556061573216,
    "asphalt": 31.69724484925857,
    "steel": 71.26918474214227,
@@ -10717,10 +10719,10 @@
   },
   "constructionResources": {
    "workers": 2340.943735276772,
-   "concrete": 258.68649334458934,
+   "concrete": 258.6864933445893,
    "gravel": 39.868491762786554,
    "asphalt": 31.894793410229244,
-   "steel": 75.34206494103161,
+   "steel": 75.3420649410316,
    "mcomponents": 5.901876500358535
   },
   "electricWorkerFactors": {},
@@ -11682,6 +11684,35 @@
   "en": "Road vehicles depot"
  },
  {
+  "id": "road_depo_big2",
+  "nameId": 1600,
+  "types": [
+   "TYPE_ROADDEPO"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 1028.6512668899893,
+   "concrete": 59.53889081482472,
+   "gravel": 45.799146780634395,
+   "asphalt": 36.63931742450752,
+   "bricks": 23.135054604108873,
+   "boards": 7.711684868036292,
+   "steel": 8.17909933703384
+  },
+  "electricWorkerFactors": {},
+  "de": "Depot für Straßenfahrzeuge",
+  "en": "Road vehicles depot"
+ },
+ {
   "id": "road_pumping_station",
   "nameId": 6055,
   "types": [
@@ -11697,7 +11728,9 @@
   "qualityOfLiving": null,
   "attractiveScore": null,
   "storages": {
-   "RESOURCE_TRANSPORT_OIL": 1.0
+   "RESOURCE_TRANSPORT_OIL": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0
   },
   "constructionResources": {
    "workers": 353.8168570270825,
@@ -11727,7 +11760,9 @@
   "qualityOfLiving": null,
   "attractiveScore": null,
   "storages": {
-   "RESOURCE_TRANSPORT_OIL": 1.0
+   "RESOURCE_TRANSPORT_OIL": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0
   },
   "constructionResources": {
    "workers": 353.8168570270825,
@@ -11758,7 +11793,9 @@
   "qualityOfLiving": null,
   "attractiveScore": null,
   "storages": {
-   "RESOURCE_TRANSPORT_OIL": 1.0
+   "RESOURCE_TRANSPORT_OIL": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0
   },
   "constructionResources": {
    "workers": 353.8168570270825,
@@ -12352,7 +12389,7 @@
    "gravel": 63.78080745216484,
    "asphalt": 51.02464596173187,
    "bricks": 33.722537122664335,
-   "boards": 11.24084570755478,
+   "boards": 11.240845707554778,
    "steel": 75.73449962412701,
    "mcomponents": 9.241458828233531
   },
@@ -12752,8 +12789,8 @@
    "asphalt": 113.62759139483425,
    "bricks": 141.3558244475651,
    "boards": 47.118608149188375,
-   "steel": 241.3752852621559,
-   "mcomponents": 32.39854621250038
+   "steel": 241.37528526215593,
+   "mcomponents": 32.398546212500385
   },
   "electricWorkerFactors": {},
   "de": "Stahlwerk",
@@ -12789,8 +12826,8 @@
    "asphalt": 113.62759139483425,
    "bricks": 141.3558244475651,
    "boards": 47.118608149188375,
-   "steel": 241.3752852621559,
-   "mcomponents": 32.39854621250038
+   "steel": 241.37528526215593,
+   "mcomponents": 32.398546212500385
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_steel_mill",
@@ -12904,13 +12941,13 @@
    "RESOURCE_TRANSPORT_COOLER": 150.0
   },
   "constructionResources": {
-   "workers": 198.10405941333187,
-   "concrete": 4.330463813083831,
-   "gravel": 3.3311260100644855,
-   "asphalt": 2.6649008080515886,
-   "bricks": 10.063794171329505,
-   "boards": 3.354598057109835,
-   "steel": 3.522012806622952
+   "workers": 232.0904804539363,
+   "concrete": 5.034210941462431,
+   "gravel": 3.872469954971101,
+   "asphalt": 3.097975963976881,
+   "bricks": 11.860474132362697,
+   "boards": 3.953491377454232,
+   "steel": 4.108018534222196
   },
   "electricWorkerFactors": {},
   "de": "Fleischlagerung",
@@ -12970,7 +13007,7 @@
    "concrete": 8.843932125228541,
    "gravel": 6.803024711714263,
    "asphalt": 5.44241976937141,
-   "steel": 19.09335734960297,
+   "steel": 19.093357349602975,
    "mcomponents": 0.33966103031839234
   },
   "electricWorkerFactors": {},
@@ -12995,13 +13032,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1382.7244394225247,
+   "workers": 1201.5802126309786,
    "concrete": 32.110845765140304,
    "gravel": 24.700650588569463,
    "asphalt": 19.76052047085557,
    "bricks": 67.35294832324715,
    "boards": 22.450982774415714,
-   "steel": 25.10345521857462
+   "steel": 11.755985876039638
   },
   "electricWorkerFactors": {},
   "de": "Technische Dienste",
@@ -13053,13 +13090,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 785.2372811968105,
+   "workers": 733.4362325417729,
    "concrete": 23.778157517506052,
    "gravel": 18.29089039808158,
    "asphalt": 14.632712318465263,
    "bricks": 32.688968878970805,
    "boards": 10.896322959656935,
-   "steel": 13.628419546325656
+   "steel": 9.811500171743933
   },
   "electricWorkerFactors": {},
   "de": "Technische Dienste",
@@ -13453,13 +13490,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 7065.801406266206,
-   "concrete": 520.8001052098971,
+   "workers": 7065.801406266205,
+   "concrete": 520.800105209897,
    "gravel": 165.82226041827766,
    "asphalt": 132.65780833462213,
-   "steel": 201.17508712086243,
+   "steel": 201.17508712086237,
    "bricks": 166.48972727243785,
-   "boards": 55.496575757479285
+   "boards": 55.49657575747928
   },
   "electricWorkerFactors": {},
   "de": "Zentrale der kommunistischen Partei",
@@ -13483,13 +13520,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 7065.801406266206,
-   "concrete": 520.8001052098971,
+   "workers": 7065.801406266205,
+   "concrete": 520.800105209897,
    "gravel": 165.82226041827766,
    "asphalt": 132.65780833462213,
-   "steel": 201.17508712086243,
+   "steel": 201.17508712086237,
    "bricks": 166.48972727243785,
-   "boards": 55.496575757479285
+   "boards": 55.49657575747928
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_headquarters_communist_party",
@@ -13514,13 +13551,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 5186.074899437733,
-   "concrete": 469.8789545022695,
+   "workers": 5186.074899437734,
+   "concrete": 469.8789545022696,
    "gravel": 109.82799107232921,
    "asphalt": 87.86239285786337,
-   "steel": 159.0907935162811,
-   "bricks": 107.05174890815178,
-   "boards": 35.68391630271726
+   "steel": 159.09079351628114,
+   "bricks": 107.0517489081518,
+   "boards": 35.683916302717265
   },
   "electricWorkerFactors": {},
   "de": "Technische Universität",
@@ -13544,13 +13581,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 5186.074899437733,
-   "concrete": 469.8789545022695,
+   "workers": 5186.074899437734,
+   "concrete": 469.8789545022696,
    "gravel": 109.82799107232921,
    "asphalt": 87.86239285786337,
-   "steel": 159.0907935162811,
-   "bricks": 107.05174890815178,
-   "boards": 35.68391630271726
+   "steel": 159.09079351628114,
+   "bricks": 107.0517489081518,
+   "boards": 35.683916302717265
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_university_technical",
@@ -13650,10 +13687,10 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 515.1108195369686,
-   "concrete": 25.431738184372563,
-   "gravel": 19.562875526440433,
-   "asphalt": 15.650300421152346,
+   "workers": 515.1108195369687,
+   "concrete": 25.43173818437257,
+   "gravel": 19.562875526440436,
+   "asphalt": 15.65030042115235,
    "steel": 14.78365320297192,
    "mcomponents": 0.6750193671576593
   },
@@ -13869,10 +13906,10 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1182.4749647096498,
-   "concrete": 37.58863612241281,
-   "gravel": 28.914335478779087,
-   "asphalt": 23.131468383023268,
+   "workers": 1182.47496470965,
+   "concrete": 37.588636122412815,
+   "gravel": 28.91433547877909,
+   "asphalt": 23.13146838302327,
    "steel": 58.827900870758185,
    "mcomponents": 1.0603176552674896
   },
@@ -13943,7 +13980,7 @@
    "concrete": 13.852082155199469,
    "gravel": 10.655447811691898,
    "asphalt": 8.524358249353519,
-   "steel": 23.89350493096987,
+   "steel": 23.89350493096986,
    "mcomponents": 1.7709066800049487
   },
   "electricWorkerFactors": {},
@@ -14753,7 +14790,9 @@
    "RESOURCE_TRANSPORT_COOLER": 1.0,
    "RESOURCE_TRANSPORT_LIVESTOCK": 1.0,
    "RESOURCE_TRANSPORT_WATER": 1.0,
-   "RESOURCE_TRANSPORT_WASTE": 1.0
+   "RESOURCE_TRANSPORT_WASTE": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0
   },
   "constructionResources": {
    "workers": 0.04996240960904435,
@@ -14791,7 +14830,9 @@
    "RESOURCE_TRANSPORT_COOLER": 1.0,
    "RESOURCE_TRANSPORT_LIVESTOCK": 1.0,
    "RESOURCE_TRANSPORT_WATER": 1.0,
-   "RESOURCE_TRANSPORT_WASTE": 1.0
+   "RESOURCE_TRANSPORT_WASTE": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0
   },
   "constructionResources": {
    "workers": 0.04996240960904435,
@@ -14828,7 +14869,9 @@
    "RESOURCE_TRANSPORT_LIVESTOCK": 1.0,
    "RESOURCE_TRANSPORT_WATER": 1.0,
    "RESOURCE_TRANSPORT_SEWAGE": 1.0,
-   "RESOURCE_TRANSPORT_WASTE": 1.0
+   "RESOURCE_TRANSPORT_WASTE": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0
   },
   "constructionResources": {
    "workers": 188.64993963947916,
@@ -14865,7 +14908,9 @@
    "RESOURCE_TRANSPORT_LIVESTOCK": 1.0,
    "RESOURCE_TRANSPORT_WATER": 1.0,
    "RESOURCE_TRANSPORT_SEWAGE": 1.0,
-   "RESOURCE_TRANSPORT_WASTE": 1.0
+   "RESOURCE_TRANSPORT_WASTE": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0
   },
   "constructionResources": {
    "workers": 26.913638958614438,
@@ -14902,7 +14947,9 @@
    "RESOURCE_TRANSPORT_LIVESTOCK": 1.0,
    "RESOURCE_TRANSPORT_WATER": 1.0,
    "RESOURCE_TRANSPORT_SEWAGE": 1.0,
-   "RESOURCE_TRANSPORT_WASTE": 1.0
+   "RESOURCE_TRANSPORT_WASTE": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0
   },
   "constructionResources": {
    "workers": 32.201883006955825,
@@ -15799,9 +15846,9 @@
   },
   "constructionResources": {
    "workers": 1111.2555721195818,
-   "concrete": 133.50991085047042,
-   "gravel": 29.902626795005144,
-   "asphalt": 23.922101436004116,
+   "concrete": 133.50991085047045,
+   "gravel": 29.902626795005148,
+   "asphalt": 23.92210143600412,
    "steel": 29.71595146254426,
    "mcomponents": 1.7099285235904829
   },
@@ -15930,8 +15977,8 @@
    "concrete": 142.48130283577828,
    "gravel": 109.6010021813679,
    "asphalt": 87.68080174509433,
-   "steel": 93.21474568185245,
-   "mcomponents": 1.3141185601825462
+   "steel": 93.21474568185243,
+   "mcomponents": 1.3141185601825458
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_train_agregate_loading",
@@ -16282,13 +16329,13 @@
    "RESOURCE_TRANSPORT_PASSANGER": 2000.0
   },
   "constructionResources": {
-   "workers": 926.1951725439178,
+   "workers": 926.1951725439177,
    "concrete": 28.8736660379234,
    "gravel": 22.210512336864152,
    "asphalt": 17.76840986949132,
-   "bricks": 50.83178464208191,
-   "boards": 16.943928214027302,
-   "steel": 6.353973080260238
+   "bricks": 50.8317846420819,
+   "boards": 16.9439282140273,
+   "steel": 6.353973080260237
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_bus_station",
@@ -16557,10 +16604,10 @@
   "storages": {},
   "constructionResources": {
    "workers": 9051.924674270696,
-   "concrete": 1137.5698489303045,
+   "concrete": 1137.5698489303043,
    "gravel": 262.19755864007516,
    "asphalt": 209.75804691206014,
-   "steel": 233.92544025960825,
+   "steel": 233.92544025960822,
    "mcomponents": 11.011312236935112
   },
   "electricWorkerFactors": {},
@@ -16779,9 +16826,9 @@
    "concrete": 67.3194615535645,
    "gravel": 51.784201195049604,
    "asphalt": 41.427360956039685,
-   "bricks": 99.96020931889177,
+   "bricks": 99.9602093188918,
    "boards": 58.479889689480885,
-   "steel": 27.590918114771643
+   "steel": 27.590918114771647
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_firestation",
@@ -18116,7 +18163,7 @@
   "consumption": {},
   "consumptionPerSecond": {},
   "livingSpace": 0,
-  "citizenAbleServe": 7.0,
+  "citizenAbleServe": 9.0,
   "qualityOfLiving": null,
   "attractiveScore": 2.5,
   "storages": {},
@@ -18152,13 +18199,13 @@
   "attractiveScore": 2.0,
   "storages": {},
   "constructionResources": {
-   "workers": 3587.4932484184624,
+   "workers": 3587.4932484184615,
    "concrete": 119.57240185124134,
    "gravel": 91.97877065480102,
    "asphalt": 73.58301652384083,
-   "bricks": 120.86127383569934,
-   "boards": 87.21435562248534,
-   "steel": 43.26401783581376
+   "bricks": 120.86127383569928,
+   "boards": 87.21435562248533,
+   "steel": 43.264017835813746
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_sport_hall",
@@ -18618,6 +18665,45 @@
   "en": "Eternal flame obelisk"
  },
  {
+  "id": "cwc/fabric_factory",
+  "nameId": 6351,
+  "types": [
+   "TYPE_FACTORY"
+  ],
+  "workers": 100.0,
+  "professors": 0,
+  "production": {
+   "fabric": 0.05
+  },
+  "consumption": {
+   "plants": 0.2,
+   "chemicals": 0.005,
+   "water": 0.11
+  },
+  "consumptionPerSecond": {
+   "eletric": 0.18
+  },
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 1664.0178486366246,
+   "concrete": 39.68432886458823,
+   "gravel": 30.526406818914023,
+   "asphalt": 24.421125455131218,
+   "bricks": 90.53034156915261,
+   "boards": 30.17678052305087,
+   "steel": 16.6080960389488,
+   "mcomponents": 1.1024590297509844
+  },
+  "electricWorkerFactors": {},
+  "dlc": "cwc",
+  "de": "Stoff-Fabrik",
+  "en": "Fabric factory"
+ },
+ {
   "id": "cwc/fence_gate_rail_1",
   "nameId": 26366,
   "types": [
@@ -18892,6 +18978,62 @@
   "en": "House of culture"
  },
  {
+  "id": "cwc/kiosk_alcohol_noheating",
+  "nameId": 6274,
+  "types": [
+   "TYPE_PUB"
+  ],
+  "workers": 1.0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 12.0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 26.980000906955425,
+   "concrete": 0.8874666935698328,
+   "gravel": 0.6826666873614098,
+   "asphalt": 0.5461333498891279,
+   "steel": 1.4880000530252693
+  },
+  "electricWorkerFactors": {},
+  "dlc": "cwc",
+  "de": "Kiosk (Alkohol)",
+  "en": "Alcohol kiosk"
+ },
+ {
+  "id": "cwc/kiosk_food_noheating",
+  "nameId": 6273,
+  "types": [
+   "TYPE_SHOP"
+  ],
+  "workers": 1.0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 10.0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 17.088483972304594,
+   "concrete": 0.4656758357498242,
+   "gravel": 0.3582121813460186,
+   "asphalt": 0.2865697450768149,
+   "steel": 1.0413601112990503
+  },
+  "electricWorkerFactors": {},
+  "dlc": "cwc",
+  "de": "Kiosk (Lebensmittel)",
+  "en": "Grocery kiosk"
+ },
+ {
   "id": "cwc/labour_pickup_hall",
   "nameId": 90024,
   "types": [
@@ -18940,14 +19082,16 @@
   "qualityOfLiving": null,
   "attractiveScore": null,
   "storages": {
-   "RESOURCE_TRANSPORT_OIL": 1.0
+   "RESOURCE_TRANSPORT_OIL": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0
   },
   "constructionResources": {
-   "workers": 3416.4557786131136,
+   "workers": 3416.4557786131145,
    "concrete": 100.12173469349645,
    "gravel": 77.01671899499726,
    "asphalt": 61.61337519599781,
-   "steel": 79.80723507134664,
+   "steel": 79.80723507134665,
    "mcomponents": 16.626507306530552
   },
   "electricWorkerFactors": {},
@@ -18971,7 +19115,9 @@
   "qualityOfLiving": null,
   "attractiveScore": null,
   "storages": {
-   "RESOURCE_TRANSPORT_OIL": 1.0
+   "RESOURCE_TRANSPORT_OIL": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0
   },
   "constructionResources": {
    "workers": 270.1342911068504,
@@ -19142,6 +19288,137 @@
    "bricks": 73.90955621743447,
    "boards": 24.636518739144822,
    "steel": 9.238694527179309
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_warehouse_covered_combined",
+  "dlc": "cwc",
+  "de": "Lagerhaus",
+  "en": "Warehouse"
+ },
+ {
+  "id": "cwc/magazyn6",
+  "nameId": 6202,
+  "types": [
+   "TYPE_STORAGE"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {
+   "RESOURCE_TRANSPORT_COVERED": 400.0
+  },
+  "constructionResources": {
+   "workers": 760.1833536516745,
+   "concrete": 43.026230739448664,
+   "gravel": 33.09710056880667,
+   "asphalt": 26.47768045504533,
+   "bricks": 22.605158153106387,
+   "boards": 7.535052717702129,
+   "steel": 2.8256447691382984
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_warehouse_covered_combined",
+  "dlc": "cwc",
+  "de": "Lagerhaus",
+  "en": "Warehouse"
+ },
+ {
+  "id": "cwc/magazyn7",
+  "nameId": 6202,
+  "types": [
+   "TYPE_STORAGE"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {
+   "RESOURCE_TRANSPORT_COVERED": 700.0
+  },
+  "constructionResources": {
+   "workers": 1197.2934219865888,
+   "concrete": 63.41705392585659,
+   "gravel": 48.78234917373584,
+   "asphalt": 39.02587933898867,
+   "bricks": 39.90498723261867,
+   "boards": 13.301662410872892,
+   "steel": 4.988123404077334
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_warehouse_covered_combined",
+  "dlc": "cwc",
+  "de": "Lagerhaus",
+  "en": "Warehouse"
+ },
+ {
+  "id": "cwc/magazyn8",
+  "nameId": 6202,
+  "types": [
+   "TYPE_STORAGE"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {
+   "RESOURCE_TRANSPORT_COVERED": 1100.0
+  },
+  "constructionResources": {
+   "workers": 1739.4473963021205,
+   "concrete": 91.03095915214388,
+   "gravel": 70.02381473241837,
+   "asphalt": 56.01905178593469,
+   "bricks": 59.06487216992957,
+   "boards": 19.68829072330986,
+   "steel": 7.3831090212411965
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_warehouse_covered_combined",
+  "dlc": "cwc",
+  "de": "Lagerhaus",
+  "en": "Warehouse"
+ },
+ {
+  "id": "cwc/magazyn9",
+  "nameId": 6202,
+  "types": [
+   "TYPE_STORAGE"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {
+   "RESOURCE_TRANSPORT_COVERED": 1600.0
+  },
+  "constructionResources": {
+   "workers": 2416.3769493596665,
+   "concrete": 134.56989104797688,
+   "gravel": 103.51530080613607,
+   "bricks": 74.0269231943679,
+   "boards": 24.675641064789296,
+   "steel": 9.253365399295987
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_warehouse_covered_combined",
@@ -19610,12 +19887,43 @@
   "en": "Children's playground"
  },
  {
+  "id": "cwc/police_medium_modern",
+  "nameId": 9073,
+  "types": [
+   "TYPE_POLICE_STATION"
+  ],
+  "workers": 20.0,
+  "professors": 20.0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 872.6996191755688,
+   "concrete": 21.5599574743385,
+   "gravel": 16.584582672568075,
+   "asphalt": 13.26766613805446,
+   "bricks": 53.47978963603266,
+   "boards": 17.82659654534422,
+   "steel": 6.684973704504083
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_police",
+  "dlc": "cwc",
+  "de": "Polizeirevier",
+  "en": "Police station"
+ },
+ {
   "id": "cwc/pub_big",
   "nameId": 6254,
   "types": [
    "TYPE_PUB"
   ],
-  "workers": 10.0,
+  "workers": 15.0,
   "professors": 0,
   "production": {},
   "consumption": {},
@@ -20068,7 +20376,7 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 930.3923966943116,
+   "workers": 930.3923966943117,
    "concrete": 54.40733895342005,
    "gravel": 25.962134585715173,
    "asphalt": 20.76970766857214,
@@ -20105,9 +20413,9 @@
    "concrete": 108.77383436563227,
    "gravel": 46.599759916430855,
    "asphalt": 37.27980793314468,
-   "steel": 33.72306678665938,
-   "bricks": 26.287716258693912,
-   "boards": 8.762572086231303,
+   "steel": 33.72306678665937,
+   "bricks": 26.287716258693905,
+   "boards": 8.762572086231302,
    "mcomponents": 4.059143155527814
   },
   "electricWorkerFactors": {},
@@ -20493,10 +20801,10 @@
   },
   "constructionResources": {
    "workers": 1687.8916513053055,
-   "concrete": 214.9770762808277,
+   "concrete": 214.97707628082776,
    "gravel": 78.17954350316973,
    "asphalt": 62.54363480253578,
-   "steel": 25.759924937887973
+   "steel": 25.759924937887977
   },
   "electricWorkerFactors": {},
   "dlc": "cwc",
@@ -20567,8 +20875,45 @@
   "en": "School"
  },
  {
+  "id": "cwc/woodcutting_post_big",
+  "nameId": 7001,
+  "types": [
+   "TYPE_MINE_WOOD"
+  ],
+  "workers": 15.0,
+  "professors": 0,
+  "production": {
+   "wood": 6.25
+  },
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 1113.8949398521265,
+   "concrete": 38.892524677354714,
+   "gravel": 29.91732667488824,
+   "asphalt": 23.933861339910592,
+   "bricks": 57.01157483389739,
+   "boards": 19.003858277965797,
+   "steel": 7.126446854237174
+  },
+  "electricWorkerFactors": {
+   "lighting": 0.6,
+   "living": 0.2,
+   "heating": 0.2
+  },
+  "menuSfx": "building_woodcutting_post",
+  "dlc": "cwc",
+  "de": "Holzfällerposten",
+  "en": "Woodcutting post"
+ },
+ {
   "id": "dlc1/Ekspres",
-  "nameId": null,
+  "nameId": 68678,
   "types": [
    "TYPE_SHOP",
    "SUBTYPE_RESTAURANT"
@@ -20593,15 +20938,14 @@
    "ecomponents": 1.0
   },
   "electricWorkerFactors": {},
-  "nameStr": "Ekspres bistro",
   "menuSfx": "building_co_beach_restaurant",
   "dlc": "dlc1",
-  "de": "Ekspres bistro",
+  "de": "Express-Bistro",
   "en": "Ekspres bistro"
  },
  {
   "id": "dlc1/concert_hall",
-  "nameId": null,
+  "nameId": 68679,
   "types": [
    "TYPE_KINO"
   ],
@@ -20624,15 +20968,14 @@
    "boards": 12.862761958643791
   },
   "electricWorkerFactors": {},
-  "nameStr": "Concert Hall «Ukraina»",
   "menuSfx": "building_co_theatre",
   "dlc": "dlc1",
-  "de": "Concert Hall «Ukraina»",
+  "de": "Konzerthalle «Ukraina»",
   "en": "Concert Hall «Ukraina»"
  },
  {
   "id": "dlc1/dynamo",
-  "nameId": null,
+  "nameId": 68680,
   "types": [
    "TYPE_SPORT"
   ],
@@ -20656,15 +20999,14 @@
    "ecomponents": 2.0
   },
   "electricWorkerFactors": {},
-  "nameStr": "Palace of sports Dynamo",
   "menuSfx": "building_sport_hall",
   "dlc": "dlc1",
-  "de": "Palace of sports Dynamo",
+  "de": "Palast des Sports „Dynamo“",
   "en": "Palace of sports Dynamo"
  },
  {
   "id": "dlc1/flats",
-  "nameId": null,
+  "nameId": 68681,
   "types": [
    "TYPE_LIVING"
   ],
@@ -20687,14 +21029,13 @@
    "prefabpanels": 179.4714073018659
   },
   "electricWorkerFactors": {},
-  "nameStr": "Dnipro Flats",
   "dlc": "dlc1",
-  "de": "Dnipro Flats",
+  "de": "Dnipro-Wohnungen",
   "en": "Dnipro Flats"
  },
  {
   "id": "dlc1/hotelukrajine",
-  "nameId": null,
+  "nameId": 68682,
   "types": [
    "TYPE_HOTEL"
   ],
@@ -20713,11 +21054,10 @@
    "concrete": 142.03175196266912,
    "gravel": 109.2551938174378,
    "bricks": 144.17861078582098,
-   "boards": 202.18638149915532,
+   "boards": 202.18638149915535,
    "steel": 13.893928725802219
   },
   "electricWorkerFactors": {},
-  "nameStr": "Hotel Ukraine",
   "menuSfx": "building_hotel",
   "dlc": "dlc1",
   "de": "Hotel Ukraine",
@@ -20725,7 +21065,7 @@
  },
  {
   "id": "dlc1/lviv",
-  "nameId": null,
+  "nameId": 68683,
   "types": [
    "TYPE_MONUMENT"
   ],
@@ -20748,15 +21088,14 @@
    "steel": 10.0
   },
   "electricWorkerFactors": {},
-  "nameStr": "Taras Shevchenko monument",
   "menuSfx": "building_monument",
   "dlc": "dlc1",
-  "de": "Taras Shevchenko monument",
+  "de": "Taras-Schewtschenko-Denkmal",
   "en": "Taras Shevchenko monument"
  },
  {
   "id": "dlc1/lviv_state_circus",
-  "nameId": null,
+  "nameId": 68684,
   "types": [
    "TYPE_ATTRACTION"
   ],
@@ -20781,15 +21120,14 @@
    "ecomponents": 0.7309202532103221
   },
   "electricWorkerFactors": {},
-  "nameStr": "Lviv Circus",
   "menuSfx": "building_co_zoo",
   "dlc": "dlc1",
-  "de": "Lviv Circus",
+  "de": "Lwiw-Zirkus",
   "en": "Lviv Circus"
  },
  {
   "id": "dlc1/okean",
-  "nameId": null,
+  "nameId": 68685,
   "types": [
    "TYPE_SHOP"
   ],
@@ -20813,15 +21151,14 @@
    "boards": 25.49847982686361
   },
   "electricWorkerFactors": {},
-  "nameStr": "Okean supermarket",
   "menuSfx": "building_shop_grocerystore",
   "dlc": "dlc1",
-  "de": "Okean supermarket",
+  "de": "Okean-Supermarkt",
   "en": "Okean supermarket"
  },
  {
   "id": "dlc1/romantyk",
-  "nameId": null,
+  "nameId": 68686,
   "types": [
    "TYPE_KINO"
   ],
@@ -20846,15 +21183,14 @@
    "ecomponents": 2.0
   },
   "electricWorkerFactors": {},
-  "nameStr": "Dance hall Romantyk",
   "menuSfx": "building_co_theatre",
   "dlc": "dlc1",
-  "de": "Dance hall Romantyk",
+  "de": "Tanzhalle Romantyk",
   "en": "Dance hall Romantyk"
  },
  {
   "id": "dlc1/statue",
-  "nameId": null,
+  "nameId": 68687,
   "types": [
    "TYPE_MONUMENT"
   ],
@@ -20877,15 +21213,14 @@
    "steel": 31.38679472313969
   },
   "electricWorkerFactors": {},
-  "nameStr": "Kyiv Independence Monument",
   "menuSfx": "building_monument",
   "dlc": "dlc1",
-  "de": "Kyiv Independence Monument",
+  "de": "Kiew-Unabhängigkeitsdenkmal",
   "en": "Kyiv Independence Monument"
  },
  {
   "id": "dlc1/zaporozie_reactor",
-  "nameId": null,
+  "nameId": 68688,
   "types": [
    "TYPE_POWERPLANT"
   ],
@@ -20919,15 +21254,14 @@
    "mcomponents": 4.299406764418762
   },
   "electricWorkerFactors": {},
-  "nameStr": "Zaporozie Reactor",
   "menuSfx": "building_powerplant_nuclear_single",
   "dlc": "dlc1",
-  "de": "Zaporozie Reactor",
+  "de": "Saporischschja-Reaktor",
   "en": "Zaporozie Reactor"
  },
  {
   "id": "dlc1/zaporozie_veza",
-  "nameId": null,
+  "nameId": 68689,
   "types": [
    "TYPE_COOLING_TOWER"
   ],
@@ -20950,10 +21284,9 @@
    "mcomponents": 4.424035762656372
   },
   "electricWorkerFactors": {},
-  "nameStr": "Zaporozie Veza",
   "menuSfx": "building_cooling_tower",
   "dlc": "dlc1",
-  "de": "Zaporozie Veza",
+  "de": "Saporischschja-Veza",
   "en": "Zaporozie Veza"
  },
  {
@@ -22554,12 +22887,12 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 445.70664365975387,
+   "workers": 445.7066436597538,
    "concrete": 9.118624410169542,
    "gravel": 7.014326469361185,
-   "bricks": 29.18500685308595,
-   "boards": 9.728335617695317,
-   "steel": 3.648125856635744
+   "bricks": 29.185006853085945,
+   "boards": 9.728335617695315,
+   "steel": 3.648125856635743
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_buddhist_temple",
@@ -22807,6 +23140,90 @@
   "en": "Airport terminal"
  },
  {
+  "id": "dlc3/arch1",
+  "nameId": 68690,
+  "types": [
+   "TYPE_MONUMENT"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 210.42135360752368,
+   "concrete": 41.07029685239542,
+   "gravel": 2.611200470629895,
+   "steel": 8.562667327403764
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_monument",
+  "dlc": "dlc3",
+  "de": "Befreiungsbogen",
+  "en": "Liberation arch"
+ },
+ {
+  "id": "dlc3/arch2",
+  "nameId": 68690,
+  "types": [
+   "TYPE_MONUMENT"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 457.56611380021104,
+   "concrete": 88.74774356560773,
+   "gravel": 5.958400735219341,
+   "steel": 18.409505138596046
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_monument",
+  "dlc": "dlc3",
+  "de": "Befreiungsbogen",
+  "en": "Liberation arch"
+ },
+ {
+  "id": "dlc3/arch2_1",
+  "nameId": 68690,
+  "types": [
+   "TYPE_MONUMENT"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 457.56611380021104,
+   "concrete": 88.74774356560773,
+   "gravel": 5.958400735219341,
+   "steel": 18.409505138596046
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_monument",
+  "dlc": "dlc3",
+  "de": "Befreiungsbogen",
+  "en": "Liberation arch"
+ },
+ {
   "id": "dlc3/art_gallery",
   "nameId": 6029,
   "types": [
@@ -22892,7 +23309,35 @@
    "workers": 78.34118533041091,
    "concrete": 1.6907379858036335,
    "gravel": 1.3005676813874103,
-   "asphalt": 1.0404541451099283,
+   "bricks": 5.042800295108551,
+   "boards": 1.6809334317028501,
+   "steel": 0.6303500368885688
+  },
+  "electricWorkerFactors": {},
+  "dlc": "dlc3",
+  "de": "Kiosk (Alkohol)",
+  "en": "Alcohol kiosk"
+ },
+ {
+  "id": "dlc3/beer_stand_noheating",
+  "nameId": 6274,
+  "types": [
+   "TYPE_PUB"
+  ],
+  "workers": 2.0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 12.0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 78.34118533041091,
+   "concrete": 1.6907379858036335,
+   "gravel": 1.3005676813874103,
    "bricks": 5.042800295108551,
    "boards": 1.6809334317028501,
    "steel": 0.6303500368885688
@@ -22923,12 +23368,12 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 957.8124575101002,
-   "concrete": 32.97745616143865,
-   "gravel": 25.367273970337422,
-   "bricks": 37.44670365113765,
-   "boards": 28.08502773835324,
-   "steel": 4.680837956392207
+   "workers": 1087.415163086037,
+   "concrete": 16.488728080719326,
+   "gravel": 12.683636985168711,
+   "bricks": 46.80837956392207,
+   "boards": 54.609776157909074,
+   "steel": 5.851047445490258
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_brick_factory",
@@ -23227,12 +23672,12 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 6842.926903023597,
+   "workers": 6842.926903023598,
    "concrete": 144.92829342237923,
    "gravel": 111.48330263259942,
-   "bricks": 294.15355322162816,
-   "boards": 98.05118440720939,
-   "steel": 98.14163800972509,
+   "bricks": 294.1535532216282,
+   "boards": 98.0511844072094,
+   "steel": 98.1416380097251,
    "mcomponents": 12.78592580354616
   },
   "electricWorkerFactors": {},
@@ -23347,10 +23792,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 485.4504097233813,
-   "concrete": 16.01578161820204,
-   "gravel": 12.31983201400157,
-   "asphalt": 9.855865611201256,
+   "workers": 577.8491498283931,
+   "concrete": 24.02367242730306,
+   "gravel": 18.479748021002354,
    "bricks": 25.77025110114495,
    "boards": 8.59008370038165,
    "steel": 3.2212813876431188
@@ -23556,7 +24000,7 @@
  },
  {
   "id": "dlc3/colonnade_1",
-  "nameId": null,
+  "nameId": 68691,
   "types": [
    "TYPE_PEDESTRIAN_BRIDGE"
   ],
@@ -23579,15 +24023,14 @@
    "steel": 1.2987348633491136
   },
   "electricWorkerFactors": {},
-  "nameStr": "Colonnade",
   "menuSfx": "building_metro_entrance_stairs",
   "dlc": "dlc3",
-  "de": "Colonnade",
+  "de": "Kolonnade",
   "en": "Colonnade"
  },
  {
   "id": "dlc3/colonnade_2",
-  "nameId": null,
+  "nameId": 68691,
   "types": [
    "TYPE_PEDESTRIAN_BRIDGE"
   ],
@@ -23610,10 +24053,9 @@
    "steel": 2.825993250751191
   },
   "electricWorkerFactors": {},
-  "nameStr": "Colonnade",
   "menuSfx": "building_metro_entrance_stairs",
   "dlc": "dlc3",
-  "de": "Colonnade",
+  "de": "Kolonnade",
   "en": "Colonnade"
  },
  {
@@ -23642,19 +24084,139 @@
   "storages": {},
   "constructionResources": {
    "workers": 827.7440461293329,
-   "concrete": 13.174333932242437,
-   "gravel": 10.134103024801874,
-   "asphalt": 8.1072824198415,
+   "concrete": 13.17433393224244,
+   "gravel": 10.134103024801878,
+   "asphalt": 8.107282419841502,
    "steel": 15.07805193201666,
    "mcomponents": 2.3447190584324256,
-   "bricks": 30.587203612328132,
-   "boards": 10.19573453744271
+   "bricks": 30.587203612328125,
+   "boards": 10.195734537442709
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_concrete_plant",
   "dlc": "dlc3",
   "de": "Betonwerk",
   "en": "Concrete plant"
+ },
+ {
+  "id": "dlc3/construction1",
+  "nameId": 6151,
+  "types": [
+   "TYPE_CONSTRUCTION_OFFICE"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 411.6532581105143,
+   "concrete": 14.470294185154312,
+   "gravel": 11.130995527041778,
+   "bricks": 20.973285017561793,
+   "boards": 6.991095005853931,
+   "steel": 2.621660627195224
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_construction_office",
+  "dlc": "dlc3",
+  "de": "Bauamt",
+  "en": "Construction office"
+ },
+ {
+  "id": "dlc3/construction2",
+  "nameId": 6151,
+  "types": [
+   "TYPE_CONSTRUCTION_OFFICE"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 652.756311172044,
+   "concrete": 23.15402477001294,
+   "gravel": 17.81078828462534,
+   "bricks": 33.050956020228334,
+   "boards": 11.016985340076111,
+   "steel": 4.131369502528542
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_construction_office",
+  "dlc": "dlc3",
+  "de": "Bauamt",
+  "en": "Construction office"
+ },
+ {
+  "id": "dlc3/construction3",
+  "nameId": 6151,
+  "types": [
+   "TYPE_CONSTRUCTION_OFFICE"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 795.7867370455946,
+   "concrete": 19.66099827630551,
+   "gravel": 15.123844827927314,
+   "bricks": 37.978497338917464,
+   "boards": 20.062240034892945,
+   "steel": 9.188956720516957
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_construction_office",
+  "dlc": "dlc3",
+  "de": "Bauamt",
+  "en": "Construction office"
+ },
+ {
+  "id": "dlc3/construction4",
+  "nameId": 6151,
+  "types": [
+   "TYPE_CONSTRUCTION_OFFICE"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 1093.5532175557641,
+   "concrete": 36.66378297814668,
+   "gravel": 28.20290998318975,
+   "bricks": 44.06625394669779,
+   "boards": 23.888943772219474,
+   "steel": 11.02839721732935
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_construction_office",
+  "dlc": "dlc3",
+  "de": "Bauamt",
+  "en": "Construction office"
  },
  {
   "id": "dlc3/control_tower",
@@ -23743,7 +24305,9 @@
    "RESOURCE_TRANSPORT_LIVESTOCK": 1.0,
    "RESOURCE_TRANSPORT_WATER": 1.0,
    "RESOURCE_TRANSPORT_SEWAGE": 1.0,
-   "RESOURCE_TRANSPORT_WASTE": 1.0
+   "RESOURCE_TRANSPORT_WASTE": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0
   },
   "constructionResources": {
    "workers": 130.9394819760675,
@@ -23781,7 +24345,9 @@
    "RESOURCE_TRANSPORT_LIVESTOCK": 1.0,
    "RESOURCE_TRANSPORT_WATER": 1.0,
    "RESOURCE_TRANSPORT_SEWAGE": 1.0,
-   "RESOURCE_TRANSPORT_WASTE": 1.0
+   "RESOURCE_TRANSPORT_WASTE": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0
   },
   "constructionResources": {
    "workers": 14.758504640269173,
@@ -23819,7 +24385,9 @@
    "RESOURCE_TRANSPORT_LIVESTOCK": 1.0,
    "RESOURCE_TRANSPORT_WATER": 1.0,
    "RESOURCE_TRANSPORT_SEWAGE": 1.0,
-   "RESOURCE_TRANSPORT_WASTE": 1.0
+   "RESOURCE_TRANSPORT_WASTE": 1.0,
+   "RESOURCE_TRANSPORT_CRYO": 1.0,
+   "RESOURCE_TRANSPORT_HYPERGOLIC": 1.0
   },
   "constructionResources": {
    "workers": 12.766626243151578,
@@ -23880,13 +24448,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 816.2207417499376,
-   "concrete": 34.612084918194924,
-   "gravel": 26.624680706303785,
-   "asphalt": 21.299744565043028,
-   "bricks": 35.73004552760407,
-   "boards": 11.910015175868024,
-   "steel": 4.466255690950509
+   "workers": 533.1655302215831,
+   "concrete": 17.306042459097462,
+   "gravel": 13.312340353151892,
+   "asphalt": 10.649872282521514,
+   "bricks": 28.58403642208326,
+   "boards": 9.52801214069442,
+   "steel": 3.5730045527604073
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_demolition_office",
@@ -24110,13 +24678,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1798.9805763845195,
-   "concrete": 78.44920987144056,
-   "gravel": 60.34554605495428,
-   "asphalt": 48.276436843963424,
-   "bricks": 76.61120447658902,
-   "boards": 25.537068158863008,
-   "steel": 9.576400559573628
+   "workers": 1693.4841520180125,
+   "concrete": 26.14973662381352,
+   "gravel": 20.11518201831809,
+   "asphalt": 16.092145614654473,
+   "bricks": 102.14827263545203,
+   "boards": 34.049424211817346,
+   "steel": 27.50733429319402
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_distribution_office_medium",
@@ -24141,13 +24709,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 875.1917289248029,
-   "concrete": 28.843017198064086,
-   "gravel": 22.186936306203144,
-   "asphalt": 17.749549044962514,
-   "bricks": 46.49037294272192,
-   "boards": 15.496790980907306,
-   "steel": 5.81129661784024
+   "workers": 737.5740337675559,
+   "concrete": 14.421508599032043,
+   "gravel": 11.093468153101572,
+   "asphalt": 8.874774522481257,
+   "bricks": 38.74197745226827,
+   "boards": 12.913992484089423,
+   "steel": 13.624598988852672
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_distribution_office_small",
@@ -24450,6 +25018,45 @@
   "en": "Expo hall"
  },
  {
+  "id": "dlc3/fabric_factory",
+  "nameId": 6351,
+  "types": [
+   "TYPE_FACTORY"
+  ],
+  "workers": 100.0,
+  "professors": 0,
+  "production": {
+   "fabric": 0.05
+  },
+  "consumption": {
+   "plants": 0.2,
+   "chemicals": 0.005,
+   "water": 0.11
+  },
+  "consumptionPerSecond": {
+   "eletric": 0.18
+  },
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 1876.2418997738064,
+   "concrete": 48.84135538678924,
+   "gravel": 37.570273374453265,
+   "bricks": 104.82505812154764,
+   "boards": 34.94168604051588,
+   "steel": 16.27003065597998,
+   "mcomponents": 0.6597704980805261
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_fabric_factory",
+  "dlc": "dlc3",
+  "de": "Stoff-Fabrik",
+  "en": "Fabric factory"
+ },
+ {
   "id": "dlc3/farm1",
   "nameId": 6115,
   "types": [
@@ -24468,12 +25075,12 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 982.9870320758246,
-   "concrete": 30.3250619305211,
-   "gravel": 23.326970715785464,
-   "boards": 47.4811853504282,
-   "bricks": 23.740592675214096,
-   "steel": 2.967574084401762
+   "workers": 1028.0059797560593,
+   "concrete": 15.16253096526055,
+   "gravel": 11.663485357892732,
+   "boards": 38.77630136951636,
+   "bricks": 33.23682974529973,
+   "steel": 20.07145885731296
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_farm",
@@ -24500,12 +25107,12 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1702.7923662065155,
-   "concrete": 51.89132695126232,
-   "gravel": 39.916405347124865,
-   "boards": 82.80347144997317,
-   "bricks": 41.401735724986594,
-   "steel": 5.175216965623324
+   "workers": 1780.0098594439214,
+   "concrete": 25.94566347563116,
+   "gravel": 19.958202673562432,
+   "boards": 67.62283501747808,
+   "bricks": 57.962430014981216,
+   "steel": 34.485637524224394
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_farm",
@@ -24532,12 +25139,12 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 2991.992604010654,
-   "concrete": 92.31312975564668,
-   "gravel": 71.0100998120359,
-   "boards": 144.51308301225865,
-   "bricks": 72.25654150612931,
-   "steel": 9.032067688266164
+   "workers": 3128.9952598225636,
+   "concrete": 46.15656487782334,
+   "gravel": 35.50504990601795,
+   "boards": 118.01901779334457,
+   "bricks": 101.15915810858107,
+   "steel": 61.09488984137721
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_farm",
@@ -24589,13 +25196,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1271.3099393446653,
+   "workers": 1271.309939344665,
    "concrete": 31.2746051197708,
    "gravel": 24.057388553669846,
    "asphalt": 19.245910842935878,
-   "bricks": 60.99857911545013,
-   "boards": 32.02691978511275,
-   "steel": 14.64125843740889
+   "bricks": 60.99857911545011,
+   "boards": 32.026919785112746,
+   "steel": 14.641258437408888
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_firestation",
@@ -24620,10 +25227,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 354.61817205048783,
-   "concrete": 6.084891780730359,
-   "gravel": 4.6806859851772,
-   "asphalt": 3.74454878814176,
+   "workers": 389.72331693931676,
+   "concrete": 9.127337671095539,
+   "gravel": 7.0210289777658,
    "bricks": 21.075757458765594,
    "boards": 9.291372795308014,
    "steel": 3.9941418677773886
@@ -24656,10 +25262,10 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 2993.727141951095,
-   "concrete": 7.576864991300326,
-   "gravel": 5.828357685615635,
-   "asphalt": 4.662686148492508,
+   "workers": 3081.1525072353293,
+   "concrete": 15.153729982600652,
+   "gravel": 11.65671537123127,
+   "asphalt": 9.325372296985016,
    "bricks": 198.8136981232532,
    "boards": 78.86140611448481,
    "steel": 65.54143266332242
@@ -24693,13 +25299,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 727.5914596535305,
-   "concrete": 14.01781258307982,
-   "gravel": 10.782932756215246,
-   "asphalt": 8.626346204972197,
-   "bricks": 48.50121156945444,
-   "boards": 16.16707052315148,
-   "steel": 6.062651446181805
+   "workers": 759.8889576439765,
+   "concrete": 7.00890629153991,
+   "gravel": 5.391466378107623,
+   "asphalt": 4.313173102486099,
+   "bricks": 58.20145388334532,
+   "boards": 19.400484627781776,
+   "steel": 7.275181735418165
   },
   "electricWorkerFactors": {
    "living": 0.4
@@ -24729,7 +25335,35 @@
    "workers": 46.09283646436188,
    "concrete": 1.2075565345894395,
    "gravel": 0.9288896419918764,
-   "asphalt": 0.7431117135935011,
+   "bricks": 2.7565278715271773,
+   "boards": 0.9188426238423925,
+   "steel": 0.34456598394089716
+  },
+  "electricWorkerFactors": {},
+  "dlc": "dlc3",
+  "de": "Kiosk (Lebensmittel)",
+  "en": "Grocery kiosk"
+ },
+ {
+  "id": "dlc3/food_kiosk_noheating",
+  "nameId": 6273,
+  "types": [
+   "TYPE_SHOP"
+  ],
+  "workers": 2.0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 12.0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 46.09283646436188,
+   "concrete": 1.2075565345894395,
+   "gravel": 0.9288896419918764,
    "bricks": 2.7565278715271773,
    "boards": 0.9188426238423925,
    "steel": 0.34456598394089716
@@ -24862,6 +25496,36 @@
   "en": "Fence gate"
  },
  {
+  "id": "dlc3/gate_fence_2",
+  "nameId": 26315,
+  "types": [
+   "TYPE_PEDESTRIAN_BRIDGE"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 71.87436178736222,
+   "concrete": 1.5043720463625607,
+   "gravel": 1.1572092664327391,
+   "bricks": 4.672819096360382,
+   "boards": 1.5576063654534609,
+   "steel": 0.5841023870450478
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_fence_gate",
+  "dlc": "dlc3",
+  "de": "Zauntor",
+  "en": "Fence gate"
+ },
+ {
   "id": "dlc3/grocery_store",
   "nameId": 6250,
   "types": [
@@ -24878,10 +25542,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 395.4927219511477,
-   "concrete": 16.265467999839863,
-   "gravel": 12.511898461415278,
-   "asphalt": 10.009518769132223,
+   "workers": 489.33196041176234,
+   "concrete": 24.398201999759795,
+   "gravel": 18.76784769212292,
    "bricks": 17.812649573993017,
    "boards": 5.937549857997673,
    "steel": 2.226581196749127
@@ -25077,7 +25740,7 @@
  },
  {
   "id": "dlc3/h_demolition_office",
-  "nameId": null,
+  "nameId": 68692,
   "types": [
    "TYPE_DEMOLITION_OFFICE"
   ],
@@ -25100,15 +25763,14 @@
    "steel": 0.6215511425730532
   },
   "electricWorkerFactors": {},
-  "nameStr": "Horse demolition office",
   "menuSfx": "building_demolition_office",
   "dlc": "dlc3",
-  "de": "Horse demolition office",
+  "de": "Pferdabrissbüro",
   "en": "Horse demolition office"
  },
  {
   "id": "dlc3/h_distribution_office",
-  "nameId": null,
+  "nameId": 68693,
   "types": [
    "TYPE_DISTRIBUTION_OFFICE"
   ],
@@ -25131,15 +25793,14 @@
    "steel": 2.7160417630034166
   },
   "electricWorkerFactors": {},
-  "nameStr": "Horse distribution office",
   "menuSfx": "building_distribution_office_small",
   "dlc": "dlc3",
-  "de": "Horse distribution office",
+  "de": "Pferdverteilungsbüro",
   "en": "Horse distribution office"
  },
  {
   "id": "dlc3/h_distribution_office_v2",
-  "nameId": null,
+  "nameId": 68693,
   "types": [
    "TYPE_DISTRIBUTION_OFFICE"
   ],
@@ -25154,23 +25815,22 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 723.1917919058513,
-   "concrete": 28.479536909107697,
-   "gravel": 21.907336083929,
+   "workers": 624.6087795281709,
+   "concrete": 19.93567583637539,
+   "gravel": 15.335135258750299,
    "bricks": 26.071868701677296,
    "boards": 14.008855202167801,
    "steel": 6.449922968674883
   },
   "electricWorkerFactors": {},
-  "nameStr": "Horse distribution office",
   "menuSfx": "building_distribution_office_small",
   "dlc": "dlc3",
-  "de": "Horse distribution office",
+  "de": "Pferdverteilungsbüro",
   "en": "Horse distribution office"
  },
  {
   "id": "dlc3/h_end_station",
-  "nameId": null,
+  "nameId": 68694,
   "types": [
    "TYPE_WAITING_STATION",
    "SUBTYPE_ROAD"
@@ -25192,9 +25852,8 @@
    "boards": 10.061065524884613
   },
   "electricWorkerFactors": {},
-  "nameStr": "Horse end station",
   "dlc": "dlc3",
-  "de": "Horse end station",
+  "de": "Pferdeendstation",
   "en": "Horse end station"
  },
  {
@@ -25279,7 +25938,7 @@
  },
  {
   "id": "dlc3/h_feeder3",
-  "nameId": null,
+  "nameId": 90010,
   "types": [
    "TYPE_GAS_STATION"
   ],
@@ -25300,9 +25959,8 @@
    "boards": 9.67763442478834
   },
   "electricWorkerFactors": {},
-  "nameStr": "Wooden horse feeder",
   "dlc": "dlc3",
-  "de": "Wooden horse feeder",
+  "de": "Pferdefutterstelle aus Holz",
   "en": "Wooden horse feeder"
  },
  {
@@ -25535,7 +26193,7 @@
    "concrete": 21.607607143148968,
    "gravel": 16.621236263960743,
    "bricks": 33.21880150426652,
-   "boards": 11.072933834755508,
+   "boards": 11.072933834755506,
    "steel": 4.152350188033315
   },
   "electricWorkerFactors": {},
@@ -25596,9 +26254,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1784.9605468019158,
-   "concrete": 81.91338257547474,
-   "gravel": 63.01029428882672,
+   "workers": 1312.3833396357154,
+   "concrete": 40.95669128773737,
+   "gravel": 31.50514714441336,
    "bricks": 56.775625857093985,
    "boards": 38.638967597188966,
    "steel": 7.096953232136748
@@ -25662,6 +26320,7 @@
    "boards": 10.590771981167961
   },
   "electricWorkerFactors": {},
+  "menuSfx": "building_woodcutting_post",
   "dlc": "dlc3",
   "de": "Holzfällerposten",
   "en": "Woodcutting post"
@@ -25683,10 +26342,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 726.0479047944704,
-   "concrete": 12.366501789070943,
-   "gravel": 9.512693683900725,
-   "asphalt": 7.610154947120581,
+   "workers": 797.3931074237257,
+   "concrete": 18.549752683606414,
+   "gravel": 14.26904052585109,
    "steel": 11.139859011518265,
    "mcomponents": 1.4627008810013202,
    "bricks": 32.951158261695426,
@@ -25715,10 +26373,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 726.0479047944704,
-   "concrete": 12.366501789070943,
-   "gravel": 9.512693683900725,
-   "asphalt": 7.610154947120581,
+   "workers": 797.3931074237257,
+   "concrete": 18.549752683606414,
+   "gravel": 14.26904052585109,
    "steel": 11.139859011518265,
    "mcomponents": 1.4627008810013202,
    "bricks": 32.951158261695426,
@@ -25747,10 +26404,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 345.6942401029846,
-   "concrete": 4.240665114010855,
-   "gravel": 3.2620500877006577,
-   "asphalt": 2.609640070160526,
+   "workers": 370.1596157607396,
+   "concrete": 6.360997671016282,
+   "gravel": 4.893075131550987,
    "steel": 5.1374702584464185,
    "mcomponents": 0.585685049148048,
    "bricks": 18.60945618028631,
@@ -25779,10 +26435,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 345.6942401029846,
-   "concrete": 4.240665114010855,
-   "gravel": 3.2620500877006577,
-   "asphalt": 2.609640070160526,
+   "workers": 370.1596157607396,
+   "concrete": 6.360997671016282,
+   "gravel": 4.893075131550987,
    "steel": 5.1374702584464185,
    "mcomponents": 0.585685049148048,
    "bricks": 18.60945618028631,
@@ -25853,7 +26508,6 @@
    "workers": 738.4769480739035,
    "concrete": 28.097886146907165,
    "gravel": 9.239323657457716,
-   "asphalt": 7.391458925966172,
    "bricks": 43.87299652421491,
    "boards": 15.50161489370922,
    "steel": 9.666577240593991
@@ -25888,7 +26542,6 @@
    "workers": 266.5882238107841,
    "concrete": 6.457157371254661,
    "gravel": 4.9670441317343546,
-   "asphalt": 3.973635305387484,
    "bricks": 16.464219585837323,
    "boards": 5.488073195279108,
    "steel": 2.0580274482296654
@@ -25916,10 +26569,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 139.8648481380016,
-   "concrete": 2.7555505497559043,
-   "gravel": 2.119654269043003,
-   "asphalt": 1.6957234152344025,
+   "workers": 155.76225515582416,
+   "concrete": 4.1333258246338564,
+   "gravel": 3.1794814035645045,
    "steel": 2.3981506267626718,
    "mcomponents": 0.371017172207776,
    "bricks": 4.938145601322774,
@@ -25948,10 +26600,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 86.81874472232931,
-   "concrete": 1.4437697383615502,
-   "gravel": 1.1105921064319617,
-   "asphalt": 0.8884736851455693,
+   "workers": 95.14818552056903,
+   "concrete": 2.1656546075423253,
+   "gravel": 1.6658881596479425,
    "steel": 1.5850620764579755,
    "mcomponents": 0.24929251285329435,
    "bricks": 3.1076641180973024,
@@ -26386,10 +27037,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 354.4411274989005,
-   "concrete": 9.89109871599662,
-   "gravel": 7.608537473843554,
-   "asphalt": 6.086829979074843,
+   "workers": 411.50515855272727,
+   "concrete": 14.836648073994931,
+   "gravel": 11.412806210765332,
    "bricks": 15.177808402400576,
    "boards": 8.779189116284927,
    "steel": 4.129177839590914
@@ -26532,6 +27182,36 @@
   "en": "Kindergarten"
  },
  {
+  "id": "dlc3/kindergarten_village",
+  "nameId": 6251,
+  "types": [
+   "TYPE_KINDERGARTEN"
+  ],
+  "workers": 5.0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 8.0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 150.84963580713512,
+   "concrete": 4.987751416414372,
+   "gravel": 3.8367318587802863,
+   "bricks": 7.997027822179784,
+   "boards": 2.6656759407265946,
+   "steel": 0.999628477772473
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_kindergarten",
+  "dlc": "dlc3",
+  "de": "Kindergarten",
+  "en": "Kindergarten"
+ },
+ {
   "id": "dlc3/labour_pickup_hall",
   "nameId": 90024,
   "types": [
@@ -26585,12 +27265,12 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1751.3583200006703,
-   "concrete": 59.66237734311364,
-   "gravel": 45.89413641777973,
-   "steel": 15.42807444199875,
-   "bricks": 86.68073287421615,
-   "boards": 28.893577624738718
+   "workers": 1575.6981663449646,
+   "concrete": 29.831188671556816,
+   "gravel": 22.94706820888986,
+   "steel": 17.23392304354492,
+   "bricks": 101.12752168658551,
+   "boards": 33.7091738955285
   },
   "electricWorkerFactors": {
    "lighting": 1.3
@@ -26599,6 +27279,38 @@
   "dlc": "dlc3",
   "de": "Viehzucht",
   "en": "Livestock farm"
+ },
+ {
+  "id": "dlc3/livestock_hall",
+  "nameId": 2157,
+  "types": [
+   "TYPE_STORAGE"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {
+   "RESOURCE_TRANSPORT_LIVESTOCK": 180.0
+  },
+  "constructionResources": {
+   "workers": 419.78752877888496,
+   "concrete": 15.554526593202759,
+   "gravel": 11.965020456309814,
+   "bricks": 12.538028970481971,
+   "boards": 14.627700465562299,
+   "steel": 1.5672536213102464
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_livestock_storage",
+  "dlc": "dlc3",
+  "de": "Viehhalle",
+  "en": "Livestock hall/range"
  },
  {
   "id": "dlc3/market_hall",
@@ -26815,7 +27527,7 @@
  },
  {
   "id": "dlc3/monument_tank",
-  "nameId": null,
+  "nameId": 68695,
   "types": [
    "TYPE_MONUMENT"
   ],
@@ -26838,9 +27550,8 @@
    "mcomponents": 3.5
   },
   "electricWorkerFactors": {},
-  "nameStr": "Tank monument",
   "dlc": "dlc3",
-  "de": "Tank monument",
+  "de": "Panzermonument",
   "en": "Tank monument"
  },
  {
@@ -26993,9 +27704,9 @@
    "workers": 11523.797102782388,
    "concrete": 219.5344973184051,
    "gravel": 168.87269024492699,
-   "bricks": 586.2208293329436,
-   "boards": 195.4069431109812,
-   "steel": 149.21161802747002,
+   "bricks": 586.2208293329435,
+   "boards": 195.40694311098116,
+   "steel": 149.21161802747,
    "mcomponents": 15.819586325177513
   },
   "electricWorkerFactors": {},
@@ -27023,10 +27734,9 @@
    "RESOURCE_TRANSPORT_OPEN": 250.0
   },
   "constructionResources": {
-   "workers": 166.94118770579172,
-   "concrete": 14.468236267835282,
-   "gravel": 11.129412513719448,
-   "asphalt": 8.903530010975558
+   "workers": 252.8457439866451,
+   "concrete": 21.91329781217591,
+   "gravel": 16.856382932443005
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_warehouse_open",
@@ -27098,7 +27808,7 @@
  },
  {
   "id": "dlc3/philharmonic",
-  "nameId": null,
+  "nameId": 68696,
   "types": [
    "TYPE_KINO"
   ],
@@ -27122,10 +27832,9 @@
    "steel": 18.369671244724064
   },
   "electricWorkerFactors": {},
-  "nameStr": "Philharmonic",
   "menuSfx": "building_co_theatre",
   "dlc": "dlc3",
-  "de": "Philharmonic",
+  "de": "Philharmonie",
   "en": "Philharmonic"
  },
  {
@@ -27207,10 +27916,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 347.149944202538,
-   "concrete": 11.262928529336804,
-   "gravel": 8.663791176412927,
-   "asphalt": 6.931032941130341,
+   "workers": 412.1283780256349,
+   "concrete": 16.894392794005206,
+   "gravel": 12.99568676461939,
    "bricks": 18.616549419115206,
    "boards": 6.205516473038402,
    "steel": 2.3270686773894007
@@ -27484,13 +28192,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 3361.186307152078,
-   "concrete": 199.1145084683393,
-   "gravel": 85.53018972887486,
-   "asphalt": 68.42415178309989,
-   "bricks": 143.8777011613123,
-   "boards": 47.95923372043743,
-   "steel": 37.9677266953463
+   "workers": 3439.098389992078,
+   "concrete": 55.59462332376866,
+   "gravel": 42.76509486443743,
+   "asphalt": 34.212075891549944,
+   "bricks": 239.7961686021871,
+   "boards": 79.93205620072904,
+   "steel": 29.974521075273387
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_prison",
@@ -27515,12 +28223,12 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1506.451954608446,
+   "workers": 1506.4519546084457,
    "concrete": 24.00387011813,
    "gravel": 18.464515475484614,
-   "bricks": 98.28107914541194,
-   "boards": 32.76035971513731,
-   "steel": 19.651502221742778
+   "bricks": 98.28107914541192,
+   "boards": 32.760359715137305,
+   "steel": 19.651502221742774
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_prison",
@@ -27643,14 +28351,14 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 5886.419707807934,
-   "concrete": 330.5161152334815,
-   "gravel": 174.84823639805364,
-   "asphalt": 139.8785891184429,
-   "bricks": 203.581343390376,
-   "boards": 67.860447796792,
-   "steel": 63.70862421265399,
-   "mcomponents": 3.08403407930677
+   "workers": 6649.324237574736,
+   "concrete": 113.65135365873486,
+   "gravel": 87.42411819902682,
+   "asphalt": 69.93929455922145,
+   "bricks": 361.67023758520673,
+   "boards": 120.55674586173558,
+   "steel": 84.6844159132775,
+   "mcomponents": 8.224090878151387
   },
   "electricWorkerFactors": {
    "living": 6.0
@@ -27666,13 +28374,13 @@
   "types": [
    "TYPE_PUB"
   ],
-  "workers": 5.0,
+  "workers": 7.0,
   "professors": 0,
   "production": {},
   "consumption": {},
   "consumptionPerSecond": {},
   "livingSpace": 0,
-  "citizenAbleServe": 10.0,
+  "citizenAbleServe": 12.0,
   "qualityOfLiving": null,
   "attractiveScore": null,
   "storages": {},
@@ -27697,7 +28405,7 @@
   "types": [
    "TYPE_PUB"
   ],
-  "workers": 10.0,
+  "workers": 15.0,
   "professors": 0,
   "production": {},
   "consumption": {},
@@ -27740,13 +28448,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 9081.204297805087,
+   "workers": 9081.204297805089,
    "concrete": 162.259431147941,
    "gravel": 124.8149470368777,
    "asphalt": 99.85195762950215,
-   "bricks": 570.2704469376912,
-   "boards": 190.0901489792304,
-   "steel": 90.90115450175928,
+   "bricks": 570.2704469376913,
+   "boards": 190.09014897923043,
+   "steel": 90.9011545017593,
    "ecomponents": 4.086947632197475
   },
   "electricWorkerFactors": {},
@@ -27877,10 +28585,12 @@
    "RESOURCE_TRANSPORT_PASSANGER": 2000.0
   },
   "constructionResources": {
-   "workers": 1029.128325674285,
-   "concrete": 129.5536512763568,
+   "workers": 1706.015470012053,
+   "concrete": 46.82300030174068,
    "gravel": 36.01769253980052,
-   "steel": 28.830378369941975
+   "bricks": 90.25161924503576,
+   "boards": 30.083873081678583,
+   "steel": 21.30941009952233
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_rail_station_passanger",
@@ -27907,10 +28617,12 @@
    "RESOURCE_TRANSPORT_PASSANGER": 1000.0
   },
   "constructionResources": {
-   "workers": 514.5641659651096,
-   "concrete": 64.7768261572889,
+   "workers": 765.2631113934251,
+   "concrete": 23.411500161616846,
    "gravel": 18.008846278166807,
-   "steel": 14.415189362128135
+   "bricks": 37.60484181424731,
+   "boards": 12.53494727141577,
+   "steel": 9.714584135347222
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_rail_station_passanger",
@@ -27937,10 +28649,12 @@
    "RESOURCE_TRANSPORT_PASSANGER": 1000.0
   },
   "constructionResources": {
-   "workers": 462.0880584028142,
-   "concrete": 59.674408979406905,
+   "workers": 705.8989559327895,
+   "concrete": 19.44561088696099,
    "gravel": 14.958162220739222,
-   "steel": 14.019126607973579
+   "bricks": 36.571634629496295,
+   "boards": 12.190544876498764,
+   "steel": 9.447672279286543
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_rail_station_passanger",
@@ -27967,10 +28681,12 @@
    "RESOURCE_TRANSPORT_PASSANGER": 1000.0
   },
   "constructionResources": {
-   "workers": 536.0139928226172,
-   "concrete": 67.96733134919789,
+   "workers": 803.2535618235,
+   "concrete": 23.87280246405222,
    "gravel": 18.36369420311709,
-   "steel": 15.366275217550765
+   "bricks": 40.08593535013243,
+   "boards": 13.361978450044143,
+   "steel": 10.355533298784211
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_rail_station_passanger",
@@ -27997,10 +28713,12 @@
    "RESOURCE_TRANSPORT_PASSANGER": 1000.0
   },
   "constructionResources": {
-   "workers": 268.0069980756118,
-   "concrete": 33.983665951030495,
+   "workers": 401.62678421818913,
+   "concrete": 11.93640123750524,
    "gravel": 9.181847105773262,
-   "steel": 7.683137703198196
+   "bricks": 20.042967921386598,
+   "boards": 6.680989307128866,
+   "steel": 5.177766713024871
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_rail_station_passanger",
@@ -28027,10 +28745,12 @@
    "RESOURCE_TRANSPORT_PASSANGER": 1000.0
   },
   "constructionResources": {
-   "workers": 240.29392336161905,
-   "concrete": 31.220060996049867,
+   "workers": 369.41923563544367,
+   "concrete": 9.914384470868802,
    "gravel": 7.626449592976002,
-   "steel": 7.424705455744917
+   "bricks": 19.368796841073696,
+   "boards": 6.456265613691232,
+   "steel": 5.003605850610705
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_rail_station_passanger",
@@ -28057,10 +28777,12 @@
    "RESOURCE_TRANSPORT_PASSANGER": 500.0
   },
   "constructionResources": {
-   "workers": 289.45691187014904,
-   "concrete": 37.17418168780618,
+   "workers": 439.6173589806244,
+   "concrete": 12.39770791457775,
    "gravel": 9.536698395829038,
-   "steel": 8.634225708852334
+   "bricks": 22.524067066571305,
+   "boards": 7.508022355523768,
+   "steel": 5.818717325530921
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_rail_station_passanger_small",
@@ -28087,10 +28809,12 @@
    "RESOURCE_TRANSPORT_PASSANGER": 250.0
   },
   "constructionResources": {
-   "workers": 144.7284554688388,
-   "concrete": 18.587090766357033,
+   "workers": 219.80867856272292,
+   "concrete": 6.198853955866155,
    "gravel": 4.768349196820119,
-   "steel": 4.317112827898336
+   "bricks": 11.262033464082617,
+   "boards": 3.7540111546942057,
+   "steel": 2.9093586448880093
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_rail_station_passanger",
@@ -28117,10 +28841,12 @@
    "RESOURCE_TRANSPORT_PASSANGER": 250.0
   },
   "constructionResources": {
-   "workers": 129.396896582679,
-   "concrete": 16.9928921630329,
+   "workers": 201.17943644852647,
+   "concrete": 5.148773085168071,
    "gravel": 3.9605946808985157,
-   "steel": 4.127496042286229
+   "bricks": 10.767380979877117,
+   "boards": 3.5891269932923726,
+   "steel": 2.781573419801589
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_rail_station_passanger",
@@ -28555,7 +29281,7 @@
   "consumptionPerSecond": {},
   "livingSpace": 18.0,
   "citizenAbleServe": 0,
-  "qualityOfLiving": 0.8,
+  "qualityOfLiving": 0.85,
   "attractiveScore": null,
   "storages": {
    "RESOURCE_TRANSPORT_PASSANGER": 18.0
@@ -29344,7 +30070,7 @@
  },
  {
   "id": "dlc3/residential_wood2",
-  "nameId": null,
+  "nameId": 68697,
   "types": [
    "TYPE_LIVING"
   ],
@@ -29367,10 +30093,9 @@
    "boards": 6.359335884643439
   },
   "electricWorkerFactors": {},
-  "nameStr": "Wooden house",
   "menuSfx": "building_residential_small",
   "dlc": "dlc3",
-  "de": "Wooden house",
+  "de": "Holzhaus",
   "en": "Wooden house"
  },
  {
@@ -29386,7 +30111,7 @@
   "consumption": {},
   "consumptionPerSecond": {},
   "livingSpace": 0,
-  "citizenAbleServe": 3.0,
+  "citizenAbleServe": 4.0,
   "qualityOfLiving": null,
   "attractiveScore": 2.5,
   "storages": {},
@@ -29406,7 +30131,7 @@
  },
  {
   "id": "dlc3/restaurant2",
-  "nameId": null,
+  "nameId": 90027,
   "types": [
    "TYPE_SHOP",
    "SUBTYPE_RESTAURANT"
@@ -29431,7 +30156,35 @@
    "steel": 5.561995811646481
   },
   "electricWorkerFactors": {},
-  "nameStr": "Restaurant",
+  "menuSfx": "building_co_beach_restaurant",
+  "dlc": "dlc3",
+  "de": "Restaurant",
+  "en": "Restaurant"
+ },
+ {
+  "id": "dlc3/restaurant3",
+  "nameId": 90027,
+  "types": [
+   "TYPE_SHOP",
+   "SUBTYPE_RESTAURANT"
+  ],
+  "workers": 12.0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 5.0,
+  "qualityOfLiving": null,
+  "attractiveScore": 1.0,
+  "storages": {},
+  "constructionResources": {
+   "workers": 638.2251529050789,
+   "concrete": 26.91051514815893,
+   "gravel": 20.70039626781456,
+   "boards": 36.41324543198449
+  },
+  "electricWorkerFactors": {},
   "menuSfx": "building_co_beach_restaurant",
   "dlc": "dlc3",
   "de": "Restaurant",
@@ -29740,10 +30493,9 @@
    "RESOURCE_TRANSPORT_SEWAGE": 1.0
   },
   "constructionResources": {
-   "workers": 498.9569177736105,
-   "concrete": 17.846382221147998,
-   "gravel": 13.72798632396,
-   "asphalt": 10.982389059168,
+   "workers": 601.9168152033105,
+   "concrete": 26.769573331722,
+   "gravel": 20.59197948594,
    "bricks": 25.117467678360896,
    "boards": 8.3724892261203,
    "steel": 3.139683459795112
@@ -29933,8 +30685,8 @@
   "constructionResources": {
    "workers": 2969.3037446069366,
    "concrete": 50.32601161839768,
-   "gravel": 38.71231662953667,
-   "asphalt": 30.96985330362934,
+   "gravel": 38.71231662953668,
+   "asphalt": 30.969853303629343,
    "bricks": 204.73877101404742,
    "boards": 68.24625700468248,
    "steel": 25.592346376755927
@@ -30039,6 +30791,37 @@
   "en": "Grain storage"
  },
  {
+  "id": "dlc3/silo5",
+  "nameId": 6107,
+  "types": [
+   "TYPE_STORAGE"
+  ],
+  "workers": 0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 939.9037674403437,
+   "concrete": 8.076315740053333,
+   "gravel": 6.212550569271795,
+   "asphalt": 4.970040455417436,
+   "bricks": 72.57561504868,
+   "boards": 24.191871682893336,
+   "steel": 9.071951881085
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_storage_grain",
+  "dlc": "dlc3",
+  "de": "Kornspeicher",
+  "en": "Grain storage"
+ },
+ {
   "id": "dlc3/slaughterhouse",
   "nameId": 6105,
   "types": [
@@ -30059,12 +30842,12 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1358.1812022964464,
+   "workers": 1358.181202296446,
    "concrete": 32.188230972631246,
    "gravel": 24.760177671254805,
    "asphalt": 19.808142137003845,
    "bricks": 84.58101747665349,
-   "boards": 28.193672492217832,
+   "boards": 28.19367249221783,
    "steel": 10.572627184581686
   },
   "electricWorkerFactors": {
@@ -30092,10 +30875,9 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 259.52285066614667,
-   "concrete": 8.680674948887553,
-   "gravel": 6.677442268375041,
-   "asphalt": 5.341953814700033,
+   "workers": 309.6036676789595,
+   "concrete": 13.02101242333133,
+   "gravel": 10.016163402562562,
    "bricks": 13.659532854901801,
    "boards": 4.553177618300601,
    "steel": 1.7074416068627252
@@ -30149,7 +30931,7 @@
   "consumption": {},
   "consumptionPerSecond": {},
   "livingSpace": 0,
-  "citizenAbleServe": 7.0,
+  "citizenAbleServe": 9.0,
   "qualityOfLiving": null,
   "attractiveScore": 2.0,
   "storages": {},
@@ -30174,23 +30956,23 @@
   "types": [
    "TYPE_SPORT"
   ],
-  "workers": 30.0,
+  "workers": 35.0,
   "professors": 0,
   "production": {},
   "consumption": {},
   "consumptionPerSecond": {},
   "livingSpace": 0,
-  "citizenAbleServe": 7.0,
+  "citizenAbleServe": 8.0,
   "qualityOfLiving": null,
   "attractiveScore": 3.0,
   "storages": {},
   "constructionResources": {
-   "workers": 4911.769595736161,
+   "workers": 4911.76959573616,
    "concrete": 163.83455258828417,
    "gravel": 126.02657891406474,
    "asphalt": 100.8212631312518,
-   "bricks": 205.94875879960563,
-   "boards": 105.03990348397387,
+   "bricks": 205.94875879960557,
+   "boards": 105.03990348397386,
    "steel": 47.5777851804139
   },
   "electricWorkerFactors": {},
@@ -30205,13 +30987,13 @@
   "types": [
    "TYPE_SPORT"
   ],
-  "workers": 50.0,
+  "workers": 70.0,
   "professors": 0,
   "production": {},
   "consumption": {},
   "consumptionPerSecond": {},
   "livingSpace": 0,
-  "citizenAbleServe": 8.0,
+  "citizenAbleServe": 7.0,
   "qualityOfLiving": null,
   "attractiveScore": 4.0,
   "storages": {},
@@ -30223,6 +31005,34 @@
    "bricks": 457.14551506047917,
    "boards": 250.63477459673507,
    "steel": 116.0949511285051
+  },
+  "electricWorkerFactors": {},
+  "menuSfx": "building_sport_hall",
+  "dlc": "dlc3",
+  "de": "Sporthalle",
+  "en": "Sport hall"
+ },
+ {
+  "id": "dlc3/sports_hall4",
+  "nameId": 6271,
+  "types": [
+   "TYPE_SPORT"
+  ],
+  "workers": 5.0,
+  "professors": 0,
+  "production": {},
+  "consumption": {},
+  "consumptionPerSecond": {},
+  "livingSpace": 0,
+  "citizenAbleServe": 6.0,
+  "qualityOfLiving": null,
+  "attractiveScore": null,
+  "storages": {},
+  "constructionResources": {
+   "workers": 213.17554580875688,
+   "concrete": 5.452974058427631,
+   "gravel": 4.194595429559716,
+   "boards": 16.695179373929015
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_sport_hall",
@@ -30262,7 +31072,7 @@
  },
  {
   "id": "dlc3/statue_1",
-  "nameId": null,
+  "nameId": 68698,
   "types": [
    "TYPE_MONUMENT"
   ],
@@ -30285,7 +31095,6 @@
    "steel": 2.547676401905811
   },
   "electricWorkerFactors": {},
-  "nameStr": "Statue",
   "menuSfx": "building_monument",
   "dlc": "dlc3",
   "de": "Statue",
@@ -30293,7 +31102,7 @@
  },
  {
   "id": "dlc3/statue_2",
-  "nameId": null,
+  "nameId": 68698,
   "types": [
    "TYPE_MONUMENT"
   ],
@@ -30316,7 +31125,6 @@
    "steel": 3.7818038987687324
   },
   "electricWorkerFactors": {},
-  "nameStr": "Statue",
   "menuSfx": "building_monument",
   "dlc": "dlc3",
   "de": "Statue",
@@ -30324,7 +31132,7 @@
  },
  {
   "id": "dlc3/statue_3",
-  "nameId": null,
+  "nameId": 68698,
   "types": [
    "TYPE_MONUMENT"
   ],
@@ -30347,7 +31155,6 @@
    "steel": 6.054196732285141
   },
   "electricWorkerFactors": {},
-  "nameStr": "Statue",
   "menuSfx": "building_monument",
   "dlc": "dlc3",
   "de": "Statue",
@@ -30355,7 +31162,7 @@
  },
  {
   "id": "dlc3/statue_4",
-  "nameId": null,
+  "nameId": 68698,
   "types": [
    "TYPE_MONUMENT"
   ],
@@ -30378,7 +31185,6 @@
    "steel": 27.851521263474098
   },
   "electricWorkerFactors": {},
-  "nameStr": "Statue",
   "dlc": "dlc3",
   "de": "Statue",
   "en": "Statue"
@@ -30389,24 +31195,24 @@
   "types": [
    "TYPE_ATTRACTION"
   ],
-  "workers": 15.0,
+  "workers": 7.0,
   "professors": 0,
   "production": {},
   "consumption": {},
   "consumptionPerSecond": {},
   "livingSpace": 0,
-  "citizenAbleServe": 5.0,
+  "citizenAbleServe": 9.0,
   "qualityOfLiving": null,
   "attractiveScore": 1.8,
   "storages": {},
   "constructionResources": {
-   "workers": 666.2826062687116,
+   "workers": 814.9099034189105,
    "concrete": 23.424417695108087,
    "gravel": 18.018782842390834,
    "asphalt": 14.415026273912668,
    "bricks": 33.942931168529924,
-   "boards": 11.314310389509973,
-   "steel": 4.2428663960662405
+   "boards": 20.057092574815798,
+   "steel": 9.488535707249735
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_co_swimmingpool",
@@ -30431,13 +31237,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 2467.0303847220057,
-   "concrete": 93.49143249658495,
-   "gravel": 71.91648653583458,
-   "asphalt": 57.53318922866766,
-   "bricks": 118.9956931443846,
-   "boards": 39.6652310481282,
-   "steel": 14.874461643048075
+   "workers": 2274.727507374368,
+   "concrete": 46.745716248292474,
+   "gravel": 35.95824326791729,
+   "asphalt": 28.76659461433383,
+   "bricks": 148.74461643048073,
+   "boards": 49.58153881016025,
+   "steel": 18.59307705381009
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_technical_services",
@@ -30462,10 +31268,10 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 1851.2054689007055,
-   "concrete": 69.44557452152716,
-   "gravel": 53.419672708867054,
-   "asphalt": 42.73573816709364,
+   "workers": 1330.3636599892518,
+   "concrete": 24.30595108253451,
+   "gravel": 18.69688544810347,
+   "asphalt": 14.957508358482775,
    "bricks": 89.99231813723142,
    "boards": 29.99743937907714,
    "steel": 11.249039767153928
@@ -30493,13 +31299,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 623.1644268840602,
-   "concrete": 24.070179448122854,
-   "gravel": 18.515522652402197,
-   "asphalt": 14.812418121921757,
-   "bricks": 29.608421751259474,
-   "boards": 9.869473917086491,
-   "steel": 3.7010527189074343
+   "workers": 622.4466918082059,
+   "concrete": 12.035089724061427,
+   "gravel": 9.257761326201098,
+   "asphalt": 7.406209060960879,
+   "bricks": 37.010527189074345,
+   "boards": 12.336842396358115,
+   "steel": 8.442479228093106
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_technical_services",
@@ -30509,7 +31315,7 @@
  },
  {
   "id": "dlc3/theatre",
-  "nameId": null,
+  "nameId": 68699,
   "types": [
    "TYPE_KINO"
   ],
@@ -30533,10 +31339,9 @@
    "steel": 6.43928948518789
   },
   "electricWorkerFactors": {},
-  "nameStr": "Theatre",
   "menuSfx": "building_co_theatre",
   "dlc": "dlc3",
-  "de": "Theatre",
+  "de": "Theater",
   "en": "Theatre"
  },
  {
@@ -30657,8 +31462,8 @@
    "concrete": 85.9727482565356,
    "gravel": 66.13288327425815,
    "asphalt": 52.90630661940652,
-   "bricks": 234.13191658698724,
-   "boards": 109.5776537089688,
+   "bricks": 234.13191658698722,
+   "boards": 109.57765370896877,
    "steel": 48.186698481357226
   },
   "electricWorkerFactors": {},
@@ -30685,13 +31490,13 @@
   "attractiveScore": null,
   "storages": {},
   "constructionResources": {
-   "workers": 6158.17301684294,
+   "workers": 6158.173016842939,
    "concrete": 109.07807571490285,
    "gravel": 83.90621208838681,
    "asphalt": 67.12496967070945,
-   "bricks": 363.2480843118436,
-   "boards": 160.00537233212214,
-   "steel": 68.759617075885
+   "bricks": 363.24808431184357,
+   "boards": 160.0053723321221,
+   "steel": 68.75961707588499
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_headquarters_communist_party",
@@ -30891,10 +31696,10 @@
    "RESOURCE_TRANSPORT_COVERED": 400.0
   },
   "constructionResources": {
-   "workers": 516.227747816906,
-   "concrete": 24.31169456970305,
-   "gravel": 18.70130351515619,
-   "asphalt": 14.961042812124953,
+   "workers": 375.96797145323455,
+   "concrete": 12.155847284851525,
+   "gravel": 9.350651757578095,
+   "asphalt": 7.4805214060624765,
    "bricks": 20.203559579105413,
    "boards": 6.734519859701805,
    "steel": 2.5254449473881766
@@ -30924,13 +31729,13 @@
    "RESOURCE_TRANSPORT_COVERED": 400.0
   },
   "constructionResources": {
-   "workers": 576.073236905624,
+   "workers": 778.1088326966781,
    "concrete": 29.498303624058604,
    "gravel": 22.691002787737386,
    "asphalt": 18.15280223018991,
-   "bricks": 20.203559579105413,
-   "boards": 6.734519859701805,
-   "steel": 2.5254449473881766
+   "bricks": 37.520896361195774,
+   "boards": 12.506965453731924,
+   "steel": 4.690112045149472
   },
   "electricWorkerFactors": {},
   "menuSfx": "building_warehouse_covered_combined",
@@ -30957,10 +31762,10 @@
    "RESOURCE_TRANSPORT_COVERED": 800.0
   },
   "constructionResources": {
-   "workers": 1044.6763099409113,
-   "concrete": 47.83845726491246,
-   "gravel": 36.79881328070189,
-   "asphalt": 29.439050624561517,
+   "workers": 768.6852103356472,
+   "concrete": 23.91922863245623,
+   "gravel": 18.399406640350946,
+   "asphalt": 14.719525312280759,
    "bricks": 42.230923776889966,
    "boards": 14.076974592296656,
    "steel": 5.278865472111246
@@ -31023,10 +31828,10 @@
    "RESOURCE_TRANSPORT_COVERED": 1000.0
   },
   "constructionResources": {
-   "workers": 1337.9508325605284,
-   "concrete": 42.392966258967604,
-   "gravel": 32.6099740453597,
-   "asphalt": 26.087979236287758,
+   "workers": 1093.3760272203306,
+   "concrete": 21.196483129483802,
+   "gravel": 16.30498702267985,
+   "asphalt": 13.043989618143879,
    "bricks": 58.89128473206465,
    "boards": 29.14432432280853,
    "steel": 13.069748238780269
@@ -31089,10 +31894,10 @@
    "RESOURCE_TRANSPORT_COVERED": 140.0
   },
   "constructionResources": {
-   "workers": 291.34539433728247,
-   "concrete": 6.824712386753009,
-   "gravel": 5.249778759040776,
-   "asphalt": 4.199823007232621,
+   "workers": 251.97205364447663,
+   "concrete": 3.4123561933765045,
+   "gravel": 2.624889379520388,
+   "asphalt": 2.0999115036163105,
    "bricks": 18.222746824428928,
    "boards": 6.074248941476309,
    "steel": 2.277843353053616
@@ -31160,10 +31965,9 @@
    "RESOURCE_TRANSPORT_WATER": 1.0
   },
   "constructionResources": {
-   "workers": 465.25227806882543,
-   "concrete": 16.293939838129898,
-   "gravel": 12.533799875484537,
-   "asphalt": 10.02703990038763,
+   "workers": 559.2557771349594,
+   "concrete": 24.44090975719485,
+   "gravel": 18.800699813226807,
    "bricks": 19.842306640171653,
    "boards": 6.614102213390551,
    "steel": 4.095054299476331,
@@ -31194,10 +31998,9 @@
    "RESOURCE_TRANSPORT_WATER": 7.0
   },
   "constructionResources": {
-   "workers": 80.50724005836418,
-   "concrete": 1.7123580525453994,
-   "gravel": 1.3171985019579995,
-   "asphalt": 1.0537588015663997,
+   "workers": 90.38622882304917,
+   "concrete": 2.5685370788180992,
+   "gravel": 1.9757977529369994,
    "steel": 1.2175756003622595,
    "mcomponents": 0.16952284242996804,
    "bricks": 3.230927653587302,
@@ -31228,10 +32031,9 @@
    "RESOURCE_TRANSPORT_WATER": 2.0
   },
   "constructionResources": {
-   "workers": 43.71433166203772,
-   "concrete": 0.5018925432945806,
-   "gravel": 0.38607118714967736,
-   "asphalt": 0.30885694971974187,
+   "workers": 46.6098655656603,
+   "concrete": 0.7528388149418708,
+   "gravel": 0.579106780724516,
    "steel": 0.6734075043287351,
    "mcomponents": 0.07989776671759417,
    "bricks": 2.3191857926742645,
@@ -31262,10 +32064,9 @@
    "RESOURCE_TRANSPORT_WATER": 500.0
   },
   "constructionResources": {
-   "workers": 583.5653356721263,
-   "concrete": 12.442301171831886,
-   "gravel": 9.571000901409143,
-   "asphalt": 7.656800721127315,
+   "workers": 655.3478424326947,
+   "concrete": 18.66345175774783,
+   "gravel": 14.356501352113716,
    "bricks": 18.94144352622217,
    "boards": 6.313814508740723,
    "steel": 10.097685652956493,
@@ -31296,10 +32097,9 @@
    "RESOURCE_TRANSPORT_WATER": 20.0
   },
   "constructionResources": {
-   "workers": 42.179979397313225,
-   "concrete": 1.001081986048468,
-   "gravel": 0.7700630661911292,
-   "asphalt": 0.6160504529529034,
+   "workers": 47.95545239374669,
+   "concrete": 1.501622979072702,
+   "gravel": 1.155094599286694,
    "steel": 0.5642534148784693,
    "mcomponents": 0.07062377772717152,
    "bricks": 1.8020742543043675,
@@ -31330,10 +32130,9 @@
    "RESOURCE_TRANSPORT_WATER": 200.0
   },
   "constructionResources": {
-   "workers": 368.49027334511067,
-   "concrete": 3.751913610457146,
-   "gravel": 2.886087392659343,
-   "asphalt": 2.3088699141274747,
+   "workers": 390.13592879005574,
+   "concrete": 5.627870415685719,
+   "gravel": 4.329131088989015,
    "bricks": 26.28602880355371,
    "boards": 8.76200960118457,
    "steel": 3.93970512092988,

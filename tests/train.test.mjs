@@ -6,6 +6,7 @@ import {
   vehicleCargoCapacity, vehicleReference, vehicleSupportsCargo, vehicleDrive,
 } from '../js/train.js';
 import { vehicleProductionGroup } from '../js/calc.js';
+import { resourceTransportSubtype } from '../js/fleet.js';
 
 const sheetVehicles = JSON.parse(readFileSync(new URL('../data/vehicles.json', import.meta.url))).vehicles;
 const rail = JSON.parse(readFileSync(new URL('../data/game/rail_vehicles.json', import.meta.url)));
@@ -177,12 +178,12 @@ test('the Skoda DLC road vehicles the game names are offered in the pool', () =>
     entry.sourceGameId === vehicle.id || entry.name === (vehicle.de || vehicle.en)));
   assert.deepEqual(unlisted.map(vehicle => vehicle.id), [],
     'Skoda vehicles the pool cannot list');
-  for (const name of ['Skd 706R Covered', 'Skd 6T + D4', 'Skd 706 RO + D4', 'Skd 9T + PO-1']) {
-    const entry = byName.get(name);
-    assert.ok(entry, `${name} is missing from the vehicle pool`);
+  for (const id of ['covered_skd706r', 'bust_skd_6Tr_d4', 'bus_skoda706ro_d4', 'bust_skd_9Tr_po1e']) {
+    const entry = merged.find(vehicle => vehicle.sourceGameId === id);
+    assert.ok(entry, `${id} is missing from the vehicle pool`);
     assert.equal(entry.gameOnly, true);
-    assert.ok(Array.isArray(entry.gameRecipe), `${name} has no production recipe`);
-    assert.ok(['Bus', 'LKW'].includes(entry.attrs.Typ), `${name} has type ${entry.attrs.Typ}`);
+    assert.ok(Array.isArray(entry.gameRecipe), `${id} has no production recipe`);
+    assert.ok(['Bus', 'LKW'].includes(entry.attrs.Typ), `${id} has type ${entry.attrs.Typ}`);
   }
 });
 
@@ -230,18 +231,18 @@ test('unmatched wagons do not mistake construction materials for cargo', () => {
   assert.equal(vehicleCargoCapacity(covered, 'Elektronik-Bauteile'), 0);
 });
 
-test('current game data gives exact capacities to 86 of 116 train wagons', () => {
+test('current game data gives exact capacities to 89 of 120 train wagons', () => {
   const wagons = merged.filter(vehicle =>
     ['Güterwagon', 'Passagierwagen'].includes(vehicle.attrs.Typ));
-  assert.equal(wagons.length, 116);
+  assert.equal(wagons.length, 120);
   assert.equal(wagons.filter(vehicle =>
-    vehicle.provenance?.cargoCapacities === 'game-file').length, 86);
+    vehicle.provenance?.cargoCapacities === 'game-file').length, 89);
 
   const hopper = byName.get('Schüttgutwagen');
   assert.equal(vehicleCargoCapacity(hopper, 'Kohle'), 50);
   assert.equal(vehicleCargoCapacity(hopper, 'Stahl'), 0);
   const open = byName.get('Offener Wagen 13-401');
-  assert.equal(vehicleCargoCapacity(open, 'Stahl'), 67);
+  assert.equal(vehicleCargoCapacity(open, 'Stahl'), 63);
   assert.equal(vehicleCargoCapacity(open, 'Kohle'), 0);
 });
 
@@ -364,7 +365,7 @@ test('a game vehicle keeps the origin the game file states', () => {
   // A game-only vehicle has no spreadsheet row, so before this the origin came
   // out absent and every one of the 579 such vehicles was priced as Soviet.
   const gameOnly = merged.filter(vehicle => vehicle.gameOnly);
-  assert.equal(gameOnly.length, 579, 'the size of the game-only pool moved');
+  assert.equal(gameOnly.length, 656, 'the size of the game-only pool moved');
   const withOrigin = merged.filter(vehicle => Number.isInteger(vehicle.gameCountryId));
   assert.ok(withOrigin.length >= gameOnly.length,
     `only ${withOrigin.length} entries carry the country the game states`);
@@ -522,4 +523,41 @@ test('recommendation ranks and sizes wagons using exact compatible capacity', ()
   const result = recommendTrain(tr, [steam], [exactSmall, exactLarge]);
   assert.deepEqual(result[1], { name: 'Exact long', count: 2, cargo: 'Kohle' });
   assert.equal(vehicleSupportsCargo(exactLarge, 'Stahl'), false);
+});
+
+test('Space Program propellant transport classes map exact subtypes and cargos', () => {
+  assert.equal(resourceTransportSubtype('RESOURCE_TRANSPORT_CRYO'), 18);
+  assert.equal(resourceTransportSubtype('RESOURCE_TRANSPORT_HYPERGOLIC'), 19);
+
+  const [oilWagon, cryoWagon, hypergolicWagon] = mergeVehiclePools([], [], [
+    {
+      id: 'space_kerosene_tank', de: 'Kerosene cistern', type: 'VEHICLETYPE_RAIL_VAGON',
+      emptyWeight: 22, from: 1960, capacity: 60, transportType: 'RESOURCE_TRANSPORT_OIL',
+      electric: false, countryId: 39001,
+    },
+    {
+      id: 'space_lox_tank', de: 'LOX cistern', type: 'VEHICLETYPE_RAIL_VAGON',
+      emptyWeight: 25, from: 1960, capacity: 45, transportType: 'RESOURCE_TRANSPORT_CRYO',
+      electric: false, countryId: 39001,
+    },
+    {
+      id: 'space_hyper_tank', de: 'Hypergolic cistern', type: 'VEHICLETYPE_RAIL_VAGON',
+      emptyWeight: 24, from: 1965, capacity: 50, transportType: 'RESOURCE_TRANSPORT_HYPERGOLIC',
+      electric: false, countryId: 39001,
+    },
+  ]);
+
+  assert.equal(vehicleSupportsCargo(oilWagon, 'Petroleum'), true);
+  assert.equal(vehicleCargoCapacity(oilWagon, 'Kerosene'), 60);
+  assert.equal(vehicleSupportsCargo(oilWagon, 'Flüssigsauerstoff'), false);
+
+  assert.equal(vehicleSupportsCargo(cryoWagon, 'Flüssigsauerstoff'), true);
+  assert.equal(vehicleCargoCapacity(cryoWagon, 'Liquid oxygen'), 45);
+  assert.equal(vehicleSupportsCargo(cryoWagon, 'UDMH'), false);
+  assert.ok(Array.isArray(cryoWagon.gameRecipe));
+
+  assert.equal(vehicleSupportsCargo(hypergolicWagon, 'UDMH'), true);
+  assert.equal(vehicleCargoCapacity(hypergolicWagon, 'N2O4'), 50);
+  assert.equal(vehicleSupportsCargo(hypergolicWagon, 'Petroleum'), false);
+  assert.ok(Array.isArray(hypergolicWagon.gameRecipe));
 });

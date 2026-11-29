@@ -147,7 +147,7 @@
   "dlc": "dlc3"
  },
  {
-  "name": "SO Series",
+  "name": "SO-Serie",
   "attrs": {
    "Typ": "Lokomotive",
    "Länge": 13.75,
@@ -187,6 +187,59 @@
    "Antriebsart": "?"
   },
   "dlc": "dlc3"
+ },
+ {
+  "name": "9P tunnel boring machine",
+  "attrs": {
+   "Typ": "Lokomotive",
+   "Länge": 4.32,
+   "Leergewicht": 120.0,
+   "Von": 1935,
+   "Bis": 1957,
+   "Motorleistung": 235.0,
+   "Max. Geschwindigkeit": 30.0,
+   "Antriebsart": "S"
+  },
+  "dlc": "dlc3"
+ },
+ {
+  "name": "9P Series",
+  "attrs": {
+   "Typ": "Lokomotive",
+   "Länge": 8.41,
+   "Leergewicht": 45.0,
+   "Von": 1935,
+   "Bis": 1957,
+   "Motorleistung": 235.0,
+   "Max. Geschwindigkeit": 35.0,
+   "Antriebsart": "S"
+  },
+  "dlc": "dlc3"
+ },
+ {
+  "name": "O(v)-Serie",
+  "attrs": {
+   "Typ": "Lokomotive",
+   "Länge": 9.76,
+   "Leergewicht": 55.0,
+   "Von": 1901,
+   "Bis": 1964,
+   "Motorleistung": 720.0,
+   "Max. Geschwindigkeit": 50.0,
+   "Antriebsart": "S"
+  },
+  "dlc": "dlc3",
+  "tender": {
+   "name": "O(v) Tender",
+   "attrs": {
+    "Typ": "Tender",
+    "Länge": 6.67,
+    "Leergewicht": 18.6,
+    "Von": 1901,
+    "Bis": 1964
+   },
+   "dlc": "dlc3"
+  }
  },
  {
   "name": "Dampf P36",
@@ -242,20 +295,6 @@
    "Motorleistung": 745.0,
    "Max. Geschwindigkeit": 105.0,
    "Antriebsart": "?"
-  },
-  "dlc": "dlc3"
- },
- {
-  "name": "Steam crane Industrial works Bay City",
-  "attrs": {
-   "Typ": "Lokomotive",
-   "Länge": 8.46,
-   "Leergewicht": 22.0,
-   "Von": 1913,
-   "Bis": 1950,
-   "Motorleistung": 680.0,
-   "Max. Geschwindigkeit": 45.0,
-   "Antriebsart": "S"
   },
   "dlc": "dlc3"
  }

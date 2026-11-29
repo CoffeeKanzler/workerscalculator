@@ -19,10 +19,10 @@ test('vehicles/trains transit markers are excluded from the dataset', () => {
 
 test('nuclear power chain converges (Zaporozie reactor)', () => {
   const r = solveChain('eletric', 5850, gameBuildings, eco,
-    { producerChoice: new Map([['eletric', 'Zaporozie Reactor']]) });
+    { producerChoice: new Map([['eletric', 'Saporischschja-Reaktor']]) });
   assert.ok(!r.diverged, 'chain diverged');
   const row = r.rows.find(x => x.key === 'eletric');
-  assert.equal(row.building.de, 'Zaporozie Reactor');
+  assert.equal(row.building.de, 'Saporischschja-Reaktor');
   assert.ok(r.rows.find(x => x.key === 'nuclearfuel'), 'fuel chain present');
 });
 

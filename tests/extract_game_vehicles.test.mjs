@@ -110,15 +110,15 @@ test('the shipped raw vehicle dataset keeps the game-curated Skoda DLC names', (
   const raw = JSON.parse(readFileSync(
     new URL('../data/game/vehicles_raw.json', import.meta.url)));
   const expected = new Map([
-    ['covered_skd706r', 'Skd 706R Covered'],
-    ['bust_skd_6Tr_d4', 'Skd 6T + D4'],
-    ['bus_skoda706ro_d4', 'Skd 706 RO + D4'],
-    ['bust_skd_9Tr_po1e', 'Skd 9T + PO-1'],
+    ['covered_skd706r', { de: 'Skd\u00a0706R (Abgedeckt)', en: 'Skd 706R Covered' }],
+    ['bust_skd_6Tr_d4', { de: 'Skd\u00a06T +\u00a0D4', en: 'Skd 6T + D4' }],
+    ['bus_skoda706ro_d4', { de: 'Skd\u00a0706\u00a0RO\u00a0+\u00a0D4', en: 'Skd 706 RO + D4' }],
+    ['bust_skd_9Tr_po1e', { de: 'Skd 9T + PO-1', en: 'Skd 9T + PO-1' }],
   ]);
-  for (const [id, name] of expected) {
+  for (const [id, names] of expected) {
     const vehicle = raw.find(entry => entry.id === id);
     assert.ok(vehicle, `${id} is missing from the raw vehicle dataset`);
-    assert.equal(vehicle.de, name);
-    assert.equal(vehicle.en, name);
+    assert.equal(vehicle.de, names.de);
+    assert.equal(vehicle.en, names.en);
   }
 });

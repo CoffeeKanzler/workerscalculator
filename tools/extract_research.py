@@ -24,7 +24,14 @@ IMPLICIT_GAMEPLAY_EFFECTS = {
     'pipeline_pressure',
     'tourist_visa_east',
     'tourist_visa_west',
+    'space_orbital_rendezvous',
 }
+
+
+def is_research_unlock(directive):
+    """True for $UNLOCK_RESEARCH and its layout-arrow variants (_UPARROW, etc.)."""
+    token = directive.split()[0]
+    return token == '$UNLOCK_RESEARCH' or token.startswith('$UNLOCK_RESEARCH_')
 
 
 def parse_research(path, localization):
@@ -40,10 +47,10 @@ def parse_research(path, localization):
         cost_match = next((re.match(r'^\$COST\s+([\d.]+)', line) for line in directives
                            if line.startswith('$COST ')), None)
         name_id = int(name_match.group(1)) if name_match else None
-        unlocks_research = any(line.startswith('$UNLOCK_RESEARCH ') for line in directives)
+        unlocks_research = any(is_research_unlock(line) for line in directives)
         functional_unlocks = [line.split()[0][1:] for line in directives
                               if line.startswith('$UNLOCK_')
-                              and not line.startswith('$UNLOCK_RESEARCH ')]
+                              and not is_research_unlock(line)]
         paid = bool(functional_unlocks) or not unlocks_research or key in IMPLICIT_GAMEPLAY_EFFECTS
         record = {
             'key': key,
@@ -65,10 +72,12 @@ def validate(records):
     expected = {
         'phone_tapping': 1, 'woodcutting_planting': 1, 'opec': 1,
         'pipeline_pressure': 1, 'tourist_visa_east': 1, 'tourist_visa_west': 1,
+        'space_orbital_rendezvous': 1, 'space_rocket_fuel': 1,
+        'bitumen_study': 0, 'fatique_of_materials': 0,
         'concrete_study': 0, 'logistic_optimization': 0, 'faculty_geology': 0,
     }
-    assert len(records) == 117, f'expected 117 research entries, got {len(records)}'
-    assert sum(record['pointCost'] for record in records) == 87
+    assert len(records) == 135, f'expected 135 research entries, got {len(records)}'
+    assert sum(record['pointCost'] for record in records) == 105
     for key, point_cost in expected.items():
         assert by_key[key]['pointCost'] == point_cost, (key, by_key[key])
     assert all(record['en'] and record['de'] for record in records)

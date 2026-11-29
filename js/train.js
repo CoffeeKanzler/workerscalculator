@@ -1,6 +1,6 @@
 import {
   normalVehicleProductionRecipe, resourceTransportSubtype, vehicleRuntimeCategory,
-} from './fleet.js?v=26';
+} from './fleet.js?v=29';
 
 export const isLocomotive = vehicle =>
   ['Lokomotive', 'Triebwagen'].includes(vehicle?.attrs?.Typ);
@@ -33,7 +33,11 @@ const TRANSPORT_CARGO = new Map([
     'waste_aluminium', 'Aluminiumschrott', 'Aluminum scrap')],
   ['RESOURCE_TRANSPORT_OIL', cargoNames(
     'oil', 'Öl', 'fuel', 'Treibstoff', 'Fuel', 'bitumen', 'Bitumen',
-    'fertiliser_liquid', 'Flüssigdünger', 'Liquid fertilizer')],
+    'fertiliser_liquid', 'Flüssigdünger', 'Liquid fertilizer',
+    'kerosene', 'Kerosen', 'Kerosene', 'Petroleum')],
+  ['RESOURCE_TRANSPORT_CRYO', cargoNames(
+    'lox', 'Flüssigsauerstoff', 'Liquid oxygen', 'Liquid Oxygen')],
+  ['RESOURCE_TRANSPORT_HYPERGOLIC', cargoNames('udmh', 'UDMH', 'n2o4', 'N2O4')],
   ['RESOURCE_TRANSPORT_CEMENT', cargoNames(
     'cement', 'Zement', 'Cement', 'alumina', 'Aluminiumoxid', 'Aluminum oxide')],
   ['RESOURCE_TRANSPORT_COOLER', cargoNames('meat', 'Fleisch', 'Meat')],

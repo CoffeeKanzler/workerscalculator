@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import os from 'node:os';
+import path from 'node:path';
 import {
   completedPaidResearchKeys,
   lowTechDisplayValues,
@@ -8,10 +11,11 @@ import {
 } from '../js/research.js';
 
 const definitions = JSON.parse(readFileSync(new URL('../data/game/research.json', import.meta.url)));
+const repoRoot = new URL('..', import.meta.url).pathname;
 
 test('game research data reproduces the LowTech paid/free boundary', () => {
-  assert.equal(definitions.length, 117);
-  assert.equal(definitions.filter(item => item.pointCost === 1).length, 87);
+  assert.equal(definitions.length, 135);
+  assert.equal(definitions.filter(item => item.pointCost === 1).length, 105);
   assert.equal(definitions.filter(item => item.pointCost === 0).length, 30);
   const byKey = new Map(definitions.map(item => [item.key, item]));
   assert.equal(byKey.get('phone_tapping').pointCost, 1);
@@ -20,10 +24,51 @@ test('game research data reproduces the LowTech paid/free boundary', () => {
   assert.equal(byKey.get('pipeline_pressure').pointCost, 1);
   assert.equal(byKey.get('tourist_visa_east').pointCost, 1);
   assert.equal(byKey.get('tourist_visa_west').pointCost, 1);
+  assert.equal(byKey.get('space_rocket_fuel').pointCost, 1);
+  assert.equal(byKey.get('space_udmh_fuel').pointCost, 1);
+  assert.equal(byKey.get('space_orbital_rendezvous').pointCost, 1);
+  assert.equal(byKey.get('space_orbital_rendezvous').classification, 'gameplay-effect');
+  assert.equal(byKey.get('bitumen_study').pointCost, 0);
+  assert.equal(byKey.get('fatique_of_materials').pointCost, 0);
   assert.equal(byKey.get('concrete_study').pointCost, 0);
   assert.equal(byKey.get('logistic_optimization').pointCost, 0);
   assert.equal(byKey.get('faculty_geology').pointCost, 0);
   assert.ok(definitions.every(item => item.en && item.de));
+});
+
+test('research extractor treats $UNLOCK_RESEARCH arrow variants as prerequisite links, not functional unlocks', () => {
+  const dir = mkdtempSync(path.join(os.tmpdir(), 'workers-research-'));
+  const fixture = path.join(dir, 'research.ini');
+  writeFileSync(fixture, [
+    '$RESEARCH arrow_prereq',
+    '$COST 1300',
+    '$UNLOCK_RESEARCH_UPARROW target_a',
+    '$UNLOCK_RESEARCH_UPARROW2 target_b',
+    '$UNLOCK_RESEARCH_STRAIGHTARROW target_c',
+    '$NAME 101',
+    '$RESEARCH_ADD',
+    '$RESEARCH functional_with_arrow',
+    '$COST 2500',
+    '$UNLOCK_RESEARCH_UPARROW target_d',
+    '$UNLOCK_BUILDING_PRODUCTION kerosene',
+    '$NAME 102',
+    '$RESEARCH_ADD',
+  ].join('\n'));
+  const program = [
+    'import json, sys',
+    'sys.path.insert(0, "tools")',
+    'from extract_research import parse_research',
+    'loc = {"en": {101: "Prereq", 102: "Fuel"}, "de": {101: "Voraussetzung", 102: "Treibstoff"}}',
+    'print(json.dumps(parse_research(sys.argv[1], loc)))',
+  ].join('; ');
+  const run = spawnSync('python3', ['-c', program, fixture], { cwd: repoRoot, encoding: 'utf8' });
+  rmSync(dir, { recursive: true, force: true });
+  assert.equal(run.status, 0, run.stderr);
+  const parsed = JSON.parse(run.stdout);
+  assert.equal(parsed[0].pointCost, 0);
+  assert.equal(parsed[0].classification, 'prerequisite-only');
+  assert.equal(parsed[1].pointCost, 1);
+  assert.equal(parsed[1].classification, 'gameplay-unlock');
 });
 
 test('imported completion spends points only for completed paid research', () => {

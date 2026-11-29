@@ -378,60 +378,6 @@
   "classification": "prerequisite-only"
  },
  {
-  "key": "fuel_study",
-  "nameId": 11195,
-  "de": "Treibstoffherstellung",
-  "en": "Fuel Processing Study",
-  "cost": 1300.0,
-  "pointCost": 0,
-  "classification": "prerequisite-only"
- },
- {
-  "key": "bitumen_study",
-  "nameId": 11197,
-  "de": "Bitumenherstellung",
-  "en": "Bitumen Production Study",
-  "cost": 1300.0,
-  "pointCost": 0,
-  "classification": "prerequisite-only"
- },
- {
-  "key": "refinery_project",
-  "nameId": 11199,
-  "de": "Raffinerie",
-  "en": "Refinery Design and Construction",
-  "cost": 1900.0,
-  "pointCost": 1,
-  "classification": "gameplay-unlock"
- },
- {
-  "key": "engineering_init",
-  "nameId": 11100,
-  "de": "Ingenieurwesen",
-  "en": "Engineering",
-  "cost": 1500.0,
-  "pointCost": 1,
-  "classification": "gameplay-unlock"
- },
- {
-  "key": "metallurgy_study",
-  "nameId": 11201,
-  "de": "Metallurgie",
-  "en": "Introduction to Metallurgy",
-  "cost": 1300.0,
-  "pointCost": 0,
-  "classification": "prerequisite-only"
- },
- {
-  "key": "newpylons",
-  "nameId": 11438,
-  "de": "Moderne Strommasten",
-  "en": "Modern Electric Pylons",
-  "cost": 1800.0,
-  "pointCost": 1,
-  "classification": "gameplay-unlock"
- },
- {
   "key": "steel_production",
   "nameId": 11203,
   "de": "Stahl",
@@ -729,15 +675,6 @@
   "classification": "gameplay-unlock"
  },
  {
-  "key": "18mw_pole",
-  "nameId": 11271,
-  "de": "Starkstrom-Kabel",
-  "en": "High-Capacity Electric Wiring",
-  "cost": 700.0,
-  "pointCost": 1,
-  "classification": "gameplay-unlock"
- },
- {
   "key": "container_standards",
   "nameId": 11273,
   "de": "Containernormen",
@@ -891,24 +828,6 @@
   "classification": "gameplay-unlock"
  },
  {
-  "key": "eletric_east",
-  "nameId": 11405,
-  "de": "Stromverbindung zum sowjetischen Block",
-  "en": "Power Grid Connection with Soviet Countries",
-  "cost": 1100.0,
-  "pointCost": 1,
-  "classification": "gameplay-unlock"
- },
- {
-  "key": "eletric_west",
-  "nameId": 11407,
-  "de": "Stromverbindung zu westlichen Ländern",
-  "en": "Power Grid Connection with Western Countries",
-  "cost": 1800.0,
-  "pointCost": 1,
-  "classification": "gameplay-unlock"
- },
- {
   "key": "functionalism",
   "nameId": 11440,
   "de": "Sowjetischer Funktionalismus",
@@ -1015,6 +934,249 @@
   "cost": 1200.0,
   "pointCost": 1,
   "classification": "terminal-effect"
+ },
+ {
+  "key": "fuel_study",
+  "nameId": 11195,
+  "de": "Treibstoffherstellung",
+  "en": "Fuel Processing Study",
+  "cost": 1300.0,
+  "pointCost": 0,
+  "classification": "prerequisite-only"
+ },
+ {
+  "key": "bitumen_study",
+  "nameId": 11197,
+  "de": "Bitumenherstellung",
+  "en": "Bitumen Production Study",
+  "cost": 1300.0,
+  "pointCost": 0,
+  "classification": "prerequisite-only"
+ },
+ {
+  "key": "refinery_project",
+  "nameId": 11199,
+  "de": "Raffinerie",
+  "en": "Refinery Design and Construction",
+  "cost": 1900.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_rocket_fuel",
+  "nameId": 18550,
+  "de": "Raketentreibstoff",
+  "en": "Rocket Fuel",
+  "cost": 2500.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_rocket_engines",
+  "nameId": 18552,
+  "de": "Raketenantriebe",
+  "en": "Rocket Engines",
+  "cost": 3000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_rocket_assembly",
+  "nameId": 18556,
+  "de": "Raketenmontage",
+  "en": "Rocket Assembly",
+  "cost": 3500.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_sputnik",
+  "nameId": 18558,
+  "de": "Erster künstlicher Satellit",
+  "en": "First Artificial Satellite",
+  "cost": 4000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_engines_testing",
+  "nameId": 18554,
+  "de": "Raketenantriebstests",
+  "en": "Rocket Engine Testing",
+  "cost": 3500.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_laika",
+  "nameId": 18560,
+  "de": "Laika im Weltraum",
+  "en": "Laika in Space",
+  "cost": 4000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_vostok",
+  "nameId": 18562,
+  "de": "Erster Mensch im Weltraum",
+  "en": "First Human in Space",
+  "cost": 5000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_soyuz",
+  "nameId": 18564,
+  "de": "Erstes bemanntes Raumschiff",
+  "en": "First Piloted Spacecraft",
+  "cost": 6000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_udmh_fuel",
+  "nameId": 18572,
+  "de": "UDMH-Treibstoff",
+  "en": "UDMH Fuel",
+  "cost": 5000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_proton_rocket",
+  "nameId": 18574,
+  "de": "Protonrakete",
+  "en": "Proton Rocket",
+  "cost": 8000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_station",
+  "nameId": 18576,
+  "de": "Raumstationen",
+  "en": "Space Stations",
+  "cost": 9000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_station_supply",
+  "nameId": 18578,
+  "de": "Raumstationsversorgung",
+  "en": "Space Station Resupply",
+  "cost": 9000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_station_complex",
+  "nameId": 18580,
+  "de": "Komplexe Raumstationen",
+  "en": "Complex Space Stations",
+  "cost": 12000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "spacecargo_east",
+  "nameId": 68240,
+  "de": "Weltraumverträge aus dem sowjetischen Block",
+  "en": "Soviet Bloc Space Contracts",
+  "cost": 12000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "spacecargo_west",
+  "nameId": 68242,
+  "de": "Westliche Weltraumverträge",
+  "en": "Western Space Contracts",
+  "cost": 12000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_eliptical_orbits",
+  "nameId": 18566,
+  "de": "Höchst elliptische Umlaufbahnen",
+  "en": "Highly Elliptical Orbits",
+  "cost": 6000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_geosynch_orbits",
+  "nameId": 18568,
+  "de": "Geosynchrone Umlaufbahnen",
+  "en": "Geosynchronous Orbits",
+  "cost": 7000.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "space_orbital_rendezvous",
+  "nameId": 18570,
+  "de": "Umlaufbahnrendezvous",
+  "en": "Orbital Rendezvous",
+  "cost": 7000.0,
+  "pointCost": 1,
+  "classification": "gameplay-effect"
+ },
+ {
+  "key": "engineering_init",
+  "nameId": 11100,
+  "de": "Ingenieurwesen",
+  "en": "Engineering",
+  "cost": 1500.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "metallurgy_study",
+  "nameId": 11201,
+  "de": "Metallurgie",
+  "en": "Introduction to Metallurgy",
+  "cost": 1300.0,
+  "pointCost": 0,
+  "classification": "prerequisite-only"
+ },
+ {
+  "key": "18mw_pole",
+  "nameId": 11271,
+  "de": "Starkstrom-Kabel",
+  "en": "High-Capacity Electric Wiring",
+  "cost": 700.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "eletric_east",
+  "nameId": 11405,
+  "de": "Stromverbindung zum sowjetischen Block",
+  "en": "Power Grid Connection with Soviet Countries",
+  "cost": 1100.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "eletric_west",
+  "nameId": 11407,
+  "de": "Stromverbindung zu westlichen Ländern",
+  "en": "Power Grid Connection with Western Countries",
+  "cost": 1800.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
+ },
+ {
+  "key": "newpylons",
+  "nameId": 11438,
+  "de": "Moderne Strommasten",
+  "en": "Modern Electric Pylons",
+  "cost": 1800.0,
+  "pointCost": 1,
+  "classification": "gameplay-unlock"
  },
  {
   "key": "broadcasting_intro",

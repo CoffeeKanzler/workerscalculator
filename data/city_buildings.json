@@ -590,9 +590,9 @@
   },
   "kind": "Vanilla",
   "quality": 3.1,
-  "workers": 2.0,
+  "workers": 5.0,
   "special": 0,
-  "visitors": 34.0,
+  "visitors": 25.0,
   "inhabitants": 0,
   "power": 3.0,
   "maxKW": 50.0,
@@ -909,7 +909,13 @@
   "panels": 0.0,
   "ecomponents": 0.0,
   "mcomponents": 0.0,
-  "recommendedFor": 4258.765432
+  "recommendedFor": 4258.765432,
+  "gameId": "dlc1/okean",
+  "provenance": {
+   "identity": "game-file",
+   "workers": "game-file",
+   "serviceCapacity": "game-file"
+  }
  },
  {
   "de": "Einkaufzentrum",
@@ -5430,7 +5436,7 @@
   },
   "kind": "Vanilla",
   "quality": 1.8,
-  "workers": 18.0,
+  "workers": 10.0,
   "special": 0,
   "visitors": 90.0,
   "inhabitants": 0,

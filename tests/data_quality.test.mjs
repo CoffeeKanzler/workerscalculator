@@ -5,7 +5,9 @@ import { readFileSync } from 'node:fs';
 const rawBuildings = JSON.parse(readFileSync(new URL('../data/game/buildings_raw.json', import.meta.url)));
 const production = JSON.parse(readFileSync(new URL('../data/game/production_buildings.json', import.meta.url)));
 const cityBuildings = JSON.parse(readFileSync(new URL('../data/city_buildings.json', import.meta.url)));
-const resources = JSON.parse(readFileSync(new URL('../data/resources.json', import.meta.url))).resources;
+const resourcesFile = JSON.parse(readFileSync(new URL('../data/resources.json', import.meta.url)));
+const resources = resourcesFile.resources;
+const resourceDefaults = resourcesFile.defaults;
 const dataVersion = JSON.parse(readFileSync(new URL('../data/VERSION.json', import.meta.url)));
 
 test('dataset metadata never invents an unrecorded upstream game build', () => {
@@ -149,11 +151,11 @@ test('per-second electricity stays a utility field, not a per-worker material in
 test('stable city-building IDs expose only exact raw game facts', () => {
   const raw = new Map(rawBuildings.map(building => [building.id, building]));
   const identified = cityBuildings.filter(building => building.gameId);
-  // 41 spreadsheet rows matched to a game building, plus six water-supply
-  // buildings added straight from the game files by
+  // 42 spreadsheet rows matched to a game building (including dlc1/okean),
+  // plus six water-supply buildings added straight from the game files by
   // tools/add_city_water_supply.py, which are the game building rather than a
   // row matched to one.
-  assert.equal(identified.length, 47);
+  assert.equal(identified.length, 48);
   for (const building of identified) {
     const source = raw.get(building.gameId);
     assert.ok(source, `missing city source ${building.gameId}`);
@@ -186,5 +188,24 @@ test('city planner offers the early DLC water-supply buildings', () => {
     assert.equal(building.workers, workers);
     assert.equal(building.waterSupply, waterSupply);
     assert.equal(building.dlc, 'dlc3');
+  }
+});
+
+test('Space Program resources are defined without fabricated default prices', () => {
+  const byKey = new Map(resources.map(resource => [resource.key, resource]));
+  for (const [key, de, en] of [
+    ['kerosene', 'Petroleum', 'Kerosene'],
+    ['lox', 'Flüssigsauerstoff', 'Liquid oxygen'],
+    ['udmh', 'UDMH', 'UDMH'],
+    ['n2o4', 'N2O4', 'N2O4'],
+  ]) {
+    const entry = byKey.get(key);
+    assert.ok(entry, `${key} is missing from data/resources.json`);
+    assert.equal(entry.de, de);
+    assert.equal(entry.en, en);
+    for (const table of ['purchaseUSD', 'purchaseRUB', 'sellUSD', 'sellRUB']) {
+      assert.equal(resourceDefaults[table][key], undefined,
+        `${key} must not fabricate a 1979 default price in ${table}`);
+    }
   }
 });

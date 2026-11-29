@@ -507,12 +507,15 @@ GROUP_BY_RESOURCE = {
     'aluminium': ('Metallurgie', 'metallurgy'),
 }
 ADVANCED = ('Fortschrittliche Industrie', 'Advanced Industry')
+SPACE = ('Weltraumindustrie', 'Space industry')
 WORKSHOPS = ('Werkstätten', 'Workshops')
 MISC = ('Sonstiges', 'Miscellaneous')
 for k in ('uranium', 'yellowcake', 'uf6', 'nuclearfuel', 'nuclearfuelburned',
           'ecomponents', 'mcomponents', 'eletronics', 'explosives', 'fabric',
           'clothes', 'vehicles'):
     GROUP_BY_RESOURCE[k] = ADVANCED
+for k in ('kerosene', 'lox', 'udmh', 'n2o4'):
+    GROUP_BY_RESOURCE[k] = SPACE
 
 # game construction-resource key -> app material field
 CONSTRUCTION_MAP = {

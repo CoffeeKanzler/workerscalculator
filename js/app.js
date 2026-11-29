@@ -14,7 +14,7 @@ import {
 import {
   isLocomotive, evaluateConsist, eraOk, recommendTrain, mergeVehiclePools,
   vehicleCargoCapacity, vehicleSupportsCargo, vehicleDrive,
-} from './train.js?v=41';
+} from './train.js?v=44';
 import {
   createIndexedDbObservationStore,
   createIndexedDbStatsStore,
@@ -118,14 +118,14 @@ import {
   rankUsedMarketBorderRoutes,
   paginateVehicleOpportunities, shareSafeSaveImport, vehicleCategoryGroup,
   vehicleEconomicOpportunity, vehicleUsedMarketQuote,
-} from './fleet.js?v=34';
+} from './fleet.js?v=37';
 import {
   SaveFolderValidationError,
   orchestrateWorkshopCatalog,
   parseMapLayersInWorker,
-} from './adapters/save_folder_adapter.js?v=38';
+} from './adapters/save_folder_adapter.js?v=40';
 import { matchSaveBuilding } from './adapters/save_projection.js?v=39';
-import { bootstrapRuntime } from './bootstrap.js?v=20';
+import { bootstrapRuntime } from './bootstrap.js?v=22';
 import { getRuntimeConfig, hasSaveWorkspace } from './runtime/runtime_config.js?v=4';
 import {
   COMMAND_SECTIONS, sectionForTab, tabsForSection, surfaceState,

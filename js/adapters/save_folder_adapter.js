@@ -1,4 +1,4 @@
-import { resolveVehicleModels } from '../fleet.js?v=19';
+import { resolveVehicleModels } from '../fleet.js?v=22';
 import { latestProductivity } from '../save_model.js?v=26';
 import { buildImportedPlanning, projectSaveToRepublicModel } from './save_projection.js?v=39';
 import { readWorkshopIndex } from '../models/workshop_index.js?v=2';
