@@ -14,7 +14,7 @@ export const PLANNING_MODEL_SCHEMA_VERSION = 2;
 export const PLANNING_KEYS = Object.freeze([
   'currency', 'priceSource', 'decade', 'overrides',
   'plan', 'cities', 'activeCity', 'vanillaOnly',
-  'vehicleProduction', 'train', 'lowtech', 'dataset',
+  'vehicleProduction', 'space', 'train', 'lowtech', 'dataset',
   'tuning', 'buildingOverrides', 'customBuildings', 'advancedBuildingKey',
   'chains', 'activeChain', 'productionScope',
   'historyKey', 'historyCompareKeys', 'historyLogScale',
@@ -47,6 +47,28 @@ const DEFAULT_PLANNING = {
   activeCity: 0,
   vanillaOnly: false,
   vehicleProduction: { productivity: 1, timeUnit: 'year', rows: [] },
+  space: {
+    mode: 'catalog',
+    rocketId: null,
+    spacecraftId: null,
+    launches: 4,
+    periodDays: 365,
+    productivity: 1,
+    workerType: 'guest',
+    costBasis: 'opportunity',
+    contractPayout: null,
+    custom: {
+      name: '',
+      propellantFamily: 'r7',
+      propellants: { kerosene: 0, lox: 0, udmh: 0, n2o4: 0 },
+      materials: {
+        steel: 0, aluminium: 0, plastics: 0,
+        ecomponents: 0, mcomponents: 0, eletronics: 0, fabric: 0, chemicals: 0,
+      },
+      workdays: 0,
+    },
+    program: [],
+  },
   train: { cargo: 'Kohle', length: 450, locoName: null, locoCount: 1 },
   lowtech: {
     population: 2500, cities: 1, currentYear: 1930, startYear: 1920,

@@ -360,6 +360,16 @@ def bbox_length(vdir):
     return round(abs(f[5] - f[2]), 2)
 
 
+SPACE_ROLE_TOKENS = {
+    'SPACE_ROCKET': ('rocket', 'small'),
+    'SPACE_ROCKET_BIG': ('rocket', 'big'),
+    'SPACE_ROCKETPART': ('rocket-part', 'small'),
+    'SPACE_ROCKETPART_BIG': ('rocket-part', 'big'),
+    'SPACE_SHIP': ('spacecraft', 'small'),
+    'SPACE_SHIP_BIG': ('spacecraft', 'big'),
+}
+
+
 def parse_vehicle(path, category):
     v = {'id': os.path.basename(os.path.dirname(path)), 'category': category,
          'trainSet': [], 'lifespanYears': 0.0}
@@ -367,6 +377,11 @@ def parse_vehicle(path, category):
     horse_rows = []
     single_horse_power = 0.0
     road_recipe_malformed = False
+    rocket_parts = []
+    allowed_resources = []
+    cost_resources = {}
+    fuel_capacities = {}
+    limits = {}
     length = bbox_length(os.path.dirname(path))
     if length:
         v['length'] = length
@@ -393,6 +408,40 @@ def parse_vehicle(path, category):
                 v['nameStr'] = ' '.join(args).strip('"')
             elif key == 'TYPE' and args:
                 v['type'] = args[0]
+            elif key in SPACE_ROLE_TOKENS:
+                v['spaceRole'], v['spaceSize'] = SPACE_ROLE_TOKENS[key]
+            elif key == 'SPACE_SHIP_REENTRY':
+                v['spaceReentry'] = True
+            elif key == 'SPACE_CARGO_EAST':
+                v['spaceCargo'] = 'east'
+            elif key == 'SPACE_CARGO_WEST':
+                v['spaceCargo'] = 'west'
+            elif key == 'ROCKET_PART' and args:
+                rocket_parts.append(args[0])
+            elif key in ('FUEL_CAPACITY', 'FUEL_CAPACITY_NOSUPPLY') and args:
+                if len(args) >= 2:
+                    try:
+                        fuel_capacities[args[0]] = fuel_capacities.get(args[0], 0.0) + float(args[1])
+                    except ValueError:
+                        v['fuelCapacity'] = float(args[0])
+                else:
+                    v['fuelCapacity'] = float(args[0])
+            elif key == 'FUEL_CONSUMPTION_PER_SECOND' and args:
+                v['fuelConsumptionPerSecond'] = float(args[0])
+            elif key == 'LIMIT_MAX_HEIGHT' and args:
+                limits['maxHeight'] = float(args[0])
+            elif key == 'LIMIT_INCLINATION' and args:
+                limits['inclination'] = [float(x) for x in args]
+            elif key == 'LIMIT_ASCENDING_NODE' and args:
+                limits['ascendingNode'] = [float(x) for x in args]
+            elif key == 'OVERSIZE':
+                v['oversize'] = True
+            elif key == 'PURCHASE_EXCLUDE':
+                v['purchaseExclude'] = True
+            elif key == 'RESOURCE_ALLOW_ONLY' and args:
+                allowed_resources.append(args[0])
+            elif key == 'COST_RESOURCE' and len(args) >= 2:
+                cost_resources[args[0]] = cost_resources.get(args[0], 0.0) + float(args[1])
             elif key == 'HORSE':
                 if len(args) < 4:
                     road_recipe_malformed = True
@@ -432,6 +481,16 @@ def parse_vehicle(path, category):
             pass
     if not v['trainSet']:
         del v['trainSet']
+    if rocket_parts:
+        v['rocketParts'] = rocket_parts
+    if allowed_resources:
+        v['allowedResources'] = allowed_resources
+    if cost_resources:
+        v['costResources'] = cost_resources
+    if fuel_capacities:
+        v['fuelCapacities'] = fuel_capacities
+    if limits:
+        v['orbitalLimits'] = limits
     if v.get('type') in {
             'VEHICLETYPE_RAIL_LOCOMOTIVE', 'VEHICLETYPE_RAIL_SERVICE',
             'VEHICLETYPE_SHIP'}:
@@ -444,7 +503,21 @@ def parse_vehicle(path, category):
             v['singleHorsePower'] = single_horse_power
         else:
             v['roadRecipeBranch'] = 'ordinary'
-    return v if 'type' in v else None
+    return v if ('type' in v or 'spaceRole' in v or 'spaceCargo' in v) else None
+
+
+def is_space_hardware(vehicle):
+    return bool(vehicle.get('spaceRole') or vehicle.get('spaceCargo'))
+
+
+def split_space_hardware(vehicles):
+    regular, space = [], []
+    for vehicle in vehicles:
+        if is_space_hardware(vehicle):
+            space.append(vehicle)
+        else:
+            regular.append(vehicle)
+    return regular, space
 
 
 def extract_vehicles(media):
@@ -884,16 +957,21 @@ def main():
     if '--buildings-only' in sys.argv:
         return
 
-    vehicles = extract_vehicles(media)
-    attach_names(vehicles, loc)
+    all_vehicles = extract_vehicles(media)
+    attach_names(all_vehicles, loc)
+    vehicles, space_hardware = split_space_hardware(all_vehicles)
     with open(os.path.join(outdir, 'vehicles_raw.json'), 'w') as f:
         json.dump(vehicles, f, ensure_ascii=False, indent=1)
     from collections import Counter
     print(f'vehicles: {len(vehicles)} -> data/game/vehicles_raw.json '
           f'{dict(Counter(v["category"] for v in vehicles))}')
 
+    with open(os.path.join(outdir, 'space_hardware.json'), 'w') as f:
+        json.dump(space_hardware, f, ensure_ascii=False, indent=1)
+    print(f'space hardware: {len(space_hardware)} -> data/game/space_hardware.json')
+
     # full multi-language name table for every referenced id (for ROADMAP 5.2)
-    ids = {it.get('nameId') for it in buildings + vehicles} - {None}
+    ids = {it.get('nameId') for it in buildings + all_vehicles} - {None}
     names = {str(i): {code: tbl[i] for code, tbl in loc.items() if i in tbl} for i in sorted(ids)}
     with open(os.path.join(outdir, 'names.json'), 'w') as f:
         json.dump(names, f, ensure_ascii=False, indent=1)

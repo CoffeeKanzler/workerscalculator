@@ -106,10 +106,52 @@ function rawVehicleDisplayName(raw) {
   return D24_40_DISPLAY_NAMES[raw.id] || raw.de || raw.en || null;
 }
 
+const RESOURCE_KEY_ALIASES = new Map([
+  ['plants', cargoNames('plants', 'Pflanzen', 'Plant')],
+  ['chemicals', cargoNames('chemicals', 'Chemikalien', 'Chemicals')],
+  ['food', cargoNames('food', 'Essen', 'Food')],
+  ['clothes', cargoNames('clothes', 'Kleidung', 'Clothes', 'Clothing')],
+  ['alcohol', cargoNames('alcohol', 'Alkohol', 'Alcohol')],
+  ['fabric', cargoNames('fabric', 'Stoff', 'Fabric')],
+  ['mcomponents', cargoNames('mcomponents', 'Mechanik-Bauteile', 'Mechanical components')],
+  ['ecomponents', cargoNames('ecomponents', 'Elektronik-Bauteile', 'Electronic components')],
+  ['plastics', cargoNames('plastics', 'Kunststoffe', 'Plastic', 'Plastics')],
+  ['eletronics', cargoNames('eletronics', 'Elektronik', 'Electronics')],
+  ['explosives', cargoNames('explosives', 'Sprengstoff', 'Explosives', 'Explosive')],
+  ['steel', cargoNames('steel', 'Stahl', 'Steel')],
+  ['aluminium', cargoNames('aluminium', 'Aluminium', 'Aluminum')],
+  ['prefabpanels', cargoNames('prefabpanels', 'Plattenbauteile', 'Plate components')],
+  ['bricks', cargoNames('bricks', 'Ziegel', 'Brick', 'Bricks')],
+  ['wood', cargoNames('wood', 'Holz', 'Wood')],
+  ['boards', cargoNames('boards', 'Bretter', 'Boards')],
+  ['yellowcake', cargoNames('yellowcake', 'Uranoxid', 'Uranium oxide')],
+  ['oil', cargoNames('oil', 'Öl')],
+  ['fuel', cargoNames('fuel', 'Treibstoff', 'Fuel')],
+  ['bitumen', cargoNames('bitumen', 'Bitumen')],
+  ['fertiliser_liquid', cargoNames('fertiliser_liquid', 'Flüssigdünger', 'Liquid fertilizer')],
+  ['kerosene', cargoNames('kerosene', 'Kerosen', 'Kerosene', 'Petroleum')],
+  ['lox', cargoNames('lox', 'Flüssigsauerstoff', 'Liquid oxygen')],
+  ['udmh', cargoNames('udmh', 'UDMH')],
+  ['n2o4', cargoNames('n2o4', 'N2O4')],
+  ['livestock', cargoNames('livestock', 'Vieh', 'Livestock', 'Cattle')],
+  ['meat', cargoNames('meat', 'Fleisch', 'Meat')],
+  ['cement', cargoNames('cement', 'Zement', 'Cement')],
+  ['alumina', cargoNames('alumina', 'Aluminiumoxid', 'Aluminum oxide')],
+  ['water', cargoNames('water', 'Wasser', 'Water')],
+  ['usagewater', cargoNames('usagewater', 'Abwasser', 'Sewage')],
+]);
+
 export function vehicleSupportsCargo(vehicle, cargo) {
   if (Number.isFinite(vehicle?.gameCapacity) && vehicle?.gameTransportType) {
-    return vehicle.gameCapacity > 0
-      && (TRANSPORT_CARGO.get(vehicle.gameTransportType)?.has(String(cargo).toLowerCase()) ?? false);
+    if (!(vehicle.gameCapacity > 0)) return false;
+    const normalized = String(cargo).toLowerCase();
+    if (Array.isArray(vehicle.gameAllowedResources) && vehicle.gameAllowedResources.length) {
+      return vehicle.gameAllowedResources.some(key => {
+        const lower = String(key).toLowerCase();
+        return lower === normalized || (RESOURCE_KEY_ALIASES.get(lower)?.has(normalized) ?? false);
+      });
+    }
+    return TRANSPORT_CARGO.get(vehicle.gameTransportType)?.has(normalized) ?? false;
   }
   const fallbackType = SHEET_FREIGHT_TRANSPORT.get(vehicle?.attrs?.Frachtart);
   if (fallbackType
@@ -159,8 +201,9 @@ export function mergeVehiclePools(sheetVehicles, railSupplement, rawGameVehicles
       provenance: { productionCost: 'unavailable', cargoCapacities: 'unavailable' },
     });
   }
+  const regularRawVehicles = rawGameVehicles.filter(raw => !raw?.spaceRole && !raw?.spaceCargo);
   const rawByName = new Map();
-  for (const raw of rawGameVehicles) {
+  for (const raw of regularRawVehicles) {
     for (const name of [raw.de, raw.en]) {
       if (!name) continue;
       const key = name.toLowerCase();
@@ -196,6 +239,9 @@ export function mergeVehiclePools(sheetVehicles, railSupplement, rawGameVehicles
     if (Number.isFinite(raw.capacity) && raw.transportType) {
       vehicle.gameCapacity = raw.capacity;
       vehicle.gameTransportType = raw.transportType;
+      if (Array.isArray(raw.allowedResources) && raw.allowedResources.length) {
+        vehicle.gameAllowedResources = [...raw.allowedResources];
+      }
       vehicle.provenance.cargoCapacities = 'game-file';
     }
     if (typeof raw.electric === 'boolean') {
@@ -225,12 +271,15 @@ export function mergeVehiclePools(sheetVehicles, railSupplement, rawGameVehicles
   // and DLC families among them. The game files are the authority on what
   // exists, so anything they describe and the spreadsheet does not is added
   // here on its own terms rather than left out.
-  for (const raw of rawGameVehicles) {
+  for (const raw of regularRawVehicles) {
     const name = rawVehicleDisplayName(raw);
     if (!name || byName.has(name.toLowerCase())) continue;
     if (isGameTender(raw)) continue;
     const entry = gameOnlyVehicle(raw);
     if (!entry) continue;
+    if (Array.isArray(raw.allowedResources) && raw.allowedResources.length) {
+      entry.gameAllowedResources = [...raw.allowedResources];
+    }
     byName.set(name.toLowerCase(), entry);
     merged.push(entry);
   }

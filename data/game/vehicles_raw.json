@@ -1369,6 +1369,7 @@
   "capacity": 3.5,
   "transportType": "RESOURCE_TRANSPORT_COVERED",
   "countryId": 39011,
+  "purchaseExclude": true,
   "roadRecipeBranch": "ordinary",
   "de": "GZ-66 LKW (abgedeckt)",
   "en": "GZ66 covered"
@@ -4158,6 +4159,9 @@
   "capacity": 30.0,
   "transportType": "RESOURCE_TRANSPORT_OPEN",
   "countryId": 39018,
+  "allowedResources": [
+   "cargovehicles"
+  ],
   "roadRecipeBranch": "ordinary",
   "de": "Mark E (Tiefladeauflieger lang)",
   "en": "Mark E flatbed"
@@ -4636,6 +4640,9 @@
   "from": 1962,
   "to": 1980,
   "countryId": 39018,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "de": "Mark P (Holzauflieger)",
   "en": "Mark P logger"
@@ -4657,6 +4664,9 @@
   "from": 1946,
   "to": 1963,
   "countryId": 39016,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "de": "Pan Movic Wood",
   "en": "Pan Movic Wood"
@@ -4677,6 +4687,10 @@
   "from": 1975,
   "to": 1985,
   "countryId": 39009,
+  "allowedResources": [
+   "wood",
+   "boards"
+  ],
   "roadRecipeBranch": "ordinary",
   "de": "Rmn 12-215 (Holz mit Kran)",
   "en": "Rmn 12-215 logger with crane"
@@ -4697,6 +4711,10 @@
   "from": 1975,
   "to": 1985,
   "countryId": 39009,
+  "allowedResources": [
+   "wood",
+   "boards"
+  ],
   "roadRecipeBranch": "ordinary",
   "de": "Rmn 12-215 (Holz)",
   "en": "Rmn 12-215 logger"
@@ -4718,6 +4736,9 @@
   "from": 1982,
   "to": 3000,
   "countryId": 39000,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "de": "T815 Z22 (Holztransport)",
   "en": "T815-Z22 logger"
@@ -4739,6 +4760,9 @@
   "from": 1965,
   "to": 1983,
   "countryId": 39011,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "de": "U377 (Holz)",
   "en": "U377 logger"
@@ -6749,6 +6773,7 @@
   "lifespanYears": 0.0,
   "length": 5.61,
   "type": "VEHICLETYPE_ROAD",
+  "purchaseExclude": true,
   "nameId": 5035,
   "descriptionId": 5036,
   "costRUB": 4300.0,
@@ -7131,6 +7156,7 @@
   "from": 1957,
   "to": 1995,
   "countryId": 39011,
+  "purchaseExclude": true,
   "roadRecipeBranch": "ordinary",
   "de": "Zil 158",
   "en": "Zil-158 bus"
@@ -7450,6 +7476,7 @@
   "lifespanYears": 0.0,
   "length": 8.87,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 5289,
   "descriptionId": 5290,
   "costRUB": 4300.0,
@@ -7497,6 +7524,7 @@
   "lifespanYears": 0.0,
   "length": 16.32,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 5000,
   "descriptionId": 5001,
   "costRUB": 4300.0,
@@ -7886,6 +7914,7 @@
   "nameId": 5704,
   "descriptionId": 5705,
   "costRUB": 4300.0,
+  "purchaseExclude": true,
   "speed": 95.0,
   "powerKW": 900.0,
   "emptyWeight": 120.0,
@@ -8091,6 +8120,7 @@
   "lifespanYears": 0.0,
   "length": 19.44,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "speed": 80.0,
   "powerKW": 288.0,
   "from": 1972,
@@ -8106,6 +8136,7 @@
   "lifespanYears": 0.0,
   "length": 19.44,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "speed": 80.0,
   "powerKW": 288.0,
   "from": 1972,
@@ -8145,6 +8176,7 @@
   "lifespanYears": 0.0,
   "length": 19.39,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "speed": 80.0,
   "powerKW": 288.0,
   "from": 1991,
@@ -8184,6 +8216,7 @@
   "lifespanYears": 0.0,
   "length": 19.44,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "speed": 80.0,
   "powerKW": 288.0,
   "from": 1972,
@@ -8224,6 +8257,7 @@
   "lifespanYears": 0.0,
   "length": 19.43,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "speed": 80.0,
   "powerKW": 215.0,
   "emptyWeight": 36.0,
@@ -8265,6 +8299,7 @@
   "lifespanYears": 0.0,
   "length": 9.63,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "speed": 60.0,
   "from": 1973,
   "to": 1999,
@@ -8279,6 +8314,7 @@
   "lifespanYears": 0.0,
   "length": 9.35,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "speed": 60.0,
   "from": 1973,
   "to": 1999,
@@ -8432,6 +8468,7 @@
   "from": 1955,
   "to": 1985,
   "countryId": 39011,
+  "purchaseExclude": true,
   "de": "AGMu (Bauzug)",
   "en": "AGMu track builder"
  },
@@ -8444,6 +8481,7 @@
   "lifespanYears": 0.0,
   "length": 12.65,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 5194,
   "descriptionId": 5195,
   "costRUB": 4300.0,
@@ -8495,6 +8533,7 @@
   "from": 1965,
   "to": 1985,
   "countryId": 39011,
+  "purchaseExclude": true,
   "de": "DKGU-5 Kran (Bauzug)",
   "en": "DKGU-5 track builder"
  },
@@ -8532,7 +8571,8 @@
   "speed": 65.0,
   "from": 1961,
   "to": 1970,
-  "countryId": 39004
+  "countryId": 39004,
+  "purchaseExclude": true
  },
  {
   "id": "russian_service_edk300_vagon_2",
@@ -8544,7 +8584,8 @@
   "speed": 3.6,
   "from": 1961,
   "to": 1970,
-  "countryId": 39004
+  "countryId": 39004,
+  "purchaseExclude": true
  },
  {
   "id": "russian_service_muv69",
@@ -8575,6 +8616,7 @@
   "lifespanYears": 0.0,
   "length": 7.74,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 5206,
   "descriptionId": 5207,
   "costRUB": 4300.0,
@@ -8615,6 +8657,7 @@
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
   "nameStr": "Razici Stit KT1-5.6m",
   "costRUB": 4300.0,
+  "purchaseExclude": true,
   "speed": 60.0,
   "powerKW": 80.0,
   "emptyWeight": 170.0,
@@ -8633,6 +8676,7 @@
   "lifespanYears": 0.0,
   "length": 16.04,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameStr": "Razici Stit KT1-5.6m",
   "costRUB": 4300.0,
   "speed": 60.0,
@@ -8651,6 +8695,7 @@
   "lifespanYears": 0.0,
   "length": 19.03,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 5204,
   "descriptionId": 5205,
   "costRUB": 4300.0,
@@ -8697,6 +8742,7 @@
   "lifespanYears": 0.0,
   "length": 19.03,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 5204,
   "descriptionId": 5205,
   "costRUB": 4300.0,
@@ -8740,6 +8786,7 @@
   "lifespanYears": 0.0,
   "length": 25.74,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 5079,
   "descriptionId": 5080,
   "costRUB": 4300.0,
@@ -8782,6 +8829,7 @@
   "lifespanYears": 0.0,
   "length": 26.78,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 5081,
   "descriptionId": 5082,
   "countryId": 39007,
@@ -8825,6 +8873,7 @@
   "lifespanYears": 0.0,
   "length": 26.82,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 5083,
   "descriptionId": 5084,
   "costRUB": 4300.0,
@@ -8865,6 +8914,7 @@
   "lifespanYears": 0.0,
   "length": 21.34,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 5446,
   "descriptionId": 5447,
   "costRUB": 4300.0,
@@ -8912,6 +8962,7 @@
   "lifespanYears": 0.0,
   "length": 20.98,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 5085,
   "descriptionId": 5086,
   "costRUB": 4300.0,
@@ -8931,6 +8982,7 @@
   "lifespanYears": 0.0,
   "length": 20.98,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 5085,
   "descriptionId": 5086,
   "costRUB": 4300.0,
@@ -8974,6 +9026,7 @@
   "lifespanYears": 0.0,
   "length": 20.22,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 5604,
   "descriptionId": 5605,
   "costRUB": 4300.0,
@@ -9045,6 +9098,7 @@
   "descriptionId": 5413,
   "costRUB": 4300.0,
   "emptyWeight": 6.0,
+  "purchaseExclude": true,
   "speed": 55.0,
   "capacity": 70.0,
   "transportType": "RESOURCE_TRANSPORT_PASSANGER",
@@ -9130,6 +9184,7 @@
   "lifespanYears": 0.0,
   "length": 6.15,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 5418,
   "descriptionId": 5419,
   "costRUB": 4300.0,
@@ -9150,6 +9205,7 @@
   "lifespanYears": 0.0,
   "length": 10.71,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 5418,
   "descriptionId": 5419,
   "costRUB": 4300.0,
@@ -9201,6 +9257,7 @@
   "emptyWeight": 1.0,
   "speed": 65.0,
   "trainGroup": "tram",
+  "purchaseExclude": true,
   "capacity": 1.0,
   "transportType": "RESOURCE_TRANSPORT_PASSANGER",
   "from": 1985,
@@ -9262,6 +9319,7 @@
   "lifespanYears": 0.0,
   "length": 10.26,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameStr": "KTP-1",
   "descriptionId": 5088,
   "costRUB": 4300.0,
@@ -9563,6 +9621,7 @@
   "consumption": 0.0,
   "emptyWeight": 25.0,
   "capacity": 45.0,
+  "purchaseExclude": true,
   "transportType": "RESOURCE_TRANSPORT_COOLER",
   "trainGroup": "vagon",
   "countryId": 39011,
@@ -9621,6 +9680,7 @@
   "consumption": 0.0,
   "capacity": 50.0,
   "emptyWeight": 18.0,
+  "purchaseExclude": true,
   "transportType": "RESOURCE_TRANSPORT_COVERED",
   "trainGroup": "vagon",
   "countryId": 39011,
@@ -9641,6 +9701,7 @@
   "consumption": 0.0,
   "capacity": 50.0,
   "emptyWeight": 17.0,
+  "purchaseExclude": true,
   "transportType": "RESOURCE_TRANSPORT_LIVESTOCK",
   "trainGroup": "vagon",
   "countryId": 39000,
@@ -9701,6 +9762,7 @@
   "emptyWeight": 17.0,
   "transportType": "RESOURCE_TRANSPORT_GRAVEL",
   "trainGroup": "vagon",
+  "purchaseExclude": true,
   "countryId": 39011,
   "de": "Schüttgutwagen",
   "en": "Open hopper"
@@ -9760,6 +9822,7 @@
   "capacity": 75.0,
   "emptyWeight": 18.0,
   "countryId": 39011,
+  "purchaseExclude": true,
   "transportType": "RESOURCE_TRANSPORT_OPEN",
   "trainGroup": "vagon",
   "de": "Flachwagen",
@@ -9877,6 +9940,7 @@
   "emptyWeight": 25.0,
   "consumption": 0.0,
   "capacity": 105.0,
+  "purchaseExclude": true,
   "transportType": "RESOURCE_TRANSPORT_PASSANGER",
   "countryId": 39011,
   "trainGroup": "vagon",
@@ -9953,6 +10017,7 @@
   "consumption": 0.0,
   "emptyWeight": 19.0,
   "capacity": 57.0,
+  "purchaseExclude": true,
   "transportType": "RESOURCE_TRANSPORT_OIL",
   "trainGroup": "vagon",
   "de": "Tankwagen",
@@ -10033,6 +10098,7 @@
   "capacity": 10.0,
   "transportType": "RESOURCE_TRANSPORT_SEWAGE",
   "trainGroup": "vagon",
+  "purchaseExclude": true,
   "de": "Sewage vagon",
   "en": "Sewage vagon"
  },
@@ -10051,6 +10117,7 @@
   "capacity": 10.0,
   "transportType": "RESOURCE_TRANSPORT_WATER",
   "trainGroup": "vagon",
+  "purchaseExclude": true,
   "de": "Water vagon",
   "en": "Water vagon"
  },
@@ -10202,6 +10269,7 @@
   "lifespanYears": 0.0,
   "length": 9.66,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "speed": 80.0,
   "powerKW": 215.0,
   "emptyWeight": 36.0,
@@ -10218,6 +10286,7 @@
   "lifespanYears": 0.0,
   "length": 13.31,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "speed": 80.0,
   "powerKW": 215.0,
   "emptyWeight": 36.0,
@@ -10260,6 +10329,7 @@
   "lifespanYears": 0.0,
   "length": 15.24,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "speed": 70.0,
   "powerKW": 215.0,
   "emptyWeight": 36.0,
@@ -10437,6 +10507,7 @@
   "costRUB": 4300.0,
   "consumption": 0.0,
   "speed": 258.0,
+  "purchaseExclude": true,
   "powerKW": 750.0,
   "emptyWeight": 3.4,
   "capacity": 2.15,
@@ -10876,6 +10947,7 @@
   "nameId": 5235,
   "descriptionId": 5236,
   "costRUB": 4300.0,
+  "purchaseExclude": true,
   "speed": 60.0,
   "powerKW": 1030.0,
   "emptyWeight": 758.0,
@@ -11335,6 +11407,7 @@
   "lifespanYears": 0.0,
   "length": 14.63,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameStr": "Budd 2200-Series Reversed",
   "costUSD": 4300.0,
   "speed": 89.0,
@@ -11836,6 +11909,7 @@
   "lifespanYears": 0.0,
   "length": 25.65,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameStr": "VV 063",
   "costRUB": 1.0,
   "speed": 110.0,
@@ -12140,6 +12214,7 @@
   "lifespanYears": 0.0,
   "length": 17.26,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameStr": "Dvojicka 125.8",
   "costRUB": 1.0,
   "speed": 90.0,
@@ -12177,6 +12252,7 @@
   "lifespanYears": 0.0,
   "length": 17.29,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameStr": "Dvojicka 131",
   "costRUB": 1.0,
   "speed": 100.0,
@@ -12214,6 +12290,7 @@
   "lifespanYears": 0.0,
   "length": 17.32,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 90047,
   "costRUB": 1.0,
   "speed": 100.0,
@@ -12321,6 +12398,10 @@
   "countryId": 39018,
   "transportType": "RESOURCE_TRANSPORT_COVERED",
   "trainGroup": "vagon",
+  "allowedResources": [
+   "plants",
+   "plastics"
+  ],
   "dlc": "cwc",
   "de": "Abgedeckter Wagen (50t)",
   "en": "Covered hopper (50t)"
@@ -12341,6 +12422,11 @@
   "countryId": 39018,
   "transportType": "RESOURCE_TRANSPORT_OPEN",
   "trainGroup": "vagon",
+  "allowedResources": [
+   "boards",
+   "prefabpanels",
+   "bricks"
+  ],
   "dlc": "cwc",
   "de": "Centerbeam (20m)",
   "en": "Centerbeam (20m)"
@@ -12381,6 +12467,11 @@
   "countryId": 39018,
   "transportType": "RESOURCE_TRANSPORT_OPEN",
   "trainGroup": "vagon",
+  "allowedResources": [
+   "boards",
+   "prefabpanels",
+   "bricks"
+  ],
   "dlc": "cwc",
   "de": "Centerbeam (22m)",
   "en": "Centerbeam (22m)"
@@ -12401,6 +12492,10 @@
   "countryId": 39018,
   "transportType": "RESOURCE_TRANSPORT_COVERED",
   "trainGroup": "vagon",
+  "allowedResources": [
+   "plants",
+   "plastics"
+  ],
   "dlc": "cwc",
   "de": "Schüttgutwagen (Abgedeckt) 4180",
   "en": "4180 open hopper "
@@ -12441,6 +12536,9 @@
   "countryId": 39018,
   "transportType": "RESOURCE_TRANSPORT_OPEN",
   "trainGroup": "vagon",
+  "allowedResources": [
+   "vehicles"
+  ],
   "dlc": "cwc",
   "de": "Containerwagen F-70-81 (40ft)",
   "en": "Container wagon (40ft)"
@@ -12461,6 +12559,9 @@
   "countryId": 39018,
   "transportType": "RESOURCE_TRANSPORT_OPEN",
   "trainGroup": "vagon",
+  "allowedResources": [
+   "vehicles"
+  ],
   "dlc": "cwc",
   "de": "Containerwagen (40ft)",
   "en": "Container wagon (40ft)"
@@ -12480,6 +12581,10 @@
   "to": 1990,
   "transportType": "RESOURCE_TRANSPORT_COVERED",
   "trainGroup": "vagon",
+  "allowedResources": [
+   "plants",
+   "plastics"
+  ],
   "dlc": "cwc",
   "de": "Schüttgutwagen (Abgedeckt) 4550",
   "en": "4550 open hopper"
@@ -12500,6 +12605,9 @@
   "countryId": 39018,
   "transportType": "RESOURCE_TRANSPORT_OPEN",
   "trainGroup": "vagon",
+  "allowedResources": [
+   "steel"
+  ],
   "dlc": "cwc",
   "de": "G41 Stahltransport (Abgedeckt)",
   "en": "G41-C covered"
@@ -12520,6 +12628,9 @@
   "countryId": 39018,
   "transportType": "RESOURCE_TRANSPORT_OPEN",
   "trainGroup": "vagon",
+  "allowedResources": [
+   "steel"
+  ],
   "dlc": "cwc",
   "de": "G41 Stahltransport (Offen)",
   "en": "G41-C open"
@@ -12540,6 +12651,9 @@
   "countryId": 39018,
   "transportType": "RESOURCE_TRANSPORT_OPEN",
   "trainGroup": "vagon",
+  "allowedResources": [
+   "vehicles"
+  ],
   "dlc": "cwc",
   "de": "Containerwagen (53ft)",
   "en": "Container wagon (53ft)"
@@ -12708,6 +12822,7 @@
   "consumption": 0.0,
   "speed": 100.0,
   "capacity": 37.0,
+  "purchaseExclude": true,
   "from": 1951,
   "to": 1985,
   "countryId": 39006,
@@ -12728,6 +12843,7 @@
   "consumption": 0.0,
   "speed": 75.0,
   "capacity": 68.0,
+  "purchaseExclude": true,
   "from": 1946,
   "to": 1951,
   "countryId": 39006,
@@ -12748,6 +12864,7 @@
   "consumption": 0.0,
   "speed": 130.0,
   "capacity": 58.0,
+  "purchaseExclude": true,
   "from": 1930,
   "to": 1982,
   "countryId": 39006,
@@ -12895,6 +13012,7 @@
   "consumption": 0.0,
   "speed": 65.0,
   "capacity": 49.0,
+  "purchaseExclude": true,
   "from": 1912,
   "to": 1978,
   "countryId": 39011,
@@ -12938,6 +13056,7 @@
   "consumption": 0.0,
   "speed": 85.0,
   "capacity": 64.0,
+  "purchaseExclude": true,
   "from": 1931,
   "to": 1978,
   "countryId": 39011,
@@ -13002,6 +13121,7 @@
   "consumption": 0.0,
   "speed": 115.0,
   "capacity": 64.0,
+  "purchaseExclude": true,
   "from": 1931,
   "to": 1972,
   "countryId": 39011,
@@ -13048,6 +13168,9 @@
   "from": 1910,
   "to": 1965,
   "countryId": 39003,
+  "allowedResources": [
+   "fabric"
+  ],
   "dlc": "dlc3",
   "de": "Kassel G (für Pferde)",
   "en": "Kassel G (for horses)"
@@ -13231,6 +13354,7 @@
   "consumption": 0.0,
   "speed": 70.0,
   "capacity": 49.0,
+  "purchaseExclude": true,
   "from": 1924,
   "to": 1978,
   "countryId": 39011,
@@ -13277,6 +13401,11 @@
   "from": 1942,
   "to": 1965,
   "countryId": 39003,
+  "allowedResources": [
+   "steel",
+   "aluminium",
+   "prefabpanels"
+  ],
   "dlc": "dlc3",
   "de": "Köln SSyms",
   "en": "Koln SSyms"
@@ -13298,6 +13427,11 @@
   "from": 1942,
   "to": 1965,
   "countryId": 39003,
+  "allowedResources": [
+   "steel",
+   "aluminium",
+   "prefabpanels"
+  ],
   "dlc": "dlc3",
   "de": "Köln SSys",
   "en": "Koln SSys"
@@ -13729,6 +13863,9 @@
   "from": 1924,
   "to": 1937,
   "countryId": 39011,
+  "allowedResources": [
+   "livestock"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "AMO-15 (Viehtransport)",
@@ -14376,6 +14513,7 @@
   "consumption": 0.0,
   "speed": 120.0,
   "capacity": 44.0,
+  "purchaseExclude": true,
   "from": 1928,
   "to": 1962,
   "trainGroup": "locomotive",
@@ -15869,6 +16007,12 @@
   "from": 1951,
   "to": 1961,
   "countryId": 39004,
+  "allowedResources": [
+   "food",
+   "alcohol",
+   "clothes",
+   "eletronics"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "B Fram V901 Van",
@@ -15996,6 +16140,12 @@
   "from": 1946,
   "to": 1962,
   "countryId": 39011,
+  "allowedResources": [
+   "food",
+   "alcohol",
+   "clothes",
+   "eletronics"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "GAZ-51 (Abgedeckter Laster)",
@@ -16017,6 +16167,9 @@
   "from": 1950,
   "to": 1962,
   "countryId": 39011,
+  "allowedResources": [
+   "food"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "PAZ-657 (Brotlaster)",
@@ -16063,6 +16216,9 @@
   "from": 1932,
   "to": 1955,
   "countryId": 39011,
+  "allowedResources": [
+   "food"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "Gaz AA Хлеб",
@@ -16106,6 +16262,12 @@
   "from": 1947,
   "to": 1965,
   "countryId": 39016,
+  "allowedResources": [
+   "food",
+   "alcohol",
+   "clothes",
+   "eletronics"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "Rnt 1400kg van",
@@ -16295,6 +16457,12 @@
   "from": 1947,
   "to": 1959,
   "countryId": 39000,
+  "allowedResources": [
+   "food",
+   "alcohol",
+   "clothes",
+   "eletronics"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "Skd M706RO (Abgedeckt)",
@@ -17657,6 +17825,9 @@
   "from": 1850,
   "to": 1937,
   "countryId": 39011,
+  "allowedResources": [
+   "vehicles"
+  ],
   "roadRecipeBranch": "horse-team",
   "dlc": "dlc3",
   "de": "Pferdegezogener Ladeflächenwagen",
@@ -17677,6 +17848,9 @@
   "from": 1850,
   "to": 1937,
   "countryId": 39011,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "horse-team",
   "dlc": "dlc3",
   "de": null,
@@ -17942,6 +18116,9 @@
   "from": 1939,
   "to": 1953,
   "countryId": 39017,
+  "allowedResources": [
+   "livestock"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "Fi 626 (Viehtransport)",
@@ -17963,6 +18140,9 @@
   "from": 1908,
   "to": 1927,
   "countryId": 39018,
+  "allowedResources": [
+   "livestock"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "For TT (Viehtransport)",
@@ -17984,6 +18164,9 @@
   "from": 1912,
   "to": 1924,
   "countryId": 39021,
+  "allowedResources": [
+   "livestock"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "RuBalt M24/35 (Viehtransport)",
@@ -18005,6 +18188,9 @@
   "from": 1927,
   "to": 1940,
   "countryId": 39000,
+  "allowedResources": [
+   "livestock"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "T24 (Viehtransport)",
@@ -18026,6 +18212,9 @@
   "from": 1933,
   "to": 1958,
   "countryId": 39011,
+  "allowedResources": [
+   "livestock"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "ZIS-5 Viehtransport",
@@ -19698,6 +19887,9 @@
   "from": 1927,
   "to": 1940,
   "countryId": 39000,
+  "allowedResources": [
+   "vehicles"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "T24 (Ladeflächenwagen)",
@@ -19719,6 +19911,9 @@
   "from": 1913,
   "to": 1932,
   "countryId": 39016,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "Berli CBA (Holz)",
@@ -19741,6 +19936,9 @@
   "speed": 65.0,
   "powerKW": 36.8,
   "emptyWeight": 2.0,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "Gaz AA Holz",
@@ -19762,6 +19960,9 @@
   "from": 1912,
   "to": 1924,
   "countryId": 39021,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "RuBalt M24/35 (Holzfäller)",
@@ -19784,6 +19985,9 @@
   "speed": 62.0,
   "powerKW": 132.0,
   "emptyWeight": 9.9,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "T-111 (Holz)",
@@ -19805,6 +20009,9 @@
   "from": 1927,
   "to": 1940,
   "countryId": 39000,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "T24 (Holzfäller)",
@@ -19822,6 +20029,7 @@
   "consumption": 0.0,
   "speed": 155.0,
   "capacity": 56.0,
+  "purchaseExclude": true,
   "from": 1930,
   "to": 1978,
   "countryId": 39006,
@@ -21982,6 +22190,7 @@
   "type": "VEHICLETYPE_RAIL_VAGON",
   "nameId": 91172,
   "descriptionId": 5080,
+  "purchaseExclude": true,
   "speed": 70.0,
   "powerKW": 288.0,
   "from": 1925,
@@ -22000,6 +22209,7 @@
   "lifespanYears": 0.0,
   "length": 9.1,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 68935,
   "costRUB": 1.0,
   "consumption": 0.0,
@@ -22101,6 +22311,7 @@
   "lifespanYears": 0.0,
   "length": 5.46,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 91173,
   "costRUB": 3000.0,
   "speed": 45.0,
@@ -22154,6 +22365,7 @@
   "from": 1928,
   "to": 1950,
   "countryId": 39004,
+  "purchaseExclude": true,
   "dlc": "dlc3",
   "de": "Weimar Dampfkran",
   "en": "Weimar Dampfkran vagon2"
@@ -22214,6 +22426,7 @@
   "countryId": 39004,
   "consumption": 0.0,
   "emptyWeight": 3.0,
+  "purchaseExclude": true,
   "dlc": "dlc3",
   "de": "Manueller Gleisbauer",
   "en": "Manual track builder"
@@ -22249,6 +22462,7 @@
   "lifespanYears": 0.0,
   "length": 14.18,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameStr": "Ya3 railcar",
   "costRUB": 3000.0,
   "speed": 30.0,
@@ -22267,6 +22481,7 @@
   "lifespanYears": 0.0,
   "length": 14.18,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameStr": "Ya3 railcar",
   "costRUB": 3000.0,
   "speed": 30.0,
@@ -22289,6 +22504,7 @@
   "lifespanYears": 0.0,
   "length": 5.26,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 91178,
   "costRUB": 3000.0,
   "speed": 40.0,
@@ -22341,6 +22557,7 @@
   "from": 1927,
   "to": 1950,
   "countryId": 39004,
+  "purchaseExclude": true,
   "dlc": "dlc3",
   "de": "Weimar Dampfkran",
   "en": "Weimar Dampfkran vagon"
@@ -22358,6 +22575,7 @@
   "from": 1927,
   "to": 1950,
   "countryId": 39004,
+  "purchaseExclude": true,
   "dlc": "dlc3",
   "de": "Weimar Dampfkran",
   "en": "Weimar Dampfkran vagon2"
@@ -22394,6 +22612,7 @@
   "lifespanYears": 0.0,
   "length": 14.18,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 68939,
   "costRUB": 3000.0,
   "speed": 30.0,
@@ -22412,6 +22631,7 @@
   "lifespanYears": 0.0,
   "length": 14.18,
   "type": "VEHICLETYPE_RAIL_VAGON",
+  "purchaseExclude": true,
   "nameId": 68939,
   "costRUB": 3000.0,
   "speed": 30.0,
@@ -22529,6 +22749,7 @@
   "type": "VEHICLETYPE_RAIL_VAGON",
   "nameId": 68941,
   "descriptionId": 5409,
+  "purchaseExclude": true,
   "costRUB": 4300.0,
   "from": 1901,
   "to": 1964,
@@ -22571,6 +22792,7 @@
   "type": "VEHICLETYPE_RAIL_VAGON",
   "nameId": 91183,
   "descriptionId": 5409,
+  "purchaseExclude": true,
   "costRUB": 4300.0,
   "from": 1930,
   "to": 1993,
@@ -22612,6 +22834,7 @@
   "type": "VEHICLETYPE_RAIL_VAGON",
   "nameId": 91185,
   "descriptionId": 5409,
+  "purchaseExclude": true,
   "costRUB": 4300.0,
   "from": 1930,
   "to": 1993,
@@ -22675,6 +22898,7 @@
   "lifespanYears": 0.0,
   "length": 11.8,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 68944,
   "descriptionId": 5366,
   "costRUB": 4300.0,
@@ -22700,6 +22924,7 @@
   "lifespanYears": 0.0,
   "length": 18.72,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 91186,
   "descriptionId": 5366,
   "costRUB": 4300.0,
@@ -22725,6 +22950,7 @@
   "type": "VEHICLETYPE_RAIL_VAGON",
   "nameId": 91187,
   "descriptionId": 5366,
+  "purchaseExclude": true,
   "emptyWeight": 38.0,
   "speed": 65.0,
   "trainGroup": "trainset",
@@ -22838,6 +23064,7 @@
   "lifespanYears": 0.0,
   "length": 11.03,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 68947,
   "descriptionId": 5366,
   "costRUB": 4300.0,
@@ -22977,6 +23204,7 @@
   "lifespanYears": 0.0,
   "length": 11.6,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 68953,
   "descriptionId": 5366,
   "costRUB": 4300.0,
@@ -23956,6 +24184,7 @@
   "lifespanYears": 0.0,
   "length": 8.46,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 91218,
   "costUSD": 3000.0,
   "speed": 45.0,
@@ -24007,6 +24236,7 @@
   "from": 1928,
   "to": 1950,
   "countryId": 39004,
+  "purchaseExclude": true,
   "dlc": "dlc3",
   "de": "Vagon",
   "en": "Vagon"
@@ -24024,6 +24254,7 @@
   "from": 1928,
   "to": 1950,
   "countryId": 39004,
+  "purchaseExclude": true,
   "dlc": "dlc3",
   "de": "Vagon",
   "en": "Vagon"
@@ -24087,6 +24318,7 @@
   "type": "VEHICLETYPE_RAIL_VAGON",
   "nameId": 68984,
   "costUSD": 4300.0,
+  "purchaseExclude": true,
   "speed": 70.0,
   "emptyWeight": 14.0,
   "trainGroup": "trainset",
@@ -24109,6 +24341,7 @@
   "costUSD": 4300.0,
   "speed": 80.0,
   "emptyWeight": 14.0,
+  "purchaseExclude": true,
   "trainGroup": "trainset",
   "capacity": 77.0,
   "transportType": "RESOURCE_TRANSPORT_PASSANGER",
@@ -24197,6 +24430,7 @@
   "lifespanYears": 0.0,
   "length": 11.6,
   "type": "VEHICLETYPE_RAIL_LOCOMOTIVE",
+  "purchaseExclude": true,
   "nameId": 68989,
   "descriptionId": 5366,
   "costUSD": 4300.0,
@@ -24229,6 +24463,9 @@
   "from": 1913,
   "to": 1925,
   "countryId": 39021,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "Russo-Balt T40/65 Holzfäller",
@@ -24771,6 +25008,9 @@
   "from": 1932,
   "to": 1948,
   "countryId": 39011,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": null,
@@ -25190,6 +25430,9 @@
   "from": 1948,
   "to": 1964,
   "countryId": 39011,
+  "allowedResources": [
+   "wood"
+  ],
   "roadRecipeBranch": "ordinary",
   "dlc": "dlc3",
   "de": "ZiS-151 (Holz)",

@@ -40,7 +40,7 @@ test('the confirmed tab to section table is what ships', () => {
     ['home', 'republic', 'map', 'cities', 'history', 'credits', 'construction', 'logistics', 'prices']);
   assert.deepEqual(tabsForSection('diagnose'), ['alerts', 'pollution', 'crime']);
   assert.deepEqual(tabsForSection('plan'), [
-    'chain', 'city', 'priceedit', 'production', 'vehicleprod', 'analysisRUB', 'analysisUSD', 'trains', 'research', 'advanced',
+    'chain', 'city', 'priceedit', 'production', 'vehicleprod', 'space', 'analysisRUB', 'analysisUSD', 'trains', 'research', 'advanced',
   ]);
   assert.deepEqual(tabsForSection('compare'), ['saveimport', 'snapshots', 'help']);
 });
@@ -48,7 +48,7 @@ test('the confirmed tab to section table is what ships', () => {
 // Observe is the read-only surface: it reports what the save contains and
 // never lets a hypothetical value be typed into it.
 test('observe carries no editable planning tab', () => {
-  const EDITABLE = ['city', 'priceedit', 'production', 'vehicleprod', 'trains', 'research', 'chain', 'advanced'];
+  const EDITABLE = ['city', 'priceedit', 'production', 'vehicleprod', 'space', 'trains', 'research', 'chain', 'advanced'];
   for (const tab of EDITABLE) {
     assert.notEqual(sectionForTab(tab), 'observe', `${tab} must not sit under Observe`);
   }

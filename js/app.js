@@ -1,4 +1,4 @@
-import { STRINGS } from './i18n.js?v=234';
+import { STRINGS } from './i18n.js?v=235';
 import { recordToPrices, resourceHistoryKeys } from './statsini.js?v=30';
 import { parseLiveStatsFile } from './live_stats.js?v=4';
 import { Economy, evaluatePlan, evaluateCity, evaluateCityProductivityScenarios, evaluateVehicleProduction, recommendVehicleProduction, vehicleBlueprintQuote, vehicleProductionGroup, vehicleProductionRecipe, buildingPlanningAuthority, profitPerWorkerAfterLabor, workerCostForType, CABLES, QUALITY_BUILDINGS_DE, lowTechPoints, FIELD_SIZES } from './calc.js?v=63';
@@ -14,7 +14,7 @@ import {
 import {
   isLocomotive, evaluateConsist, eraOk, recommendTrain, mergeVehiclePools,
   vehicleCargoCapacity, vehicleSupportsCargo, vehicleDrive,
-} from './train.js?v=44';
+} from './train.js?v=45';
 import {
   createIndexedDbObservationStore,
   createIndexedDbStatsStore,
@@ -25,7 +25,7 @@ import {
   createPlanningSaveCoordinator,
   migrateLegacySnapshots,
   serializePlannerState,
-} from './storage.js?v=16';
+} from './storage.js?v=17';
 import {
   PLANNING_KEYS,
   createPlanningCompatibleState,
@@ -36,7 +36,7 @@ import {
   rebindPlanningAssignments,
   refreshPlanningFromObservation,
   seedPlanningFromObservation,
-} from './models/planning_model.js?v=16';
+} from './models/planning_model.js?v=17';
 import { isSameRepublic } from './models/republic_identity.js?v=1';
 import { cityScopeIds, planningAreas } from './models/planning_areas.js?v=1';
 import {
@@ -131,7 +131,12 @@ import {
   COMMAND_SECTIONS, sectionForTab, tabsForSection, surfaceState,
   QUICK_TOOLS_STORAGE_KEY, defaultQuickTools, normalizeQuickTools, reorderQuickTools,
   shouldOpenStartPage, relativeAge,
-} from './ui/command_center.js?v=18';
+} from './ui/command_center.js?v=19';
+import {
+  classifySpaceHardware, resolveRocketBlueprint, customLaunchBlueprint,
+  evaluateLaunchCost, evaluateLaunchCadence, evaluateLaunchProgram,
+  spaceItemName, PROPELLANT_FAMILIES, SPACE_MATERIAL_KEYS,
+} from './space.js?v=2';
 
 const RUNTIME_CONFIG = getRuntimeConfig();
 const APP_RUNTIME = bootstrapRuntime({ config: RUNTIME_CONFIG });
@@ -139,11 +144,11 @@ const IS_BETA = RUNTIME_CONFIG.variant === 'beta';
 const SHOW_EVIDENCE_RAIL = false;
 const HAS_SAVE_WORKSPACE = hasSaveWorkspace(RUNTIME_CONFIG);
 const TABS = [...(HAS_SAVE_WORKSPACE ? ['home'] : []), 'republic', 'map', 'cities', 'history', 'credits', 'construction', 'logistics', 'alerts', 'pollution', 'crime', 'environment', 'snapshots', 'production', 'city', 'chain',
-  'prices', 'priceedit', 'analysisRUB', 'analysisUSD', 'analysis', 'vehicleprod', ...(HAS_SAVE_WORKSPACE ? ['saveimport'] : []),
+  'prices', 'priceedit', 'analysisRUB', 'analysisUSD', 'analysis', 'vehicleprod', 'space', ...(HAS_SAVE_WORKSPACE ? ['saveimport'] : []),
   'trains', 'research', 'advanced', 'help'];
 const LEGACY_TAB_ALIASES = new Set(['analysis']);
 const TAB_LABEL_KEYS = { home: 'tabHome', prices: 'tabPrices', priceedit: 'tabPriceEdit', production: 'tabProduction', chain: 'tabChain',
-  analysis: 'tabAnalysis', analysisRUB: 'tabAnalysisRUB', analysisUSD: 'tabAnalysisUSD', vehicleprod: 'tabVehicleProd', city: 'tabCity', cities: 'tabCities', republic: 'tabRepublic',
+  analysis: 'tabAnalysis', analysisRUB: 'tabAnalysisRUB', analysisUSD: 'tabAnalysisUSD', vehicleprod: 'tabVehicleProd', space: 'tabSpace', city: 'tabCity', cities: 'tabCities', republic: 'tabRepublic',
   map: 'tabMap', history: 'tabHistory', credits: 'tabCredits', construction: 'tabConstruction', logistics: 'tabLogistics', environment: 'tabEnvironment', alerts: 'tabAlerts', pollution: 'tabPollution', crime: 'tabCrime', snapshots: 'tabSnapshots', saveimport: 'tabSaveImport', trains: 'tabTrains', research: 'tabResearch', advanced: 'tabAdvanced', help: 'tabHelp' };
 
 function loadQuickTools() {
@@ -260,6 +265,28 @@ function createInitialState() {
     activeCity: 0,
     vanillaOnly: false,
     vehicleProduction: { productivity: 1, timeUnit: 'year', rows: [] },
+    space: {
+      mode: 'catalog',
+      rocketId: null,
+      spacecraftId: null,
+      launches: 4,
+      periodDays: 365,
+      productivity: 1,
+      workerType: 'guest',
+      costBasis: 'opportunity',
+      contractPayout: null,
+      custom: {
+        name: '',
+        propellantFamily: 'r7',
+        propellants: { kerosene: 0, lox: 0, udmh: 0, n2o4: 0 },
+        materials: {
+          steel: 0, aluminium: 0, plastics: 0,
+          ecomponents: 0, mcomponents: 0, eletronics: 0, fabric: 0, chemicals: 0,
+        },
+        workdays: 0,
+      },
+      program: [],
+    },
     train: { cargo: 'Kohle', length: 450, locoName: null, locoCount: 1 },
     dataset: 'game',   // 'game' (current game files) | 'sheet' (spreadsheet snapshot)
     tuning: {},        // advanced-mode overrides for community constants
@@ -547,7 +574,7 @@ async function loadData() {
     url.searchParams.set('v', DATA_V);
     return fetch(url);
   };
-  const [res, prod, prodGame, city, rawBuildings, workshopIndex, veh, rail, rawVehicles, dec, research, dataVersion, footprints] = await Promise.all([
+  const [res, prod, prodGame, city, rawBuildings, workshopIndex, veh, rail, rawVehicles, spaceHardware, dec, research, dataVersion, footprints] = await Promise.all([
     get('data/resources.json').then(r => r.json()),
     get('data/production_buildings.json').then(r => r.json()),
     get('data/game/production_buildings.json').then(r => r.ok ? r.json() : null).catch(() => null),
@@ -557,6 +584,7 @@ async function loadData() {
     get('data/vehicles.json').then(r => r.json()),
     get('data/game/rail_vehicles.json').then(r => r.ok ? r.json() : []).catch(() => []),
     get('data/game/vehicles_raw.json').then(r => r.ok ? r.json() : []).catch(() => []),
+    get('data/game/space_hardware.json').then(r => r.ok ? r.json() : []).catch(() => []),
     get('data/decade_prices.json').then(r => r.json()),
     get('data/game/research.json').then(r => r.ok ? r.json() : []).catch(() => []),
     get('data/VERSION.json').then(r => r.ok ? r.json() : null).catch(() => null),
@@ -566,7 +594,8 @@ async function loadData() {
     resources: res.resources, defaults: res.defaults,
     prodSets: { sheet: prod, game: prodGame },
     cityBuildings: mergeVanillaCityCatalog(city, rawBuildings),
-    rawBuildings, rawVehicles, workshopIndex, workshopBuildings: [], workshopVehicles: [],
+    rawBuildings, rawVehicles, spaceHardware, spaceCatalog: classifySpaceHardware(spaceHardware),
+    workshopIndex, workshopBuildings: [], workshopVehicles: [],
     localWorkshopBuildings: [], workshopProduction: [],
     // Game-only rail vehicles join the pool; hard-attached tenders stay nested.
     sheetVehicles: veh.vehicles,
@@ -1094,7 +1123,7 @@ function renderHeader() {
         el('h1', {}, t('appTitle')),
         el('p', { class: 'product-subtitle' }, t('appSubtitle'))), languageSwitch());
   }
-  const showEconomyControls = ['prices', 'production', 'chain', 'analysis', 'analysisRUB', 'analysisUSD', 'vehicleprod'].includes(state.tab);
+  const showEconomyControls = ['prices', 'production', 'chain', 'analysis', 'analysisRUB', 'analysisUSD', 'vehicleprod', 'space'].includes(state.tab);
   const file = el('input', {
     type: 'file', accept: '.ini,.txt', id: 'fileInput', class: 'hidden',
     onchange: e => e.target.files[0] && handleFile(e.target.files[0]),
@@ -1331,6 +1360,7 @@ function renderCurrentTab() {
     case 'analysisUSD': return renderAnalysis('USD');
     case 'analysis': return renderAnalysis(state.currency);
     case 'vehicleprod': return renderVehicleProduction();
+    case 'space': return renderSpace();
     case 'city': return renderCity();
     case 'republic': return RUNTIME_CONFIG.mode === 'addon'
       ? el('div', { class: 'republic-workspace' }, renderLiveBrief(), renderRepublic())
@@ -7280,6 +7310,307 @@ function renderTrains() {
     el('div', { class: 'columns' },
       el('div', {}, tbl),
       el('div', { class: 'consistcol' }, el('h3', {}, t('consist')), editor, summary)));
+}
+
+// ---------------------------------------------------------------- space tab
+function ensureSpaceState() {
+  if (!state.space || typeof state.space !== 'object') {
+    state.space = {
+      mode: 'catalog', rocketId: null, spacecraftId: null,
+      launches: 4, periodDays: 365, productivity: 1,
+      workerType: 'guest', costBasis: 'opportunity', contractPayout: null,
+      custom: {
+        name: '', propellantFamily: 'r7',
+        propellants: { kerosene: 0, lox: 0, udmh: 0, n2o4: 0 },
+        materials: {
+          steel: 0, aluminium: 0, plastics: 0,
+          ecomponents: 0, mcomponents: 0, eletronics: 0, fabric: 0, chemicals: 0,
+        },
+        workdays: 0,
+      },
+      program: [],
+    };
+  }
+  state.space.custom ??= { name: '', propellantFamily: 'r7', propellants: {}, materials: {}, workdays: 0 };
+  state.space.custom.propellants ??= {};
+  state.space.custom.materials ??= {};
+  state.space.program ??= [];
+  return state.space;
+}
+
+function renderSpace() {
+  const sp = ensureSpaceState();
+  const catalog = DATA.spaceCatalog ?? { byId: new Map(), rockets: [], parts: [], spacecraft: [], contracts: [] };
+  const hasCatalogRockets = catalog.rockets.length > 0;
+  const activeMode = hasCatalogRockets ? (sp.mode === 'custom' ? 'custom' : 'catalog') : 'custom';
+  const eco = economy();
+  const cur = state.currency;
+  const sym = currencySymbol(cur);
+  const resLabel = key => {
+    const r = DATA.resources.find(item => item.key === key);
+    return r ? rname(r) : key;
+  };
+  const openChainFor = (resourceKey, amountPerDay) => {
+    const chain = state.chains[state.activeChain] ?? state.chains[0];
+    if (chain) {
+      chain.goal = resourceKey;
+      if (Number.isFinite(amountPerDay) && amountPerDay > 0) {
+        chain.amount = Math.round(amountPerDay * 100) / 100;
+      }
+    }
+    state.tab = 'chain';
+    update();
+  };
+
+  let blueprint = null;
+  if (activeMode === 'catalog') {
+    if (!sp.rocketId || !catalog.byId.has(sp.rocketId)) {
+      sp.rocketId = catalog.rockets[0]?.id ?? null;
+    }
+    const rocket = sp.rocketId ? catalog.byId.get(sp.rocketId) : null;
+    blueprint = resolveRocketBlueprint(rocket, catalog.byId, {
+      spacecraftId: sp.spacecraftId || null,
+    });
+  } else {
+    const familyKeys = PROPELLANT_FAMILIES[sp.custom.propellantFamily] ?? PROPELLANT_FAMILIES.r7;
+    const activePropellants = {};
+    for (const key of familyKeys) {
+      if (sp.custom.propellants[key] > 0) activePropellants[key] = sp.custom.propellants[key];
+    }
+    blueprint = customLaunchBlueprint({
+      name: sp.custom.name,
+      propellantFamily: sp.custom.propellantFamily,
+      propellants: activePropellants,
+      materials: sp.custom.materials,
+      workdays: sp.custom.workdays,
+    });
+  }
+
+  const cost = evaluateLaunchCost(blueprint, eco, {
+    currency: cur,
+    costBasis: sp.costBasis || 'opportunity',
+    workerType: sp.workerType || 'guest',
+    contractPayout: sp.contractPayout,
+  });
+  const cadence = evaluateLaunchCadence(blueprint, {
+    launches: sp.launches,
+    periodDays: sp.periodDays,
+  }, prodBuildings(), eco, { productivity: sp.productivity || 1 });
+
+  const statusBanner = hasCatalogRockets
+    ? el('p', { class: 'hint' },
+      `${t('spaceCatalogLoaded')}: ${catalog.rockets.length} ${t('spaceRocket')}, `
+      + `${catalog.parts.length} ${t('spacePartsTitle')}, ${catalog.spacecraft.length} ${t('spaceSpacecraft')}.`)
+    : el('p', { class: 'hint warn' }, t('spaceCatalogEmpty'));
+
+  const modeBar = el('div', { class: 'settingsbar' },
+    hasCatalogRockets ? el('div', { class: 'btn-group' },
+      el('button', {
+        class: activeMode === 'catalog' ? 'active' : '',
+        onclick: () => { sp.mode = 'catalog'; update(); },
+      }, t('spaceModeCatalog')),
+      el('button', {
+        class: activeMode === 'custom' ? 'active' : '',
+        onclick: () => { sp.mode = 'custom'; update(); },
+      }, t('spaceModeCustom'))) : null,
+    el('label', {}, `${t('spaceCostBasis')} `, el('select', {
+      onchange: e => { sp.costBasis = e.target.value; update(); },
+    },
+      el('option', { value: 'opportunity', selected: sp.costBasis !== 'purchase' }, t('spaceCostOpportunity')),
+      el('option', { value: 'purchase', selected: sp.costBasis === 'purchase' }, t('spaceCostPurchase')))),
+    el('label', {}, `${t('spaceWorkerBasis')} `, el('select', {
+      onchange: e => { sp.workerType = e.target.value; update(); },
+    },
+      el('option', { value: 'guest', selected: sp.workerType !== 'resident' }, t('spaceWorkerGuest')),
+      el('option', { value: 'resident', selected: sp.workerType === 'resident' }, t('spaceWorkerResident')))),
+    el('label', {}, `${t('spaceContractPayout')} (${sym}) `, numInput(sp.contractPayout ?? 0, v => {
+      sp.contractPayout = v > 0 ? v : null;
+    }, { min: 0, step: 1000 })));
+
+  let configPanel;
+  if (activeMode === 'catalog') {
+    const rocketSel = el('select', {
+      onchange: e => { sp.rocketId = e.target.value; update(); },
+    }, ...catalog.rockets.map(r => el('option', {
+      value: r.id, selected: r.id === sp.rocketId,
+    }, spaceItemName(r, state.lang))));
+    const scOptions = [
+      el('option', { value: '', selected: !sp.spacecraftId }, t('spaceNone')),
+      ...catalog.spacecraft.map(s => el('option', {
+        value: s.id, selected: s.id === sp.spacecraftId,
+      }, spaceItemName(s, state.lang))),
+    ];
+    const spacecraftSel = el('select', {
+      onchange: e => { sp.spacecraftId = e.target.value || null; update(); },
+    }, ...scOptions);
+
+    const partsTable = blueprint?.resolvedParts?.length
+      ? el('table', { class: 'data' },
+        el('thead', {}, el('tr', {},
+          el('th', {}, t('spacePartName')),
+          el('th', { class: 'r' }, t('spacePartQty')),
+          el('th', {}, t('spacePartRole')),
+          el('th', {}, t('spacePartHall')),
+          el('th', {}, t('spacePartOversize')))),
+        el('tbody', {}, blueprint.resolvedParts.map(p => el('tr', {},
+          el('td', {}, state.lang === 'de' ? p.de : p.en),
+          el('td', { class: 'r' }, fmt(p.count, 0)),
+          el('td', {}, p.spaceRole ?? '—'),
+          el('td', {}, p.spaceSize ?? '—'),
+          el('td', {}, p.oversize ? '✓' : '—')))))
+      : null;
+
+    configPanel = el('div', {},
+      el('div', { class: 'settingsbar' },
+        el('label', {}, `${t('spaceRocket')} `, rocketSel),
+        el('label', {}, `${t('spaceSpacecraft')} `, spacecraftSel),
+        el('button', {
+          onclick: () => {
+            sp.program.push({
+              id: `${sp.rocketId}:${sp.spacecraftId || ''}:${Date.now()}`,
+              rocketId: sp.rocketId,
+              spacecraftId: sp.spacecraftId || null,
+              count: 1,
+              contractPayout: sp.contractPayout,
+            });
+            update();
+          },
+        }, `+ ${t('spaceAddToProgram')}`)),
+      partsTable ? el('h3', {}, t('spacePartsTitle')) : null,
+      partsTable);
+  } else {
+    const familyKeys = PROPELLANT_FAMILIES[sp.custom.propellantFamily] ?? PROPELLANT_FAMILIES.r7;
+    configPanel = el('div', {},
+      el('div', { class: 'settingsbar' },
+        el('label', {}, `${t('spacePropellantFamily')} `, el('select', {
+          onchange: e => { sp.custom.propellantFamily = e.target.value; update(); },
+        },
+          el('option', { value: 'r7', selected: sp.custom.propellantFamily !== 'proton' }, t('spaceFamilyR7')),
+          el('option', { value: 'proton', selected: sp.custom.propellantFamily === 'proton' }, t('spaceFamilyProton')))),
+        el('label', {}, `${t('spaceWorkdays')} `, numInput(sp.custom.workdays ?? 0, v => {
+          sp.custom.workdays = Math.max(0, v);
+        }, { min: 0, step: 10 }))),
+      el('div', { class: 'settingsbar' },
+        el('strong', {}, `${t('spacePropellants')}:`),
+        ...familyKeys.map(key => el('label', {}, `${resLabel(key)} `,
+          numInput(sp.custom.propellants[key] ?? 0, v => {
+            sp.custom.propellants[key] = Math.max(0, v);
+          }, { min: 0, step: 1 })))),
+      el('div', { class: 'settingsbar' },
+        el('strong', {}, `${t('spaceMaterials')}:`),
+        ...SPACE_MATERIAL_KEYS.filter(k => k !== 'explosives').map(key => el('label', {}, `${resLabel(key)} `,
+          numInput(sp.custom.materials[key] ?? 0, v => {
+            sp.custom.materials[key] = Math.max(0, v);
+          }, { min: 0, step: 0.5 })))));
+  }
+
+  const fmtMoney = value => (value == null || !Number.isFinite(value)) ? '—' : `${fmt(value, 0)} ${sym}`;
+  const summaryCards = el('div', { class: 'summarybar' },
+    el('div', { class: 'stat' }, el('span', {}, t('spaceMaterialCost')), el('strong', {}, fmtMoney(cost?.materialCost))),
+    el('div', { class: 'stat' }, el('span', {}, t('spacePropellantCost')), el('strong', {}, fmtMoney(cost?.propellantCost))),
+    el('div', { class: 'stat' }, el('span', {}, t('spaceLaborCost')), el('strong', {}, cost?.laborAvailable ? fmtMoney(cost?.laborCost) : '—')),
+    el('div', { class: 'stat' }, el('span', {}, t('spaceTotalLaunchCost')), el('strong', {}, cost?.costCompleteness === 'unavailable' ? '—' : fmtMoney(cost?.totalCost))),
+    cost?.contractPayout != null ? el('div', { class: 'stat' },
+      el('span', {}, t('spaceNetProfit')),
+      el('strong', { class: (cost.netProfit ?? 0) >= 0 ? 'pos' : 'neg' }, fmtMoney(cost.netProfit))) : null,
+    cost?.profitPerWorkday != null ? el('div', { class: 'stat' },
+      el('span', {}, t('spaceProfitPerWorkday')),
+      el('strong', { class: cost.profitPerWorkday >= 0 ? 'pos' : 'neg' }, fmtMoney(cost.profitPerWorkday))) : null);
+
+  const missingPriceNote = cost?.missingPrices?.length
+    ? el('p', { class: 'hint warn' },
+      `${t('spaceMissingPrices')} ${cost.missingPrices.map(resLabel).join(', ')}. `,
+      el('button', {
+        class: 'linklike',
+        onclick: () => { state.tab = 'priceedit'; update(); },
+      }, t('spaceEditPricesLink')))
+    : null;
+
+  const allDemand = [...cadence.propellantDemand, ...cadence.materialDemand];
+  const cadenceControls = el('div', { class: 'settingsbar' },
+    el('label', {}, `${t('spaceLaunches')} `, numInput(sp.launches ?? 4, v => {
+      sp.launches = Math.max(1, v);
+    }, { min: 1, step: 1 })),
+    el('label', {}, `${t('spacePeriodDays')} `, numInput(sp.periodDays ?? 365, v => {
+      sp.periodDays = Math.max(1, v);
+    }, { min: 1, step: 30 })),
+    el('label', {}, `${t('spaceProductivity')} `, numInput(Math.round((sp.productivity ?? 1) * 100), v => {
+      sp.productivity = Math.max(0.1, v / 100);
+    }, { min: 10, max: 200, step: 5 })));
+
+  const cadenceTable = allDemand.length
+    ? el('table', { class: 'data' },
+      el('thead', {}, el('tr', {},
+        el('th', {}, t('resource')),
+        el('th', { class: 'r' }, t('spacePerLaunch')),
+        el('th', { class: 'r' }, t('spacePerPeriod')),
+        el('th', { class: 'r' }, t('spacePerDay')),
+        el('th', {}, t('spaceProducer')),
+        el('th', { class: 'r' }, t('spaceNeededPlants')),
+        el('th', {}, ''))),
+      el('tbody', {}, allDemand.map(row => el('tr', {},
+        el('td', {}, resLabel(row.key)),
+        el('td', { class: 'r' }, `${fmt(row.perLaunch, 2)} t`),
+        el('td', { class: 'r' }, `${fmt(row.perPeriod, 2)} t`),
+        el('td', { class: 'r' }, `${fmt(row.perDay, 3)} t/d`),
+        el('td', {}, row.producer ? (state.lang === 'de' ? row.producer.de : row.producer.en) : t('spaceNoProducer')),
+        el('td', { class: 'r' }, row.producer
+          ? `${row.producer.neededBuildings} (${fmt(row.producer.exactBuildings, 2)} · ${fmt(row.producer.workersPerShift, 0)} ${t('workers')})`
+          : '—'),
+        el('td', {}, row.producer ? el('button', {
+          onclick: () => openChainFor(row.key, row.perDay),
+        }, t('spaceOpenChain')) : null)))))
+    : null;
+
+  let programPanel = null;
+  if (hasCatalogRockets) {
+    const programResult = evaluateLaunchProgram(sp.program, catalog.byId, eco, {
+      currency: cur,
+      costBasis: sp.costBasis || 'opportunity',
+      workerType: sp.workerType || 'guest',
+    });
+    programPanel = el('div', {},
+      el('h3', {}, t('spaceProgramTitle')),
+      sp.program.length
+        ? el('div', {},
+          el('table', { class: 'data' },
+            el('thead', {}, el('tr', {},
+              el('th', {}, t('spaceRocket')),
+              el('th', { class: 'r' }, t('spaceLaunches')),
+              el('th', { class: 'r' }, t('spaceWorkdays')),
+              el('th', { class: 'r' }, t('spaceTotalLaunchCost')),
+              el('th', {}, ''))),
+            el('tbody', {}, programResult.items.map(({ row, count, blueprint: bp, single }, idx) => el('tr', {},
+              el('td', {}, state.lang === 'de' ? bp.de : bp.en),
+              el('td', { class: 'r' }, numInput(count, v => {
+                sp.program[idx].count = Math.max(1, Math.floor(v));
+              }, { min: 1, step: 1 })),
+              el('td', { class: 'r' }, fmt(bp.workdays * count, 0)),
+              el('td', { class: 'r' }, single?.costCompleteness === 'unavailable' ? '—' : fmtMoney(single.totalCost * count)),
+              el('td', {}, el('button', {
+                onclick: () => { sp.program.splice(idx, 1); update(); },
+              }, '×'))))),
+            el('tfoot', {}, el('tr', {},
+              el('td', {}, el('strong', {}, t('spaceProgramTotal'))),
+              el('td', { class: 'r' }, el('strong', {}, fmt(programResult.totals.launches, 0))),
+              el('td', { class: 'r' }, el('strong', {}, fmt(programResult.totals.workdays, 0))),
+              el('td', { class: 'r' }, el('strong', {}, programResult.totals.costCompleteness === 'unavailable' ? '—' : fmtMoney(programResult.totals.totalCost))),
+              el('td', {}, el('button', { onclick: () => { sp.program = []; update(); } }, t('spaceClearProgram')))))))
+        : el('p', { class: 'hint' }, t('spaceProgramEmpty')));
+  }
+
+  return el('section', {},
+    el('h2', {}, t('spaceTitle')),
+    statusBanner,
+    modeBar,
+    configPanel,
+    el('h3', {}, t('spaceLaunchSummary')),
+    summaryCards,
+    missingPriceNote,
+    el('h3', {}, t('spaceCadenceTitle')),
+    cadenceControls,
+    cadenceTable,
+    programPanel);
 }
 
 // ---------------------------------------------------------------- research tab
