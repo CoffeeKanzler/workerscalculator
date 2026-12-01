@@ -1,0 +1,1552 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3849151937",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-01T22:45:40.945Z",
+  "buildings": [
+    {
+      "id": "3849151937/shunting1501",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting1501",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -75,
+            13,
+            75
+          ],
+          [
+            -18.2,
+            -5.7,
+            -11.3,
+            5.7
+          ]
+        ],
+        "height": 8.32
+      }
+    },
+    {
+      "id": "3849151937/shunting1502",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting1502",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -75,
+            25,
+            75
+          ],
+          [
+            -23.15,
+            -6.35,
+            -10.7,
+            6.35
+          ],
+          [
+            -13.45,
+            -5.04,
+            -12.58,
+            4.32
+          ]
+        ],
+        "height": 14.25
+      }
+    },
+    {
+      "id": "3849151937/shunting1503",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting1503",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -75,
+            37,
+            75
+          ],
+          [
+            -23.15,
+            -6.35,
+            -10.7,
+            6.35
+          ],
+          [
+            -13.45,
+            -5.04,
+            -12.58,
+            4.32
+          ]
+        ],
+        "height": 14.25
+      }
+    },
+    {
+      "id": "3849151937/shunting1504",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting1504",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -75,
+            61,
+            75
+          ],
+          [
+            -19.55,
+            -13.3,
+            -11.2,
+            13.2
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting1505",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting1505",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -75,
+            25,
+            75
+          ],
+          [
+            -23.15,
+            -6.35,
+            -10.7,
+            6.35
+          ],
+          [
+            -13.45,
+            -5.04,
+            -12.58,
+            4.32
+          ]
+        ],
+        "height": 14.25
+      }
+    },
+    {
+      "id": "3849151937/shunting1506",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting1506",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -75,
+            37,
+            75
+          ],
+          [
+            -23.15,
+            -6.35,
+            -10.7,
+            6.35
+          ],
+          [
+            -13.45,
+            -5.04,
+            -12.58,
+            4.32
+          ]
+        ],
+        "height": 14.25
+      }
+    },
+    {
+      "id": "3849151937/shunting1507",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting1507",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -75,
+            61,
+            75
+          ],
+          [
+            -19.55,
+            -13.3,
+            -11.2,
+            13.2
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting2701",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting2701",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -135,
+            13,
+            135
+          ],
+          [
+            -23.15,
+            -123.35,
+            -10.7,
+            -110.65
+          ],
+          [
+            -13.45,
+            -122.04,
+            -12.58,
+            -112.68
+          ]
+        ],
+        "height": 14.25
+      }
+    },
+    {
+      "id": "3849151937/shunting2702",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting2702",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -135,
+            25,
+            135
+          ],
+          [
+            -23.15,
+            -123.35,
+            -10.7,
+            -110.65
+          ],
+          [
+            -13.45,
+            -122.04,
+            -12.58,
+            -112.68
+          ]
+        ],
+        "height": 14.25
+      }
+    },
+    {
+      "id": "3849151937/shunting2703",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting2703",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -135,
+            37,
+            135
+          ],
+          [
+            -19.55,
+            -123.2,
+            -11.2,
+            -96.7
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting2704",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting2704",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -135,
+            61,
+            135
+          ],
+          [
+            -19.55,
+            -123.2,
+            -11.2,
+            -96.7
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting2705",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting2705",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -135,
+            25,
+            135
+          ],
+          [
+            -23.15,
+            -123.35,
+            -10.7,
+            -110.65
+          ],
+          [
+            -13.45,
+            -122.04,
+            -12.58,
+            -112.68
+          ]
+        ],
+        "height": 14.25
+      }
+    },
+    {
+      "id": "3849151937/shunting2706",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting2706",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -135,
+            37,
+            135
+          ],
+          [
+            -19.55,
+            -123.2,
+            -11.2,
+            -96.7
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting2707",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting2707",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -135,
+            61,
+            135
+          ],
+          [
+            -19.55,
+            -123.2,
+            -11.2,
+            -96.7
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting3601",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting3601",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -180,
+            13,
+            180
+          ],
+          [
+            -23.15,
+            -168.35,
+            -10.7,
+            -155.65
+          ],
+          [
+            -13.45,
+            -167.04,
+            -12.58,
+            -157.68
+          ]
+        ],
+        "height": 14.25
+      }
+    },
+    {
+      "id": "3849151937/shunting3602",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting3602",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -180,
+            25,
+            180
+          ],
+          [
+            -19.55,
+            -168.2,
+            -11.2,
+            -141.7
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting3603",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting3603",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -180,
+            37,
+            180
+          ],
+          [
+            -19.55,
+            -168.2,
+            -11.2,
+            -141.7
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting3604",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting3604",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -180,
+            61,
+            180
+          ],
+          [
+            -19.55,
+            -168.4,
+            -11.05,
+            -149.4
+          ],
+          [
+            -16.02,
+            -164.22,
+            -15.15,
+            -152.86
+          ]
+        ],
+        "height": 18.25
+      }
+    },
+    {
+      "id": "3849151937/shunting3605",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting3605",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -180,
+            25,
+            180
+          ],
+          [
+            -19.55,
+            -168.2,
+            -11.2,
+            -141.7
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting3606",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting3606",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -180,
+            37,
+            180
+          ],
+          [
+            -19.55,
+            -168.2,
+            -11.2,
+            -141.7
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting3607",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting3607",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -180,
+            61,
+            180
+          ],
+          [
+            -19.55,
+            -168.4,
+            -11.05,
+            -149.4
+          ],
+          [
+            -16.02,
+            -164.22,
+            -15.15,
+            -152.86
+          ]
+        ],
+        "height": 18.25
+      }
+    },
+    {
+      "id": "3849151937/shunting4501",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting4501",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -225,
+            13,
+            225
+          ],
+          [
+            -19.55,
+            -213.2,
+            -11.2,
+            -186.7
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting4502",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting4502",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -225,
+            25,
+            225
+          ],
+          [
+            -19.55,
+            -213.2,
+            -11.2,
+            -186.7
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting4503",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting4503",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -225,
+            37,
+            225
+          ],
+          [
+            -16.02,
+            -209.22,
+            -15.15,
+            -197.86
+          ],
+          [
+            -19.55,
+            -213.4,
+            -11.05,
+            -194.4
+          ]
+        ],
+        "height": 18.25
+      }
+    },
+    {
+      "id": "3849151937/shunting4504",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting4504",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -225,
+            61,
+            225
+          ],
+          [
+            -16.02,
+            -209.22,
+            -15.15,
+            -197.86
+          ],
+          [
+            -19.55,
+            -213.4,
+            -11.05,
+            -194.4
+          ]
+        ],
+        "height": 18.25
+      }
+    },
+    {
+      "id": "3849151937/shunting4505",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting4505",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -225,
+            25,
+            225
+          ],
+          [
+            -19.55,
+            -213.2,
+            -11.2,
+            -186.7
+          ]
+        ],
+        "height": 8.9
+      }
+    },
+    {
+      "id": "3849151937/shunting4506",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting4506",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -225,
+            37,
+            225
+          ],
+          [
+            -16.02,
+            -209.22,
+            -15.15,
+            -197.86
+          ],
+          [
+            -19.55,
+            -213.4,
+            -11.05,
+            -194.4
+          ]
+        ],
+        "height": 18.25
+      }
+    },
+    {
+      "id": "3849151937/shunting4507",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting4507",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -225,
+            61,
+            225
+          ],
+          [
+            -16.02,
+            -209.22,
+            -15.15,
+            -197.86
+          ],
+          [
+            -19.55,
+            -213.4,
+            -11.05,
+            -194.4
+          ]
+        ],
+        "height": 18.25
+      }
+    },
+    {
+      "id": "3849151937/shunting901",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting901",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -45,
+            13,
+            45
+          ],
+          [
+            -18.2,
+            -5.7,
+            -11.3,
+            5.7
+          ]
+        ],
+        "height": 8.32
+      }
+    },
+    {
+      "id": "3849151937/shunting902",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting902",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -45,
+            25,
+            45
+          ],
+          [
+            -18.2,
+            -5.7,
+            -11.3,
+            5.7
+          ]
+        ],
+        "height": 8.32
+      }
+    },
+    {
+      "id": "3849151937/shunting903",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting903",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -45,
+            37,
+            45
+          ],
+          [
+            -23.15,
+            -6.35,
+            -10.7,
+            6.35
+          ],
+          [
+            -13.45,
+            -5.03,
+            -12.58,
+            4.32
+          ]
+        ],
+        "height": 14.25
+      }
+    },
+    {
+      "id": "3849151937/shunting904",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting904",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -45,
+            61,
+            45
+          ],
+          [
+            -23.15,
+            -6.35,
+            -10.7,
+            6.35
+          ],
+          [
+            -13.45,
+            -5.03,
+            -12.58,
+            4.32
+          ]
+        ],
+        "height": 14.25
+      }
+    },
+    {
+      "id": "3849151937/shunting905",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting905",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -45,
+            25,
+            45
+          ],
+          [
+            -18.2,
+            -5.7,
+            -11.3,
+            5.7
+          ]
+        ],
+        "height": 8.32
+      }
+    },
+    {
+      "id": "3849151937/shunting906",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting906",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -45,
+            37,
+            45
+          ],
+          [
+            -23.15,
+            -6.35,
+            -10.7,
+            6.35
+          ],
+          [
+            -13.45,
+            -5.03,
+            -12.58,
+            4.32
+          ]
+        ],
+        "height": 14.25
+      }
+    },
+    {
+      "id": "3849151937/shunting907",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Shunting yard (50s)",
+      "workshopId": "3849151937",
+      "modPath": "shunting907",
+      "footprint": {
+        "boxes": [
+          [
+            -8,
+            -45,
+            61,
+            45
+          ],
+          [
+            -23.15,
+            -6.35,
+            -10.7,
+            6.35
+          ],
+          [
+            -13.45,
+            -5.03,
+            -12.58,
+            4.32
+          ]
+        ],
+        "height": 14.25
+      }
+    }
+  ],
+  "vehicles": []
+}

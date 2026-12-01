@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3849219395",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-01T22:45:40.962Z",
+  "buildings": [
+    {
+      "id": "3849219395/HOUSE1",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Baltia_Monument_1",
+      "workshopId": "3849219395",
+      "modPath": "HOUSE1",
+      "footprint": {
+        "boxes": [
+          [
+            -5.6,
+            -5.6,
+            5.6,
+            5.6
+          ]
+        ],
+        "height": 8.85
+      }
+    }
+  ],
+  "vehicles": []
+}
