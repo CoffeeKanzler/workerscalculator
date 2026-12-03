@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3849723627",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-03T03:54:28.840Z",
+  "buildings": [
+    {
+      "id": "3849723627/MOSKVA",
+      "nameId": null,
+      "types": [
+        "TYPE_HOTEL"
+      ],
+      "workers": 45,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": null,
+      "attractiveScore": 4,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Hotel Moskva",
+      "workshopId": "3849723627",
+      "modPath": "MOSKVA",
+      "footprint": {
+        "boxes": [
+          [
+            16.65,
+            -42.85,
+            32.85,
+            0.85
+          ],
+          [
+            -32.85,
+            -42.85,
+            -16.65,
+            0.85
+          ],
+          [
+            -17.8,
+            -32.35,
+            17.8,
+            -9.65
+          ],
+          [
+            -16.9,
+            -32.4,
+            16.9,
+            -9.6
+          ],
+          [
+            -17.5,
+            -10.5,
+            17.5,
+            3.5
+          ]
+        ],
+        "height": 65
+      }
+    }
+  ],
+  "vehicles": []
+}

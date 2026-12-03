@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3849396075",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-03T03:54:28.822Z",
+  "buildings": [
+    {
+      "id": "3849396075/LZA",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_TECHNICAL"
+      ],
+      "workers": 75,
+      "professors": 75,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Latvian Academy of Sciences",
+      "workshopId": "3849396075",
+      "modPath": "LZA",
+      "footprint": {
+        "boxes": [
+          [
+            -17.95,
+            -35.45,
+            17.95,
+            0.45
+          ],
+          [
+            -12.95,
+            -30.45,
+            12.95,
+            -4.55
+          ],
+          [
+            -7.2,
+            -24.7,
+            7.2,
+            -10.3
+          ],
+          [
+            -4.35,
+            -21.85,
+            4.35,
+            -13.15
+          ],
+          [
+            -2.82,
+            -20.32,
+            2.82,
+            -14.68
+          ],
+          [
+            17.05,
+            -20.95,
+            42.05,
+            0.95
+          ],
+          [
+            -42.05,
+            -20.95,
+            -17.05,
+            0.95
+          ],
+          [
+            -15.45,
+            -76.45,
+            15.45,
+            -32.55
+          ],
+          [
+            -9.2,
+            -2,
+            9.2,
+            6.7
+          ]
+        ],
+        "height": 108
+      }
+    }
+  ],
+  "vehicles": []
+}
