@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3850239567",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-04T05:18:54.357Z",
+  "buildings": [
+    {
+      "id": "3850239567/mod",
+      "nameId": null,
+      "types": [
+        "TYPE_CITYHALL"
+      ],
+      "workers": 80,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Bobruisk_gorkom",
+      "workshopId": "3850239567",
+      "modPath": "mod",
+      "footprint": {
+        "boxes": [
+          [
+            -26.61,
+            2.72,
+            27.29,
+            16.56
+          ],
+          [
+            -25.96,
+            2.36,
+            26.64,
+            16.81
+          ],
+          [
+            -21.63,
+            15.54,
+            21.63,
+            19.18
+          ],
+          [
+            -20.34,
+            -16.85,
+            20.34,
+            3.37
+          ],
+          [
+            -20.38,
+            7.87,
+            20.36,
+            13.82
+          ]
+        ],
+        "height": 34.93
+      }
+    }
+  ],
+  "vehicles": []
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3850150892",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-04T05:18:54.355Z",
+  "buildings": [
+    {
+      "id": "3850150892/building",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 180
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 75
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Free Power Plant Workerless",
+      "workshopId": "3850150892",
+      "modPath": "building",
+      "footprint": {
+        "boxes": [
+          [
+            -4.05,
+            -14.08,
+            16.6,
+            10.43
+          ],
+          [
+            2.79,
+            3.76,
+            7.11,
+            8.08
+          ],
+          [
+            2.38,
+            -12.39,
+            12.26,
+            -9.09
+          ],
+          [
+            -0.63,
+            10.44,
+            15.28,
+            17.6
+          ],
+          [
+            4.6,
+            -2.34,
+            16.93,
+            16.37
+          ]
+        ],
+        "height": 12.54
+      }
+    }
+  ],
+  "vehicles": []
+}
