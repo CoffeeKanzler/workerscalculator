@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3850672057",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-05T13:26:23.610Z",
+  "buildings": [
+    {
+      "id": "3850672057/1895_school360",
+      "nameId": null,
+      "types": [
+        "TYPE_SCHOOL"
+      ],
+      "workers": 8,
+      "professors": 12,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 40,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "school360",
+      "workshopId": "3850672057",
+      "modPath": "1895_school360"
+    }
+  ],
+  "vehicles": []
+}

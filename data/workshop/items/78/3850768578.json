@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3850768578",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-05T13:26:23.616Z",
+  "buildings": [
+    {
+      "id": "3850768578/panorama_city",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 300,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.9,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 300
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Panorama City",
+      "workshopId": "3850768578",
+      "modPath": "panorama_city",
+      "footprint": {
+        "boxes": [
+          [
+            -22.65,
+            -24.42,
+            22.65,
+            14.81
+          ],
+          [
+            -22.94,
+            -24.67,
+            22.94,
+            15.06
+          ],
+          [
+            -22.94,
+            -24.67,
+            22.94,
+            15.06
+          ],
+          [
+            -22.94,
+            -24.67,
+            22.94,
+            15.06
+          ],
+          [
+            -22.94,
+            -24.67,
+            22.94,
+            15.06
+          ],
+          [
+            -22.94,
+            -24.67,
+            22.94,
+            15.06
+          ]
+        ],
+        "height": 115.6
+      }
+    }
+  ],
+  "vehicles": []
+}

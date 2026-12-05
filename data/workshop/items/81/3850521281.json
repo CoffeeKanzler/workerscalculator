@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3850521281",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-05T13:26:23.608Z",
+  "buildings": [
+    {
+      "id": "3850521281/mod",
+      "nameId": null,
+      "types": [
+        "TYPE_FIRESTATION"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 967,
+        "concrete": 22,
+        "gravel": 17,
+        "asphalt": 13,
+        "steel": 15,
+        "bricks": 52,
+        "boards": 17
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Bobruisk Fire Station No. 4",
+      "workshopId": "3850521281",
+      "modPath": "mod"
+    }
+  ],
+  "vehicles": []
+}
