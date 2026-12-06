@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3851369281",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-06T13:39:05.570Z",
+  "buildings": [
+    {
+      "id": "3851369281/PomnikOdrodzenia",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Pomnik Odrodzenia",
+      "workshopId": "3851369281",
+      "modPath": "PomnikOdrodzenia",
+      "footprint": {
+        "boxes": [
+          [
+            -9.72,
+            -1.05,
+            -6.7,
+            2.79
+          ],
+          [
+            -6.85,
+            -1.98,
+            -3.22,
+            2.55
+          ],
+          [
+            -3.37,
+            -2.32,
+            0.11,
+            2.01
+          ],
+          [
+            -0.05,
+            -2.8,
+            3.43,
+            1.77
+          ],
+          [
+            3.28,
+            -2.8,
+            6.91,
+            0.55
+          ],
+          [
+            6.76,
+            -2.53,
+            9.72,
+            -0.12
+          ],
+          [
+            -13.62,
+            -9.9,
+            13.63,
+            9.9
+          ],
+          [
+            -8.95,
+            -3.15,
+            8.95,
+            3.15
+          ],
+          [
+            -5.96,
+            -0.99,
+            -4.21,
+            -0.49
+          ],
+          [
+            3.74,
+            -2.96,
+            5.97,
+            -2.08
+          ],
+          [
+            -7.52,
+            -1.64,
+            -4.62,
+            -0.31
+          ],
+          [
+            2.63,
+            -2.29,
+            3.62,
+            -1.7
+          ],
+          [
+            -0.49,
+            -2.5,
+            1.24,
+            -1.58
+          ],
+          [
+            3.46,
+            -0.58,
+            5.88,
+            0.45
+          ],
+          [
+            3.67,
+            0.08,
+            5.67,
+            0.47
+          ],
+          [
+            6.44,
+            -0.9,
+            8.85,
+            -0.41
+          ],
+          [
+            -2.61,
+            1.11,
+            -0.46,
+            1.91
+          ],
+          [
+            -7.1,
+            1.73,
+            -4.9,
+            2.16
+          ],
+          [
+            -0.74,
+            0.78,
+            1.26,
+            1.98
+          ],
+          [
+            1.65,
+            -0.19,
+            3.01,
+            0.68
+          ]
+        ],
+        "height": 9.47
+      }
+    }
+  ],
+  "vehicles": []
+}

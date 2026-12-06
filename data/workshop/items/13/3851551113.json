@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3851551113",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-06T13:39:05.575Z",
+  "buildings": [
+    {
+      "id": "3851551113/jp2_swiebodzice",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Pomnik Jana PawÅa II (Åwiebodzice)",
+      "workshopId": "3851551113",
+      "modPath": "jp2_swiebodzice",
+      "footprint": {
+        "boxes": [
+          [
+            -2.26,
+            -2.42,
+            2.06,
+            1.43
+          ],
+          [
+            -3,
+            -2.6,
+            3,
+            2.6
+          ]
+        ],
+        "height": 11.14
+      }
+    }
+  ],
+  "vehicles": []
+}
