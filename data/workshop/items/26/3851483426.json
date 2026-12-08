@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3851483426",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-08T15:34:25.818Z",
+  "buildings": [
+    {
+      "id": "3851483426/kreishaus",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_SOVIET"
+      ],
+      "workers": 70,
+      "professors": 54,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 6,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Kreishaus Westkueste",
+      "workshopId": "3851483426",
+      "modPath": "kreishaus",
+      "footprint": {
+        "boxes": [
+          [
+            -22.58,
+            -22.22,
+            17.54,
+            17.58
+          ],
+          [
+            -25.4,
+            -25.64,
+            20.7,
+            20.6
+          ],
+          [
+            -22.57,
+            -10.59,
+            17.21,
+            17.59
+          ],
+          [
+            -22.31,
+            -22.38,
+            17.48,
+            -7.63
+          ],
+          [
+            -23.21,
+            -22.85,
+            18.17,
+            18.92
+          ],
+          [
+            -25.41,
+            -25.65,
+            20.72,
+            20.61
+          ],
+          [
+            -8.98,
+            -8.81,
+            3.82,
+            3.99
+          ],
+          [
+            -1.93,
+            -1.56,
+            4.24,
+            3.01
+          ],
+          [
+            -30.02,
+            -31.29,
+            25.54,
+            25.48
+          ],
+          [
+            -16.43,
+            -16.15,
+            29.77,
+            29.7
+          ],
+          [
+            -23.03,
+            -22.79,
+            17.84,
+            17.68
+          ],
+          [
+            -33.8,
+            -41.7,
+            33.8,
+            33.7
+          ],
+          [
+            -8.2,
+            -32.18,
+            3.4,
+            -31.61
+          ]
+        ],
+        "height": 46.72
+      }
+    }
+  ],
+  "vehicles": []
+}

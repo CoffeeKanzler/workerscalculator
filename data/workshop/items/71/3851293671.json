@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3851293671",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-08T15:34:25.817Z",
+  "buildings": [
+    {
+      "id": "3851293671/skypark_residence",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 450,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.9,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 450
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Sky Park Residence",
+      "workshopId": "3851293671",
+      "modPath": "skypark_residence",
+      "footprint": {
+        "boxes": [
+          [
+            -15.41,
+            -15.4,
+            15.41,
+            10.48
+          ],
+          [
+            -15.99,
+            -11.36,
+            15.99,
+            11.35
+          ],
+          [
+            -16.28,
+            -11.56,
+            16.28,
+            11.55
+          ],
+          [
+            -16.38,
+            -11.62,
+            16.38,
+            11.62
+          ],
+          [
+            -16.31,
+            -11.58,
+            16.31,
+            11.58
+          ],
+          [
+            -16.08,
+            -11.41,
+            16.08,
+            11.41
+          ],
+          [
+            -15.51,
+            -11.04,
+            15.51,
+            11
+          ],
+          [
+            -15.12,
+            -10.87,
+            15.12,
+            10.69
+          ]
+        ],
+        "height": 104.27
+      }
+    }
+  ],
+  "vehicles": []
+}

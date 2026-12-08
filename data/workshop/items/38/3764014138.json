@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3764014138",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-08T15:34:25.811Z",
+  "buildings": [
+    {
+      "id": "3764014138/Large_Flying",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Karsovie SSR Large Flag",
+      "workshopId": "3764014138",
+      "modPath": "Large_Flying",
+      "footprint": {
+        "boxes": [
+          [
+            -0.47,
+            -0.43,
+            0.44,
+            0.48
+          ],
+          [
+            -0.05,
+            -0.29,
+            0.02,
+            -0.07
+          ],
+          [
+            -2.85,
+            -4.41,
+            0,
+            -0.24
+          ],
+          [
+            -2.85,
+            -4.41,
+            0,
+            -0.24
+          ]
+        ],
+        "height": 31.02
+      }
+    },
+    {
+      "id": "3764014138/Med_Flying",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Karsovie SSR Medium Flag",
+      "workshopId": "3764014138",
+      "modPath": "Med_Flying",
+      "footprint": {
+        "boxes": [
+          [
+            -0.53,
+            -0.17,
+            -0.21,
+            0.15
+          ],
+          [
+            -1.97,
+            -2.44,
+            -0.37,
+            -0.11
+          ],
+          [
+            -1.97,
+            -2.44,
+            -0.37,
+            -0.11
+          ]
+        ],
+        "height": 12.7
+      }
+    },
+    {
+      "id": "3764014138/Small_Flying",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Karsovie SSR Small Flag",
+      "workshopId": "3764014138",
+      "modPath": "Small_Flying",
+      "footprint": {
+        "boxes": [
+          [
+            -0.53,
+            -0.17,
+            -0.21,
+            0.15
+          ],
+          [
+            -1.97,
+            -2.44,
+            -0.37,
+            -0.11
+          ],
+          [
+            -1.97,
+            -2.44,
+            -0.37,
+            -0.11
+          ]
+        ],
+        "height": 12.7
+      }
+    }
+  ],
+  "vehicles": []
+}
