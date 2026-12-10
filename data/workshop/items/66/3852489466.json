@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3852489466",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-10T19:46:30.090Z",
+  "buildings": [
+    {
+      "id": "3852489466/DORMI_flatroof",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "SUBTYPE_HOSTEL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 383,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.8,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 383
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-464D-82 Dormitory",
+      "workshopId": "3852489466",
+      "modPath": "DORMI_flatroof",
+      "footprint": {
+        "boxes": [
+          [
+            -9,
+            -37.6,
+            9,
+            37.6
+          ],
+          [
+            -7.5,
+            -37.55,
+            7.5,
+            37.55
+          ]
+        ],
+        "height": 30.5
+      }
+    },
+    {
+      "id": "3852489466/HOTEL_flatroof",
+      "nameId": null,
+      "types": [
+        "TYPE_HOTEL"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 11,
+      "qualityOfLiving": null,
+      "attractiveScore": 1,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-464D-82 Hotel",
+      "workshopId": "3852489466",
+      "modPath": "HOTEL_flatroof",
+      "footprint": {
+        "boxes": [
+          [
+            -9,
+            -37.6,
+            9,
+            37.6
+          ],
+          [
+            -7.5,
+            -37.55,
+            7.5,
+            37.55
+          ]
+        ],
+        "height": 30.5
+      }
+    },
+    {
+      "id": "3852489466/RESIDENT_flatroof",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 383,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.68,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 383
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-464D-82 Residential",
+      "workshopId": "3852489466",
+      "modPath": "RESIDENT_flatroof",
+      "footprint": {
+        "boxes": [
+          [
+            -9,
+            -37.6,
+            9,
+            37.6
+          ],
+          [
+            -7.5,
+            -37.55,
+            7.5,
+            37.55
+          ]
+        ],
+        "height": 30.5
+      }
+    }
+  ],
+  "vehicles": []
+}

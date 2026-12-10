@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3853520535",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-10T19:46:30.105Z",
+  "buildings": [
+    {
+      "id": "3853520535/MMKCombine",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 2000,
+      "professors": 0,
+      "production": {
+        "steel": 0.1
+      },
+      "consumption": {
+        "iron": 0.16,
+        "coal": 0.12,
+        "gravel": 0.025
+      },
+      "consumptionPerSecond": {
+        "eletric": 2
+      },
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Magnitogorsk Combine (MMK)",
+      "workshopId": "3853520535",
+      "modPath": "MMKCombine",
+      "footprint": {
+        "boxes": [
+          [
+            -320,
+            -170,
+            320,
+            170
+          ],
+          [
+            -251,
+            -149,
+            313,
+            166
+          ],
+          [
+            -318,
+            -150.6,
+            318.32,
+            122.3
+          ]
+        ],
+        "height": 160.43
+      }
+    }
+  ],
+  "vehicles": []
+}
