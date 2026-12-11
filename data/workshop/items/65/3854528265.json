@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3854528265",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-11T20:58:44.561Z",
+  "buildings": [
+    {
+      "id": "3854528265/Izba1920",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 8,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 8
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Peasant farmstead 1920 - izba / ÐÑÐµÑÑÑÑÐ½ÑÐºÐ¸Ð¹ Ð´Ð²Ð¾Ñ 1920 - Ð¸Ð·Ð±Ð°",
+      "workshopId": "3854528265",
+      "modPath": "Izba1920"
+    },
+    {
+      "id": "3854528265/Izba1920Curte",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 8,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 8
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Peasant farmstead 1920 - closed yard / ÐÑÐµÑÑÑÑÐ½ÑÐºÐ¸Ð¹ Ð´Ð²Ð¾Ñ 1920 - Ð·Ð°ÐºÑÑÑÑÐ¹ Ð´Ð²Ð¾Ñ",
+      "workshopId": "3854528265",
+      "modPath": "Izba1920Curte"
+    },
+    {
+      "id": "3854528265/Izba1920Juravl",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 6,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 6
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Peasant farmstead 1920 - with a well sweep / ÐÑÐµÑÑÑÑÐ½ÑÐºÐ¸Ð¹ Ð´Ð²Ð¾Ñ 1920 - Ñ ÐºÐ¾Ð»Ð¾Ð´ÑÐµÐ¼-Ð¶ÑÑÐ°Ð²Ð»ÑÐ¼",
+      "workshopId": "3854528265",
+      "modPath": "Izba1920Juravl"
+    },
+    {
+      "id": "3854528265/Izba1920Mare",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 10,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 10
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Peasant farmstead 1920 - big five-wall izba / ÐÑÐµÑÑÑÑÐ½ÑÐºÐ¸Ð¹ Ð´Ð²Ð¾Ñ 1920 - Ð¿ÑÑÐ¸ÑÑÐµÐ½Ð¾Ðº",
+      "workshopId": "3854528265",
+      "modPath": "Izba1920Mare"
+    },
+    {
+      "id": "3854528265/Izba1920Mezanin",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 10,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 10
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Peasant farmstead 1920 - house with mezzanine / ÐÑÐµÑÑÑÑÐ½ÑÐºÐ¸Ð¹ Ð´Ð²Ð¾Ñ 1920 - Ð´Ð¾Ð¼ Ñ Ð¼ÐµÐ·Ð¾Ð½Ð¸Ð½Ð¾Ð¼",
+      "workshopId": "3854528265",
+      "modPath": "Izba1920Mezanin"
+    },
+    {
+      "id": "3854528265/Izba1920Mica",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 5,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 5
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Peasant farmstead 1920 - small / ÐÑÐµÑÑÑÑÐ½ÑÐºÐ¸Ð¹ Ð´Ð²Ð¾Ñ 1920 - Ð¼Ð°Ð»ÑÐ¹",
+      "workshopId": "3854528265",
+      "modPath": "Izba1920Mica"
+    },
+    {
+      "id": "3854528265/Izba1920Morar",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 8,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 8
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Peasant farmstead 1920 - miller's / ÐÑÐµÑÑÑÑÐ½ÑÐºÐ¸Ð¹ Ð´Ð²Ð¾Ñ 1920 - Ð¼ÐµÐ»ÑÐ½Ð¸ÐºÐ°",
+      "workshopId": "3854528265",
+      "modPath": "Izba1920Morar"
+    },
+    {
+      "id": "3854528265/Izba1920Podklet",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 8,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 8
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Peasant farmstead 1920 - izba on a basement / ÐÑÐµÑÑÑÑÐ½ÑÐºÐ¸Ð¹ Ð´Ð²Ð¾Ñ 1920 - Ð¸Ð·Ð±Ð° Ð½Ð° Ð¿Ð¾Ð´ÐºÐ»ÐµÑÐµ",
+      "workshopId": "3854528265",
+      "modPath": "Izba1920Podklet"
+    },
+    {
+      "id": "3854528265/Izba1920Sever",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 12,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 12
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Peasant farmstead 1920 - northern house-yard / ÐÑÐµÑÑÑÑÐ½ÑÐºÐ¸Ð¹ Ð´Ð²Ð¾Ñ 1920 - ÑÐµÐ²ÐµÑÐ½ÑÐ¹ Ð´Ð¾Ð¼-Ð´Ð²Ð¾Ñ",
+      "workshopId": "3854528265",
+      "modPath": "Izba1920Sever"
+    },
+    {
+      "id": "3854528265/Izba1920Sura",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 8,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 8
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Peasant farmstead 1920 - long barn / ÐÑÐµÑÑÑÑÐ½ÑÐºÐ¸Ð¹ Ð´Ð²Ð¾Ñ 1920 - Ð¿Ð¾Ð´ Ð¾Ð´Ð½Ð¾Ð¹ ÐºÑÑÑÐµÐ¹",
+      "workshopId": "3854528265",
+      "modPath": "Izba1920Sura"
+    },
+    {
+      "id": "3854528265/Selo1920Cerkov",
+      "nameId": null,
+      "types": [
+        "TYPE_CHURCH"
+      ],
+      "workers": 3,
+      "professors": 3,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 40,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Village 1920 - wooden church / Ð¡ÐµÐ»Ð¾ 1920 - Ð´ÐµÑÐµÐ²ÑÐ½Ð½Ð°Ñ ÑÐµÑÐºÐ¾Ð²Ñ",
+      "workshopId": "3854528265",
+      "modPath": "Selo1920Cerkov"
+    },
+    {
+      "id": "3854528265/Selo1920Detsad",
+      "nameId": null,
+      "types": [
+        "TYPE_KINDERGARTEN"
+      ],
+      "workers": 4,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Village 1920 - kindergarten / Ð¡ÐµÐ»Ð¾ 1920 - Ð´ÐµÑÑÐºÐ¸Ð¹ ÑÐ°Ð´",
+      "workshopId": "3854528265",
+      "modPath": "Selo1920Detsad"
+    },
+    {
+      "id": "3854528265/Selo1920Koop",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 4,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 7,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Village 1920 - cooperative shop / Ð¡ÐµÐ»Ð¾ 1920 - ÐºÐ¾Ð¾Ð¿ÐµÑÐ°ÑÐ¸Ð²Ð½Ð°Ñ Ð»Ð°Ð²ÐºÐ°",
+      "workshopId": "3854528265",
+      "modPath": "Selo1920Koop"
+    },
+    {
+      "id": "3854528265/Selo1920NarDom",
+      "nameId": null,
+      "types": [
+        "TYPE_KINO"
+      ],
+      "workers": 4,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 6,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Village 1920 - people's house (club) / Ð¡ÐµÐ»Ð¾ 1920 - Ð½Ð°ÑÐ¾Ð´Ð½ÑÐ¹ Ð´Ð¾Ð¼",
+      "workshopId": "3854528265",
+      "modPath": "Selo1920NarDom"
+    },
+    {
+      "id": "3854528265/Selo1920Pivnaya",
+      "nameId": null,
+      "types": [
+        "TYPE_PUB"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 12,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Village 1920 - beer hall / Ð¡ÐµÐ»Ð¾ 1920 - Ð¿Ð¸Ð²Ð½Ð°Ñ",
+      "workshopId": "3854528265",
+      "modPath": "Selo1920Pivnaya"
+    },
+    {
+      "id": "3854528265/Selo1920Shkola",
+      "nameId": null,
+      "types": [
+        "TYPE_SCHOOL"
+      ],
+      "workers": 6,
+      "professors": 4,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 12,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Village 1920 - school / Ð¡ÐµÐ»Ð¾ 1920 - ÑÐºÐ¾Ð»Ð°",
+      "workshopId": "3854528265",
+      "modPath": "Selo1920Shkola"
+    }
+  ],
+  "vehicles": []
+}
