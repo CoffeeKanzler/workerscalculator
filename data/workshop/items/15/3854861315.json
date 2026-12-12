@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3854861315",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-12T19:44:32.859Z",
+  "buildings": [
+    {
+      "id": "3854861315/Prom1920Himzavod",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {
+        "chemicals": 0.0333
+      },
+      "consumption": {
+        "wood": 0.2,
+        "gravel": 0.2
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - chemical works / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÑÐ¸Ð¼Ð¸ÑÐµÑÐºÐ¸Ð¹ Ð·Ð°Ð²Ð¾Ð´",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Himzavod"
+    },
+    {
+      "id": "3854861315/Prom1920Kamen",
+      "nameId": null,
+      "types": [
+        "TYPE_MINE_GRAVEL"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {
+        "rawgravel": 0.25
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - stone quarry / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÐºÐ°Ð¼ÐµÐ½Ð½ÑÐ¹ ÐºÐ°ÑÑÐµÑ",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Kamen"
+    },
+    {
+      "id": "3854861315/Prom1920Kartofel",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {
+        "food": 0.2,
+        "alcohol": 0.05
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - potato field / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÐºÐ°ÑÑÐ¾ÑÐµÐ»ÑÐ½Ð¾Ðµ Ð¿Ð¾Ð»Ðµ",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Kartofel"
+    },
+    {
+      "id": "3854861315/Prom1920Kirpich",
+      "nameId": null,
+      "types": [
+        "TYPE_MINE_GRAVEL"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {
+        "bricks": 0.25
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - brickworks / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÐºÐ¸ÑÐ¿Ð¸ÑÐ½ÑÐ¹ Ð·Ð°Ð²Ð¾Ð´",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Kirpich"
+    },
+    {
+      "id": "3854861315/Prom1920Korovy",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 15,
+      "professors": 0,
+      "production": {
+        "meat": 0.2,
+        "food": 0.0667
+      },
+      "consumption": {
+        "plants": 0.6667
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - cattle yard / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÑÐºÐ¾ÑÐ½ÑÐ¹ Ð´Ð²Ð¾Ñ",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Korovy"
+    },
+    {
+      "id": "3854861315/Prom1920Kury",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 15,
+      "professors": 0,
+      "production": {
+        "meat": 0.0667,
+        "food": 0.0667
+      },
+      "consumption": {
+        "plants": 0.3333
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - poultry farm / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - Ð¿ÑÐ¸ÑÐ½Ð¸Ðº",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Kury"
+    },
+    {
+      "id": "3854861315/Prom1920Lesopilka",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {
+        "boards": 0.4
+      },
+      "consumption": {
+        "wood": 0.5
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - steam sawmill / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - Ð¿Ð°ÑÐ¾Ð²Ð°Ñ Ð»ÐµÑÐ¾Ð¿Ð¸Ð»ÐºÐ°",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Lesopilka"
+    },
+    {
+      "id": "3854861315/Prom1920Lesopunkt",
+      "nameId": null,
+      "types": [
+        "TYPE_MINE_WOOD"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {
+        "wood": 6.25
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - logging camp / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - Ð»ÐµÑÐ¾Ð¿ÑÐ½ÐºÑ",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Lesopunkt"
+    },
+    {
+      "id": "3854861315/Prom1920Odezhda",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {
+        "clothes": 0.0667
+      },
+      "consumption": {
+        "fabric": 0.2
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - sewing workshop / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÑÐ²ÐµÐ¹Ð½Ð°Ñ Ð°ÑÑÐµÐ»Ñ",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Odezhda"
+    },
+    {
+      "id": "3854861315/Prom1920Pekar",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {
+        "food": 0.15
+      },
+      "consumption": {
+        "plants": 0.3
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - bakery with windmill / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÑÐ»ÐµÐ±Ð¾Ð¿ÐµÐºÐ°ÑÐ½Ñ",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Pekar"
+    },
+    {
+      "id": "3854861315/Prom1920Shcheben",
+      "nameId": null,
+      "types": [
+        "TYPE_MINE_GRAVEL"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {
+        "gravel": 0.25
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - gravel quarry / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÑÐµÐ±ÑÐ½Ð¾ÑÐ½ÑÐ¹ ÐºÐ°ÑÑÐµÑ",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Shcheben"
+    },
+    {
+      "id": "3854861315/Prom1920Smola",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 15,
+      "professors": 0,
+      "production": {
+        "chemicals": 0.0333
+      },
+      "consumption": {
+        "wood": 0.4
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - tar works / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÑÐ¼Ð¾Ð»Ð¾ÐºÑÑÐ½Ñ",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Smola"
+    },
+    {
+      "id": "3854861315/Prom1920Spirt",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {
+        "chemicals": 0.025,
+        "alcohol": 0.05
+      },
+      "consumption": {
+        "plants": 0.3
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - spirit distillery / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÑÐ¿Ð¸ÑÑÐ¾Ð²Ð¾Ð¹ Ð·Ð°Ð²Ð¾Ð´",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Spirt"
+    },
+    {
+      "id": "3854861315/Prom1920Svini",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 15,
+      "professors": 0,
+      "production": {
+        "meat": 0.1333
+      },
+      "consumption": {
+        "plants": 0.4667
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - pig farm / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÑÐ²Ð¸Ð½Ð°ÑÐ½Ð¸Ðº",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Svini"
+    },
+    {
+      "id": "3854861315/Prom1920Tkan",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {
+        "fabric": 0.15
+      },
+      "consumption": {
+        "plants": 0.3
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - weaving workshop / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - ÑÐºÐ°ÑÐºÐ°Ñ Ð°ÑÑÐµÐ»Ñ",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Tkan"
+    },
+    {
+      "id": "3854861315/Prom1920Vinograd",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 5,
+      "professors": 0,
+      "production": {
+        "food": 0.4,
+        "alcohol": 0.2
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - vineyard / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - Ð²Ð¸Ð½Ð¾Ð³ÑÐ°Ð´Ð½Ð¸Ðº",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Vinograd"
+    },
+    {
+      "id": "3854861315/Prom1920Vinokur",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 15,
+      "professors": 0,
+      "production": {
+        "alcohol": 0.08
+      },
+      "consumption": {
+        "plants": 0.4
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Industry 1920 - village distillery / ÐÑÐ¾Ð¼ÑÑÐµÐ» 1920 - Ð²Ð¸Ð½Ð¾ÐºÑÑÐ½Ñ",
+      "workshopId": "3854861315",
+      "modPath": "Prom1920Vinokur"
+    }
+  ],
+  "vehicles": []
+}

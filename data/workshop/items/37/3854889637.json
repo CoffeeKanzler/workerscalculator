@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3854889637",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-12T19:44:32.890Z",
+  "buildings": [
+    {
+      "id": "3854889637/Svoboda",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 667,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.92,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 667
+      },
+      "constructionResources": {
+        "workers": 5750,
+        "prefabpanels": 78.2,
+        "concrete": 39.1,
+        "steel": 11.5,
+        "boards": 16.1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Svoboda Modern Tenement",
+      "workshopId": "3854889637",
+      "modPath": "Svoboda",
+      "footprint": {
+        "boxes": [
+          [
+            13.1,
+            -10.7,
+            39.9,
+            10.7
+          ],
+          [
+            -46.3,
+            -12.16,
+            34.5,
+            14.57
+          ],
+          [
+            -11.23,
+            -12.16,
+            46.3,
+            14.57
+          ],
+          [
+            -41.4,
+            -10.7,
+            41.4,
+            10.7
+          ],
+          [
+            -39.9,
+            -10.7,
+            -13.1,
+            10.7
+          ],
+          [
+            -41.88,
+            -11.65,
+            41.88,
+            11.71
+          ],
+          [
+            -46.28,
+            -12.16,
+            46.28,
+            14.57
+          ]
+        ],
+        "height": 79.62
+      }
+    }
+  ],
+  "vehicles": []
+}
