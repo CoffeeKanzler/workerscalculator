@@ -1,0 +1,1577 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3856314247",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-14T21:00:40.539Z",
+  "buildings": [
+    {
+      "id": "3856314247/Trans1920Avtovokzal",
+      "nameId": null,
+      "types": [
+        "TYPE_PASSANGER_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 150,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - bus station, village / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð²Ð¾ÐºÐ·Ð°Ð», ÑÐµÐ»Ð¾",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Avtovokzal"
+    },
+    {
+      "id": "3856314247/Trans1920AvtovokzalB",
+      "nameId": null,
+      "types": [
+        "TYPE_PASSANGER_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 230,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 230
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - bus station, town / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð²Ð¾ÐºÐ·Ð°Ð», Ð³Ð¾ÑÐ¾Ð´",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920AvtovokzalB"
+    },
+    {
+      "id": "3856314247/Trans1920Bruschat2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 1,
+        "RESOURCE_TRANSPORT_COVERED": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - town loading yard, setts, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð³Ð¾ÑÐ¾Ð´ÑÐºÐ°Ñ Ð¿Ð¾Ð³ÑÑÐ·Ð¾ÑÐ½Ð°Ñ Ð¿Ð»Ð¾ÑÐ°Ð´ÐºÐ°, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Bruschat2"
+    },
+    {
+      "id": "3856314247/Trans1920Bruschat4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 1,
+        "RESOURCE_TRANSPORT_COVERED": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - town loading ramp, setts, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð³Ð¾ÑÐ¾Ð´ÑÐºÐ°Ñ Ð¿Ð¾Ð³ÑÑÐ·Ð¾ÑÐ½Ð°Ñ ÑÐ°Ð¼Ð¿Ð°, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Bruschat4"
+    },
+    {
+      "id": "3856314247/Trans1920Cement2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - cement loading station, dirt road, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐµÐ¼ÐµÐ½ÑÐ°, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Cement2"
+    },
+    {
+      "id": "3856314247/Trans1920Cement4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - cement loading station, dirt road, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐµÐ¼ÐµÐ½ÑÐ°, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Cement4"
+    },
+    {
+      "id": "3856314247/Trans1920CementB2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - cement loading station, town, setts, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐµÐ¼ÐµÐ½ÑÐ°, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920CementB2"
+    },
+    {
+      "id": "3856314247/Trans1920CementB4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - cement loading station, town, setts, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐµÐ¼ÐµÐ½ÑÐ°, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920CementB4"
+    },
+    {
+      "id": "3856314247/Trans1920CementG2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - cement loading station, town, gravel, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐµÐ¼ÐµÐ½ÑÐ°, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920CementG2"
+    },
+    {
+      "id": "3856314247/Trans1920CementG4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - cement loading station, town, gravel, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐµÐ¼ÐµÐ½ÑÐ°, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920CementG4"
+    },
+    {
+      "id": "3856314247/Trans1920Depo16",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - distribution office, dirt road, 16 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð±Ð°Ð·Ð°, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 16 Ð¼ÐµÑÑ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Depo16"
+    },
+    {
+      "id": "3856314247/Trans1920Depo4",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - distribution office, dirt road, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð±Ð°Ð·Ð°, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Depo4"
+    },
+    {
+      "id": "3856314247/Trans1920Depo8",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - distribution office, dirt road, 8 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð±Ð°Ð·Ð°, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 8 Ð¼ÐµÑÑ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Depo8"
+    },
+    {
+      "id": "3856314247/Trans1920DepoB16",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - distribution office, town, setts, 16 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð±Ð°Ð·Ð°, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 16 Ð¼ÐµÑÑ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920DepoB16"
+    },
+    {
+      "id": "3856314247/Trans1920DepoB4",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - distribution office, town, setts, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð±Ð°Ð·Ð°, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920DepoB4"
+    },
+    {
+      "id": "3856314247/Trans1920DepoB8",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - distribution office, town, setts, 8 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð±Ð°Ð·Ð°, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 8 Ð¼ÐµÑÑ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920DepoB8"
+    },
+    {
+      "id": "3856314247/Trans1920DepoG16",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - distribution office, town, gravel, 16 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð±Ð°Ð·Ð°, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 16 Ð¼ÐµÑÑ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920DepoG16"
+    },
+    {
+      "id": "3856314247/Trans1920DepoG4",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - distribution office, town, gravel, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð±Ð°Ð·Ð°, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920DepoG4"
+    },
+    {
+      "id": "3856314247/Trans1920DepoG8",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - distribution office, town, gravel, 8 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð±Ð°Ð·Ð°, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 8 Ð¼ÐµÑÑ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920DepoG8"
+    },
+    {
+      "id": "3856314247/Trans1920Gorod2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 1,
+        "RESOURCE_TRANSPORT_COVERED": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - town loading yard, gravel, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð³Ð¾ÑÐ¾Ð´ÑÐºÐ°Ñ Ð¿Ð¾Ð³ÑÑÐ·Ð¾ÑÐ½Ð°Ñ Ð¿Ð»Ð¾ÑÐ°Ð´ÐºÐ°, ÑÐµÐ±ÐµÐ½Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Gorod2"
+    },
+    {
+      "id": "3856314247/Trans1920Gorod4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 1,
+        "RESOURCE_TRANSPORT_COVERED": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - town loading ramp, gravel, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð³Ð¾ÑÐ¾Ð´ÑÐºÐ°Ñ Ð¿Ð¾Ð³ÑÑÐ·Ð¾ÑÐ½Ð°Ñ ÑÐ°Ð¼Ð¿Ð°, ÑÐµÐ±ÐµÐ½Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Gorod4"
+    },
+    {
+      "id": "3856314247/Trans1920Holod2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COOLER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - chilled meat loading station, dirt road, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð¾ÑÐ»Ð°Ð¶Ð´ÑÐ½Ð½Ð¾Ð³Ð¾ Ð¼ÑÑÐ°, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Holod2"
+    },
+    {
+      "id": "3856314247/Trans1920Holod4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COOLER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - chilled meat loading station, dirt road, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð¾ÑÐ»Ð°Ð¶Ð´ÑÐ½Ð½Ð¾Ð³Ð¾ Ð¼ÑÑÐ°, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Holod4"
+    },
+    {
+      "id": "3856314247/Trans1920HolodB2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COOLER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - chilled meat loading station, town, setts, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð¾ÑÐ»Ð°Ð¶Ð´ÑÐ½Ð½Ð¾Ð³Ð¾ Ð¼ÑÑÐ°, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920HolodB2"
+    },
+    {
+      "id": "3856314247/Trans1920HolodB4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COOLER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - chilled meat loading station, town, setts, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð¾ÑÐ»Ð°Ð¶Ð´ÑÐ½Ð½Ð¾Ð³Ð¾ Ð¼ÑÑÐ°, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920HolodB4"
+    },
+    {
+      "id": "3856314247/Trans1920HolodG2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COOLER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - chilled meat loading station, town, gravel, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð¾ÑÐ»Ð°Ð¶Ð´ÑÐ½Ð½Ð¾Ð³Ð¾ Ð¼ÑÑÐ°, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920HolodG2"
+    },
+    {
+      "id": "3856314247/Trans1920HolodG4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COOLER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - chilled meat loading station, town, gravel, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð¾ÑÐ»Ð°Ð¶Ð´ÑÐ½Ð½Ð¾Ð³Ð¾ Ð¼ÑÑÐ°, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920HolodG4"
+    },
+    {
+      "id": "3856314247/Trans1920Neft2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OIL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - oil and fuel loading station, dirt road, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð½ÐµÑÑÐ¸ Ð¸ ÑÐ¾Ð¿Ð»Ð¸Ð²Ð°, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Neft2"
+    },
+    {
+      "id": "3856314247/Trans1920Neft4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OIL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - oil and fuel loading station, dirt road, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð½ÐµÑÑÐ¸ Ð¸ ÑÐ¾Ð¿Ð»Ð¸Ð²Ð°, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Neft4"
+    },
+    {
+      "id": "3856314247/Trans1920NeftB2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OIL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - oil and fuel loading station, town, setts, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð½ÐµÑÑÐ¸ Ð¸ ÑÐ¾Ð¿Ð»Ð¸Ð²Ð°, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920NeftB2"
+    },
+    {
+      "id": "3856314247/Trans1920NeftB4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OIL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - oil and fuel loading station, town, setts, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð½ÐµÑÑÐ¸ Ð¸ ÑÐ¾Ð¿Ð»Ð¸Ð²Ð°, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920NeftB4"
+    },
+    {
+      "id": "3856314247/Trans1920NeftG2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OIL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - oil and fuel loading station, town, gravel, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð½ÐµÑÑÐ¸ Ð¸ ÑÐ¾Ð¿Ð»Ð¸Ð²Ð°, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920NeftG2"
+    },
+    {
+      "id": "3856314247/Trans1920NeftG4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OIL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - oil and fuel loading station, town, gravel, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð½ÐµÑÑÐ¸ Ð¸ ÑÐ¾Ð¿Ð»Ð¸Ð²Ð°, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920NeftG4"
+    },
+    {
+      "id": "3856314247/Trans1920Ostanovka",
+      "nameId": null,
+      "types": [
+        "TYPE_PASSANGER_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 100,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 100
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - bus stop, village / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð±ÑÑÐ½Ð°Ñ Ð¾ÑÑÐ°Ð½Ð¾Ð²ÐºÐ°, ÑÐµÐ»Ð¾",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Ostanovka"
+    },
+    {
+      "id": "3856314247/Trans1920OstanovkaB",
+      "nameId": null,
+      "types": [
+        "TYPE_PASSANGER_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 200,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 200
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - bus stop, town / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð°Ð²ÑÐ¾Ð±ÑÑÐ½Ð°Ñ Ð¾ÑÑÐ°Ð½Ð¾Ð²ÐºÐ°, Ð³Ð¾ÑÐ¾Ð´",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920OstanovkaB"
+    },
+    {
+      "id": "3856314247/Trans1920Pristan2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION",
+        "SUBTYPE_SHIP"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 1,
+        "RESOURCE_TRANSPORT_COVERED": 1,
+        "RESOURCE_TRANSPORT_LIVESTOCK": 1,
+        "RESOURCE_TRANSPORT_CEMENT": 1,
+        "RESOURCE_TRANSPORT_COOLER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - river port, general cargo, village, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÐµÑÐ½Ð°Ñ Ð¿ÑÐ¸ÑÑÐ°Ð½Ñ, Ð³ÐµÐ½ÐµÑÐ°Ð»ÑÐ½ÑÐµ Ð³ÑÑÐ·Ñ, ÑÐµÐ»Ð¾, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Pristan2"
+    },
+    {
+      "id": "3856314247/Trans1920Pristan4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION",
+        "SUBTYPE_SHIP"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 1,
+        "RESOURCE_TRANSPORT_COVERED": 1,
+        "RESOURCE_TRANSPORT_LIVESTOCK": 1,
+        "RESOURCE_TRANSPORT_CEMENT": 1,
+        "RESOURCE_TRANSPORT_COOLER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - river port, general cargo, village, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÐµÑÐ½Ð°Ñ Ð¿ÑÐ¸ÑÑÐ°Ð½Ñ, Ð³ÐµÐ½ÐµÑÐ°Ð»ÑÐ½ÑÐµ Ð³ÑÑÐ·Ñ, ÑÐµÐ»Ð¾, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Pristan4"
+    },
+    {
+      "id": "3856314247/Trans1920PristanB2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION",
+        "SUBTYPE_SHIP"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 1,
+        "RESOURCE_TRANSPORT_COVERED": 1,
+        "RESOURCE_TRANSPORT_LIVESTOCK": 1,
+        "RESOURCE_TRANSPORT_CEMENT": 1,
+        "RESOURCE_TRANSPORT_COOLER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - river port, general cargo, town, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÐµÑÐ½Ð°Ñ Ð¿ÑÐ¸ÑÑÐ°Ð½Ñ, Ð³ÐµÐ½ÐµÑÐ°Ð»ÑÐ½ÑÐµ Ð³ÑÑÐ·Ñ, Ð³Ð¾ÑÐ¾Ð´, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920PristanB2"
+    },
+    {
+      "id": "3856314247/Trans1920PristanB4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION",
+        "SUBTYPE_SHIP"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 1,
+        "RESOURCE_TRANSPORT_COVERED": 1,
+        "RESOURCE_TRANSPORT_LIVESTOCK": 1,
+        "RESOURCE_TRANSPORT_CEMENT": 1,
+        "RESOURCE_TRANSPORT_COOLER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - river port, general cargo, town, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÐµÑÐ½Ð°Ñ Ð¿ÑÐ¸ÑÑÐ°Ð½Ñ, Ð³ÐµÐ½ÐµÑÐ°Ð»ÑÐ½ÑÐµ Ð³ÑÑÐ·Ñ, Ð³Ð¾ÑÐ¾Ð´, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920PristanB4"
+    },
+    {
+      "id": "3856314247/Trans1920Rampa",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 1,
+        "RESOURCE_TRANSPORT_COVERED": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - loading ramp (dirt road) / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - Ð¿Ð¾Ð³ÑÑÐ·Ð¾ÑÐ½Ð°Ñ ÑÐ°Ð¼Ð¿Ð° (Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ)",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Rampa"
+    },
+    {
+      "id": "3856314247/Trans1920Rampa4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 1,
+        "RESOURCE_TRANSPORT_COVERED": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - wide loading ramp (dirt road) / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÐ¸ÑÐ¾ÐºÐ°Ñ Ð¿Ð¾Ð³ÑÑÐ·Ð¾ÑÐ½Ð°Ñ ÑÐ°Ð¼Ð¿Ð° (Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ)",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Rampa4"
+    },
+    {
+      "id": "3856314247/Trans1920Sklad100",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 100
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - goods warehouse, village, 100 t / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÐ¾Ð²Ð°ÑÐ½ÑÐ¹ ÑÐºÐ»Ð°Ð´, ÑÐµÐ»Ð¾, 100 Ñ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Sklad100"
+    },
+    {
+      "id": "3856314247/Trans1920Sklad250",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 250
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - goods warehouse, village, 250 t / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÐ¾Ð²Ð°ÑÐ½ÑÐ¹ ÑÐºÐ»Ð°Ð´, ÑÐµÐ»Ð¾, 250 Ñ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Sklad250"
+    },
+    {
+      "id": "3856314247/Trans1920Sklad500",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 500
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - goods warehouse, village, 500 t / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÐ¾Ð²Ð°ÑÐ½ÑÐ¹ ÑÐºÐ»Ð°Ð´, ÑÐµÐ»Ð¾, 500 Ñ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Sklad500"
+    },
+    {
+      "id": "3856314247/Trans1920SkladB100",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 100
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - goods warehouse, town, 100 t / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÐ¾Ð²Ð°ÑÐ½ÑÐ¹ ÑÐºÐ»Ð°Ð´, Ð³Ð¾ÑÐ¾Ð´, 100 Ñ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920SkladB100"
+    },
+    {
+      "id": "3856314247/Trans1920SkladB250",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 250
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - goods warehouse, town, 250 t / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÐ¾Ð²Ð°ÑÐ½ÑÐ¹ ÑÐºÐ»Ð°Ð´, Ð³Ð¾ÑÐ¾Ð´, 250 Ñ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920SkladB250"
+    },
+    {
+      "id": "3856314247/Trans1920SkladB500",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 500
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - goods warehouse, town, 500 t / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÐ¾Ð²Ð°ÑÐ½ÑÐ¹ ÑÐºÐ»Ð°Ð´, Ð³Ð¾ÑÐ¾Ð´, 500 Ñ",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920SkladB500"
+    },
+    {
+      "id": "3856314247/Trans1920Skot2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_LIVESTOCK": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - livestock loading station, dirt road, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐºÐ¾ÑÐ°, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Skot2"
+    },
+    {
+      "id": "3856314247/Trans1920Skot4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_LIVESTOCK": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - livestock loading station, dirt road, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐºÐ¾ÑÐ°, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Skot4"
+    },
+    {
+      "id": "3856314247/Trans1920SkotB2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_LIVESTOCK": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - livestock loading station, town, setts, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐºÐ¾ÑÐ°, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920SkotB2"
+    },
+    {
+      "id": "3856314247/Trans1920SkotB4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_LIVESTOCK": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - livestock loading station, town, setts, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐºÐ¾ÑÐ°, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920SkotB4"
+    },
+    {
+      "id": "3856314247/Trans1920SkotG2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_LIVESTOCK": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - livestock loading station, town, gravel, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐºÐ¾ÑÐ°, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920SkotG2"
+    },
+    {
+      "id": "3856314247/Trans1920SkotG4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_LIVESTOCK": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - livestock loading station, town, gravel, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ ÑÐºÐ¾ÑÐ°, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920SkotG4"
+    },
+    {
+      "id": "3856314247/Trans1920Sypuch2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_GRAVEL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - bulk loading station, dirt road, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð½Ð°Ð²Ð°Ð»Ð¾ÑÐ½ÑÑ Ð³ÑÑÐ·Ð¾Ð², Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Sypuch2"
+    },
+    {
+      "id": "3856314247/Trans1920Sypuch4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_GRAVEL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - bulk loading station, dirt road, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð½Ð°Ð²Ð°Ð»Ð¾ÑÐ½ÑÑ Ð³ÑÑÐ·Ð¾Ð², Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Sypuch4"
+    },
+    {
+      "id": "3856314247/Trans1920SypuchB2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_GRAVEL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - bulk loading station, town, setts, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð½Ð°Ð²Ð°Ð»Ð¾ÑÐ½ÑÑ Ð³ÑÑÐ·Ð¾Ð², Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920SypuchB2"
+    },
+    {
+      "id": "3856314247/Trans1920SypuchB4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_GRAVEL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - bulk loading station, town, setts, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð½Ð°Ð²Ð°Ð»Ð¾ÑÐ½ÑÑ Ð³ÑÑÐ·Ð¾Ð², Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920SypuchB4"
+    },
+    {
+      "id": "3856314247/Trans1920SypuchG2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_GRAVEL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - bulk loading station, town, gravel, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð½Ð°Ð²Ð°Ð»Ð¾ÑÐ½ÑÑ Ð³ÑÑÐ·Ð¾Ð², Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920SypuchG2"
+    },
+    {
+      "id": "3856314247/Trans1920SypuchG4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_GRAVEL": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - bulk loading station, town, gravel, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð¿Ð¾Ð³ÑÑÐ·ÐºÐ¸ Ð½Ð°Ð²Ð°Ð»Ð¾ÑÐ½ÑÑ Ð³ÑÑÐ·Ð¾Ð², Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920SypuchG4"
+    },
+    {
+      "id": "3856314247/Trans1920Voda2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WATER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - water loading station, dirt road, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð²Ð¾Ð´Ñ, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Voda2"
+    },
+    {
+      "id": "3856314247/Trans1920Voda4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WATER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - water loading station, dirt road, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð²Ð¾Ð´Ñ, Ð³ÑÑÐ½ÑÐ¾Ð²Ð°Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920Voda4"
+    },
+    {
+      "id": "3856314247/Trans1920VodaB2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WATER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - water loading station, town, setts, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð²Ð¾Ð´Ñ, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920VodaB2"
+    },
+    {
+      "id": "3856314247/Trans1920VodaB4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WATER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - water loading station, town, setts, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð²Ð¾Ð´Ñ, Ð³Ð¾ÑÐ¾Ð´, Ð±ÑÑÑÑÐ°ÑÐºÐ°, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920VodaB4"
+    },
+    {
+      "id": "3856314247/Trans1920VodaG2",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WATER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - water loading station, town, gravel, 2 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð²Ð¾Ð´Ñ, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 2 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920VodaG2"
+    },
+    {
+      "id": "3856314247/Trans1920VodaG4",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WATER": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Transport 1920 - water loading station, town, gravel, 4 places / Ð¢ÑÐ°Ð½ÑÐ¿Ð¾ÑÑ 1920 - ÑÑÐ°Ð½ÑÐ¸Ñ Ð½Ð°Ð»Ð¸Ð²Ð° Ð²Ð¾Ð´Ñ, Ð³Ð¾ÑÐ¾Ð´, ÑÐµÐ±ÐµÐ½Ñ, 4 Ð¼ÐµÑÑÐ°",
+      "workshopId": "3856314247",
+      "modPath": "Trans1920VodaG4"
+    }
+  ],
+  "vehicles": []
+}

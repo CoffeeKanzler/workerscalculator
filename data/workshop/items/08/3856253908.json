@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3856253908",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-14T21:00:40.535Z",
+  "buildings": [
+    {
+      "id": "3856253908/mod",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 45,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "ÐÐ¾Ð±ÑÑÐ¹ÑÐºÐ¸Ð¹ ÑÑÐ½Ð¾Ðº",
+      "workshopId": "3856253908",
+      "modPath": "mod"
+    }
+  ],
+  "vehicles": []
+}

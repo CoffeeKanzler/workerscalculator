@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3853026410",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-14T21:00:39.986Z",
+  "buildings": [
+    {
+      "id": "3853026410/matadorka_tower",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 550,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.9,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 550
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Matadorka Tower",
+      "workshopId": "3853026410",
+      "modPath": "matadorka_tower",
+      "footprint": {
+        "boxes": [
+          [
+            -20.5,
+            -13.2,
+            20.5,
+            15
+          ],
+          [
+            -20.45,
+            -13.25,
+            20.45,
+            15.05
+          ],
+          [
+            -20.45,
+            -13.23,
+            20.45,
+            15.03
+          ],
+          [
+            -13.48,
+            -11.98,
+            13.48,
+            11.98
+          ],
+          [
+            -13.54,
+            -12.04,
+            13.54,
+            12.04
+          ],
+          [
+            -13.48,
+            -11.98,
+            13.48,
+            11.98
+          ],
+          [
+            -13.54,
+            -12.04,
+            13.54,
+            12.04
+          ],
+          [
+            -12.35,
+            -10.85,
+            12.35,
+            10.85
+          ]
+        ],
+        "height": 90.03
+      }
+    }
+  ],
+  "vehicles": []
+}
