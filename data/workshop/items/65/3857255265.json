@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3857255265",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-17T11:00:33.204Z",
+  "buildings": [
+    {
+      "id": "3857255265/SigmundJaehn",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 40,
+        "gravel": 2,
+        "concrete": 22.5,
+        "steel": 0.7
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Sigmund JÃ¤hn Memorial Stele",
+      "workshopId": "3857255265",
+      "modPath": "SigmundJaehn",
+      "footprint": {
+        "boxes": [
+          [
+            -3.61,
+            -1.61,
+            6.12,
+            3.41
+          ],
+          [
+            -0.69,
+            -0.68,
+            0.69,
+            0.68
+          ],
+          [
+            -0.84,
+            -0.8,
+            0.84,
+            0.8
+          ],
+          [
+            -0.87,
+            -0.4,
+            0.87,
+            0.4
+          ]
+        ],
+        "height": 8.52
+      }
+    }
+  ],
+  "vehicles": []
+}
