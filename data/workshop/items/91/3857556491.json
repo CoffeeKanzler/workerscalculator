@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3857556491",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-18T10:37:13.124Z",
+  "buildings": [
+    {
+      "id": "3857556491/steel_mill",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 250,
+      "professors": 0,
+      "production": {
+        "steel": 0.086
+      },
+      "consumption": {
+        "coal": 0.75,
+        "iron": 0.4
+      },
+      "consumptionPerSecond": {
+        "eletric": 0.275
+      },
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 4774.5,
+        "gravel": 71,
+        "asphalt": 56.5,
+        "concrete": 242,
+        "boards": 23.5,
+        "bricks": 70.5,
+        "steel": 120.5,
+        "mcomponents": 16
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Resita Steel Mill - Early Start 1920",
+      "workshopId": "3857556491",
+      "modPath": "steel_mill",
+      "footprint": {
+        "boxes": [
+          [
+            -34,
+            -56.72,
+            27,
+            57.17
+          ],
+          [
+            -33.35,
+            -35.53,
+            28,
+            57.27
+          ],
+          [
+            -34.68,
+            -61.8,
+            31.01,
+            57.25
+          ]
+        ],
+        "height": 40.07
+      }
+    }
+  ],
+  "vehicles": []
+}

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3857682225",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-18T10:37:13.127Z",
+  "buildings": [
+    {
+      "id": "3857682225/Magnit",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 13,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 380,
+        "gravel": 14,
+        "concrete": 24,
+        "prefabpanels": 17,
+        "steel": 4.4,
+        "boards": 4.4,
+        "ecomponents": 0.4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Magnit | Shop",
+      "workshopId": "3857682225",
+      "modPath": "Magnit",
+      "footprint": {
+        "boxes": [
+          [
+            -10.58,
+            6.52,
+            10.58,
+            8.28
+          ],
+          [
+            -10.6,
+            -8.14,
+            10.87,
+            8.28
+          ],
+          [
+            -10.3,
+            -6.55,
+            10.3,
+            6.55
+          ],
+          [
+            -7.4,
+            -8.56,
+            10.86,
+            -2.05
+          ]
+        ],
+        "height": 6.4
+      }
+    },
+    {
+      "id": "3857682225/Monetka",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 300,
+        "gravel": 11,
+        "concrete": 18,
+        "prefabpanels": 13,
+        "steel": 3.2,
+        "boards": 3.6,
+        "ecomponents": 0.3
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Monetka | Shop",
+      "workshopId": "3857682225",
+      "modPath": "Monetka",
+      "footprint": {
+        "boxes": [
+          [
+            -9.09,
+            -0.56,
+            9.09,
+            6.86
+          ],
+          [
+            -9.11,
+            -7.29,
+            9.11,
+            6.86
+          ],
+          [
+            -8.8,
+            -5.8,
+            8.8,
+            5.8
+          ],
+          [
+            -6.8,
+            -7.7,
+            7.9,
+            -6
+          ]
+        ],
+        "height": 5.98
+      }
+    },
+    {
+      "id": "3857682225/Perekrestok",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 9,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 720,
+        "gravel": 21,
+        "concrete": 63,
+        "bricks": 21,
+        "prefabpanels": 15,
+        "steel": 11.2,
+        "boards": 5.2,
+        "ecomponents": 0.68
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Perekrestok | Supermarket",
+      "workshopId": "3857682225",
+      "modPath": "Perekrestok",
+      "footprint": {
+        "boxes": [
+          [
+            -13.13,
+            -7.06,
+            13.13,
+            8.76
+          ],
+          [
+            -13.16,
+            -9.54,
+            13.16,
+            8.76
+          ],
+          [
+            -12.8,
+            -7.8,
+            12.8,
+            7.8
+          ],
+          [
+            -6.9,
+            -9.95,
+            11.19,
+            -8
+          ]
+        ],
+        "height": 7.39
+      }
+    },
+    {
+      "id": "3857682225/Pyaterochka",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 14,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 430,
+        "gravel": 16,
+        "concrete": 28,
+        "prefabpanels": 19,
+        "steel": 5.2,
+        "boards": 5.2,
+        "ecomponents": 0.5
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Pyaterochka | Shop",
+      "workshopId": "3857682225",
+      "modPath": "Pyaterochka",
+      "footprint": {
+        "boxes": [
+          [
+            -11.1,
+            -6.21,
+            11.1,
+            8.16
+          ],
+          [
+            -11.12,
+            -8.39,
+            11.13,
+            8.16
+          ],
+          [
+            -10.8,
+            -6.8,
+            10.8,
+            6.8
+          ],
+          [
+            -5.5,
+            -8.81,
+            9.54,
+            -7
+          ]
+        ],
+        "height": 6.83
+      }
+    }
+  ],
+  "vehicles": []
+}
