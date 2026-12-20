@@ -1,0 +1,776 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3855052039",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-20T10:12:45.320Z",
+  "buildings": [
+    {
+      "id": "3855052039/bulk_rail_1",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Rail 1",
+      "workshopId": "3855052039",
+      "modPath": "bulk_rail_1",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_rail_2",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Rail 2",
+      "workshopId": "3855052039",
+      "modPath": "bulk_rail_2",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_rail_3",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Rail 3",
+      "workshopId": "3855052039",
+      "modPath": "bulk_rail_3",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_rail_4",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Rail 4",
+      "workshopId": "3855052039",
+      "modPath": "bulk_rail_4",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_road_1",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Road 1",
+      "workshopId": "3855052039",
+      "modPath": "bulk_road_1",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_road_1_rail_1",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Road 1 + Rail 1",
+      "workshopId": "3855052039",
+      "modPath": "bulk_road_1_rail_1",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_road_1_rail_1_rev",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Road 1 + Rail 1 (Rev)",
+      "workshopId": "3855052039",
+      "modPath": "bulk_road_1_rail_1_rev",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_road_1_rail_2",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Road 1 + Rail 2",
+      "workshopId": "3855052039",
+      "modPath": "bulk_road_1_rail_2",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_road_1_rail_2_rev",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Road 1 + Rail 2 (Rev)",
+      "workshopId": "3855052039",
+      "modPath": "bulk_road_1_rail_2_rev",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_road_2",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Road 2 (10m)",
+      "workshopId": "3855052039",
+      "modPath": "bulk_road_2",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_road_2_rail_1",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Road 2 + Rail 1",
+      "workshopId": "3855052039",
+      "modPath": "bulk_road_2_rail_1",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_road_2_rail_1_rev",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Road 2 + Rail 1 (Rev)",
+      "workshopId": "3855052039",
+      "modPath": "bulk_road_2_rail_1_rev",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    },
+    {
+      "id": "3855052039/bulk_road_2_wide",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_CEMENT": 1
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Dry-Bulk Overpass Road 2 (12m)",
+      "workshopId": "3855052039",
+      "modPath": "bulk_road_2_wide",
+      "footprint": {
+        "boxes": [
+          [
+            -1.86,
+            -14.26,
+            1.86,
+            14.28
+          ],
+          [
+            -2.46,
+            -21.27,
+            2.44,
+            21.3
+          ],
+          [
+            -4.84,
+            -23.87,
+            4.91,
+            23.87
+          ],
+          [
+            -5.16,
+            -24.32,
+            5.38,
+            24.34
+          ],
+          [
+            -2.9,
+            -21.52,
+            2.88,
+            21.54
+          ]
+        ],
+        "height": 20.25
+      }
+    }
+  ],
+  "vehicles": []
+}

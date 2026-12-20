@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3858799762",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-20T10:12:45.330Z",
+  "buildings": [
+    {
+      "id": "3858799762/rvs",
+      "nameId": 1600,
+      "types": [
+        "TYPE_ROADDEPO"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3858799762",
+      "modPath": "rvs",
+      "footprint": {
+        "boxes": [
+          [
+            -29.08,
+            7.63,
+            0.48,
+            22.13
+          ],
+          [
+            -30.9,
+            -49.81,
+            60.04,
+            22.13
+          ]
+        ],
+        "height": 11.45
+      }
+    },
+    {
+      "id": "3858799762/rvs-1",
+      "nameId": 1600,
+      "types": [
+        "TYPE_ROADDEPO"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3858799762",
+      "modPath": "rvs-1",
+      "footprint": {
+        "boxes": [
+          [
+            -20,
+            -49.73,
+            20.79,
+            -48.26
+          ],
+          [
+            -14.8,
+            7.63,
+            14.76,
+            22.13
+          ]
+        ],
+        "height": 11.45
+      }
+    },
+    {
+      "id": "3858799762/ts",
+      "nameId": 1608,
+      "types": [
+        "TYPE_ROADDEPO",
+        "SUBTYPE_TROLLEYBUS"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3858799762",
+      "modPath": "ts",
+      "footprint": {
+        "boxes": [
+          [
+            -20,
+            -49.73,
+            20.79,
+            -48.26
+          ],
+          [
+            -22.1,
+            -49.14,
+            22.93,
+            4.55
+          ],
+          [
+            -15.89,
+            -50.61,
+            16.68,
+            4.66
+          ],
+          [
+            -14.8,
+            7.63,
+            14.76,
+            22.13
+          ]
+        ],
+        "height": 11.7
+      }
+    }
+  ],
+  "vehicles": []
+}

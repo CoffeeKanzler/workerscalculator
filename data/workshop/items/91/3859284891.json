@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3859284891",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-20T10:12:45.375Z",
+  "buildings": [
+    {
+      "id": "3859284891/camp",
+      "nameId": null,
+      "types": [
+        "TYPE_SCHOOL"
+      ],
+      "workers": 12,
+      "professors": 12,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 10,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Artek camp",
+      "workshopId": "3859284891",
+      "modPath": "camp"
+    },
+    {
+      "id": "3859284891/culture",
+      "nameId": null,
+      "types": [
+        "TYPE_KINO"
+      ],
+      "workers": 11,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 9,
+      "qualityOfLiving": null,
+      "attractiveScore": 2.5,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Culture house",
+      "workshopId": "3859284891",
+      "modPath": "culture"
+    },
+    {
+      "id": "3859284891/hall",
+      "nameId": null,
+      "types": [
+        "TYPE_CITYHALL"
+      ],
+      "workers": 50,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 4,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "City hall",
+      "workshopId": "3859284891",
+      "modPath": "hall"
+    },
+    {
+      "id": "3859284891/hospital",
+      "nameId": null,
+      "types": [
+        "TYPE_HOSPITAL"
+      ],
+      "workers": 140,
+      "professors": 140,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 5,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Hospital",
+      "workshopId": "3859284891",
+      "modPath": "hospital"
+    },
+    {
+      "id": "3859284891/hotel",
+      "nameId": null,
+      "types": [
+        "TYPE_HOTEL"
+      ],
+      "workers": 4,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 4,
+      "qualityOfLiving": null,
+      "attractiveScore": 3,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Guest house",
+      "workshopId": "3859284891",
+      "modPath": "hotel"
+    },
+    {
+      "id": "3859284891/klub",
+      "nameId": null,
+      "types": [
+        "TYPE_KINO"
+      ],
+      "workers": 12,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 10,
+      "qualityOfLiving": null,
+      "attractiveScore": 3,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Culture house",
+      "workshopId": "3859284891",
+      "modPath": "klub"
+    },
+    {
+      "id": "3859284891/school",
+      "nameId": null,
+      "types": [
+        "TYPE_SCHOOL"
+      ],
+      "workers": 40,
+      "professors": 40,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 15,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "School",
+      "workshopId": "3859284891",
+      "modPath": "school"
+    },
+    {
+      "id": "3859284891/university",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_TECHNICAL"
+      ],
+      "workers": 120,
+      "professors": 120,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 4,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Polytechnic",
+      "workshopId": "3859284891",
+      "modPath": "university"
+    }
+  ],
+  "vehicles": []
+}
