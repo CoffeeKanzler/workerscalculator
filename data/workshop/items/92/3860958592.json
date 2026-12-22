@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3860958592",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-22T11:42:39.894Z",
+  "buildings": [
+    {
+      "id": "3860958592/rail13",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ°ÑÐ°Ð»Ð¾ Ð¾Ð¿Ð°ÑÐ½Ð¾Ð³Ð¾ Ð¼ÐµÑÑÐ°",
+      "workshopId": "3860958592",
+      "modPath": "rail13",
+      "footprint": {
+        "boxes": [
+          [
+            -0.28,
+            -0.07,
+            0.28,
+            0.11
+          ]
+        ],
+        "height": 2.83
+      }
+    },
+    {
+      "id": "3860958592/rail14",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¾Ð½ÐµÑ Ð¾Ð¿Ð°ÑÐ½Ð¾Ð³Ð¾ Ð¼ÐµÑÑÐ°",
+      "workshopId": "3860958592",
+      "modPath": "rail14",
+      "footprint": {
+        "boxes": [
+          [
+            -0.28,
+            -0.07,
+            0.28,
+            0.11
+          ]
+        ],
+        "height": 2.83
+      }
+    },
+    {
+      "id": "3860958592/rail15",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸Ð»Ð¾Ð¼ÐµÑÑ 125",
+      "workshopId": "3860958592",
+      "modPath": "rail15",
+      "footprint": {
+        "boxes": [
+          [
+            -0.45,
+            -0.32,
+            0.2,
+            0.32
+          ]
+        ],
+        "height": 2.77
+      }
+    },
+    {
+      "id": "3860958592/rail16",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸Ð»Ð¾Ð¼ÐµÑÑ 126",
+      "workshopId": "3860958592",
+      "modPath": "rail16",
+      "footprint": {
+        "boxes": [
+          [
+            -0.45,
+            -0.32,
+            0.2,
+            0.32
+          ]
+        ],
+        "height": 2.77
+      }
+    },
+    {
+      "id": "3860958592/rail17",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸ÐºÐµÑ 1",
+      "workshopId": "3860958592",
+      "modPath": "rail17",
+      "footprint": {
+        "boxes": [
+          [
+            -0.29,
+            -0.29,
+            0.29,
+            0.29
+          ]
+        ],
+        "height": 0.76
+      }
+    },
+    {
+      "id": "3860958592/rail18",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸ÐºÐµÑ 2",
+      "workshopId": "3860958592",
+      "modPath": "rail18",
+      "footprint": {
+        "boxes": [
+          [
+            -0.29,
+            -0.29,
+            0.29,
+            0.29
+          ]
+        ],
+        "height": 0.76
+      }
+    },
+    {
+      "id": "3860958592/rail19",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸ÐºÐµÑ 3",
+      "workshopId": "3860958592",
+      "modPath": "rail19",
+      "footprint": {
+        "boxes": [
+          [
+            -0.29,
+            -0.29,
+            0.29,
+            0.29
+          ]
+        ],
+        "height": 0.76
+      }
+    },
+    {
+      "id": "3860958592/rail20",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸ÐºÐµÑ 4",
+      "workshopId": "3860958592",
+      "modPath": "rail20",
+      "footprint": {
+        "boxes": [
+          [
+            -0.29,
+            -0.29,
+            0.29,
+            0.29
+          ]
+        ],
+        "height": 0.76
+      }
+    },
+    {
+      "id": "3860958592/rail21",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸ÐºÐµÑ 5",
+      "workshopId": "3860958592",
+      "modPath": "rail21",
+      "footprint": {
+        "boxes": [
+          [
+            -0.29,
+            -0.29,
+            0.29,
+            0.29
+          ]
+        ],
+        "height": 0.76
+      }
+    },
+    {
+      "id": "3860958592/rail22",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸ÐºÐµÑ 6",
+      "workshopId": "3860958592",
+      "modPath": "rail22",
+      "footprint": {
+        "boxes": [
+          [
+            -0.29,
+            -0.29,
+            0.29,
+            0.29
+          ]
+        ],
+        "height": 0.76
+      }
+    },
+    {
+      "id": "3860958592/rail23",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸ÐºÐµÑ 7",
+      "workshopId": "3860958592",
+      "modPath": "rail23",
+      "footprint": {
+        "boxes": [
+          [
+            -0.29,
+            -0.29,
+            0.29,
+            0.29
+          ]
+        ],
+        "height": 0.76
+      }
+    },
+    {
+      "id": "3860958592/rail24",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸ÐºÐµÑ 8",
+      "workshopId": "3860958592",
+      "modPath": "rail24",
+      "footprint": {
+        "boxes": [
+          [
+            -0.29,
+            -0.29,
+            0.29,
+            0.29
+          ]
+        ],
+        "height": 0.76
+      }
+    },
+    {
+      "id": "3860958592/rail25",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸ÐºÐµÑ 9",
+      "workshopId": "3860958592",
+      "modPath": "rail25",
+      "footprint": {
+        "boxes": [
+          [
+            -0.29,
+            -0.29,
+            0.29,
+            0.29
+          ]
+        ],
+        "height": 0.76
+      }
+    },
+    {
+      "id": "3860958592/rail26",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | Ð¡Ð¸Ð³Ð½Ð°Ð» Ð¾ÑÑÐ°Ð½Ð¾Ð²ÐºÐ¸",
+      "workshopId": "3860958592",
+      "modPath": "rail26",
+      "footprint": {
+        "boxes": [
+          [
+            -0.3,
+            -0.07,
+            0.3,
+            0.12
+          ]
+        ],
+        "height": 1.79
+      }
+    },
+    {
+      "id": "3860958592/rail27",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸ÑÐº ÑÐ¼ÐµÐ½ÑÑÐµÐ½Ð¸Ñ ÑÐºÐ¾ÑÐ¾ÑÑÐ¸",
+      "workshopId": "3860958592",
+      "modPath": "rail27",
+      "footprint": {
+        "boxes": [
+          [
+            -0.28,
+            -0.07,
+            0.28,
+            0.11
+          ]
+        ],
+        "height": 2.83
+      }
+    },
+    {
+      "id": "3860958592/rail28",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | Ð©Ð¸Ñ ÑÐ¼ÐµÐ½ÑÑÐµÐ½Ð¸Ñ ÑÐºÐ¾ÑÐ¾ÑÑÐ¸",
+      "workshopId": "3860958592",
+      "modPath": "rail28",
+      "footprint": {
+        "boxes": [
+          [
+            -0.28,
+            -0.07,
+            0.28,
+            0.12
+          ]
+        ],
+        "height": 2.83
+      }
+    },
+    {
+      "id": "3860958592/rail29",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸Ð»Ð¾Ð¼ÐµÑÑ 334",
+      "workshopId": "3860958592",
+      "modPath": "rail29",
+      "footprint": {
+        "boxes": [
+          [
+            -0.45,
+            -0.32,
+            0.2,
+            0.32
+          ]
+        ],
+        "height": 2.77
+      }
+    },
+    {
+      "id": "3860958592/rail30",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸Ð»Ð¾Ð¼ÐµÑÑ 560",
+      "workshopId": "3860958592",
+      "modPath": "rail30",
+      "footprint": {
+        "boxes": [
+          [
+            -0.64,
+            -0.08,
+            0.08,
+            0.1
+          ]
+        ],
+        "height": 2.77
+      }
+    },
+    {
+      "id": "3860958592/rail31",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¸Ð»Ð¾Ð¼ÐµÑÑ 638 / 639",
+      "workshopId": "3860958592",
+      "modPath": "rail31",
+      "footprint": {
+        "boxes": [
+          [
+            -0.45,
+            -0.32,
+            0.2,
+            0.32
+          ]
+        ],
+        "height": 2.77
+      }
+    }
+  ],
+  "vehicles": []
+}
