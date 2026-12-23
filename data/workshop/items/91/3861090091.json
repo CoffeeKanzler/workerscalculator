@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861090091",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-23T11:33:56.971Z",
+  "buildings": [
+    {
+      "id": "3861090091/scieki1",
+      "nameId": 7513,
+      "types": [
+        "TYPE_SEWAGE_DISCHARGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3861090091",
+      "modPath": "scieki1",
+      "footprint": {
+        "boxes": [
+          [
+            0,
+            -2,
+            10.5,
+            2
+          ],
+          [
+            6.5,
+            -1.5,
+            10.5,
+            1.5
+          ]
+        ],
+        "height": 5.5
+      }
+    },
+    {
+      "id": "3861090091/scieki2",
+      "nameId": 7513,
+      "types": [
+        "TYPE_SEWAGE_DISCHARGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3861090091",
+      "modPath": "scieki2",
+      "footprint": {
+        "boxes": [
+          [
+            0,
+            -9,
+            10.5,
+            12
+          ],
+          [
+            5.38,
+            7.95,
+            6,
+            8.25
+          ]
+        ],
+        "height": 12.14
+      }
+    }
+  ],
+  "vehicles": []
+}

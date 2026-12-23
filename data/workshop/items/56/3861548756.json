@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861548756",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-23T11:33:57.133Z",
+  "buildings": [
+    {
+      "id": "3861548756/central_station",
+      "nameId": null,
+      "types": [
+        "TYPE_PASSANGER_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 3000,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 3000
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Central station, 8 tracks",
+      "workshopId": "3861548756",
+      "modPath": "central_station"
+    }
+  ],
+  "vehicles": []
+}
