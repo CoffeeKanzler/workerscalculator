@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861958894",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-24T11:36:29.679Z",
+  "buildings": [
+    {
+      "id": "3861958894/Marx",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Karl Marx - Chemnitz",
+      "workshopId": "3861958894",
+      "modPath": "Marx",
+      "footprint": {
+        "boxes": [
+          [
+            -4.51,
+            -4.27,
+            4.51,
+            4.27
+          ]
+        ],
+        "height": 11.78
+      }
+    }
+  ],
+  "vehicles": []
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861765119",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-24T11:36:29.660Z",
+  "buildings": [
+    {
+      "id": "3861765119/DeKuip",
+      "nameId": null,
+      "types": [
+        "TYPE_SPORT"
+      ],
+      "workers": 60,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 33,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 25000,
+        "concrete": 12000,
+        "gravel": 6000,
+        "asphalt": 1500,
+        "steel": 1100,
+        "mcomponents": 95
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "De Kuip",
+      "workshopId": "3861765119",
+      "modPath": "DeKuip",
+      "footprint": {
+        "boxes": [
+          [
+            -108,
+            -92,
+            108,
+            112
+          ],
+          [
+            -108,
+            -92,
+            108,
+            112
+          ],
+          [
+            -108,
+            -92,
+            108,
+            92
+          ],
+          [
+            -108,
+            -92,
+            108,
+            92
+          ]
+        ],
+        "height": 59.5
+      }
+    }
+  ],
+  "vehicles": []
+}

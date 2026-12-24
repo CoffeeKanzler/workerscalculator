@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861725523",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-24T11:36:29.657Z",
+  "buildings": [
+    {
+      "id": "3861725523/1",
+      "nameId": null,
+      "types": [
+        "CIVIL_BUILDING",
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1990s P46M 45degree 9-story",
+      "workshopId": "3861725523",
+      "modPath": "1",
+      "footprint": {
+        "boxes": [
+          [
+            -7.02,
+            -2.9,
+            1.29,
+            2.98
+          ]
+        ],
+        "height": 26.75
+      }
+    },
+    {
+      "id": "3861725523/2",
+      "nameId": null,
+      "types": [
+        "CIVIL_BUILDING",
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1990s P46M 45degree 14-story",
+      "workshopId": "3861725523",
+      "modPath": "2",
+      "footprint": {
+        "boxes": [
+          [
+            -7.02,
+            -2.9,
+            1.29,
+            2.98
+          ]
+        ],
+        "height": 40.72
+      }
+    }
+  ],
+  "vehicles": []
+}

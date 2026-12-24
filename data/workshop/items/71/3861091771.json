@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861091771",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-24T11:36:29.592Z",
+  "buildings": [
+    {
+      "id": "3861091771/cp4w",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Large Train Distribution Office - Night Shift",
+      "workshopId": "3861091771",
+      "modPath": "cp4w",
+      "footprint": {
+        "boxes": [
+          [
+            -106.85,
+            -46.7,
+            106.85,
+            46.85
+          ],
+          [
+            -54.58,
+            -14.73,
+            -47.65,
+            44.72
+          ],
+          [
+            91.65,
+            -14.73,
+            104.26,
+            44.72
+          ],
+          [
+            -58.78,
+            -46.92,
+            -19.3,
+            -25.47
+          ],
+          [
+            -28.05,
+            -46.35,
+            -21.35,
+            -40.65
+          ],
+          [
+            -26.87,
+            -37.78,
+            -17.02,
+            -20.02
+          ],
+          [
+            -52,
+            -16.58,
+            96,
+            -15.82
+          ],
+          [
+            -12.1,
+            -17.56,
+            2.1,
+            2.91
+          ],
+          [
+            -52,
+            1.83,
+            96,
+            2.58
+          ],
+          [
+            -52,
+            27.42,
+            96,
+            28.17
+          ],
+          [
+            37.9,
+            27.08,
+            52.1,
+            47.56
+          ],
+          [
+            -52,
+            45.83,
+            96,
+            46.58
+          ],
+          [
+            -106.79,
+            -10.57,
+            -62.65,
+            40.57
+          ],
+          [
+            -106.9,
+            -10.61,
+            -62.62,
+            41.85
+          ],
+          [
+            -106.98,
+            -10.33,
+            -62.17,
+            40.33
+          ],
+          [
+            -62.92,
+            -7.39,
+            -61.57,
+            37.56
+          ],
+          [
+            -96.11,
+            -28.7,
+            -59.48,
+            -10.39
+          ]
+        ],
+        "height": 23.33
+      }
+    }
+  ],
+  "vehicles": []
+}

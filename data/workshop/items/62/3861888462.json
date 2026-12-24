@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861888462",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-24T11:36:29.674Z",
+  "buildings": [
+    {
+      "id": "3861888462/technopol",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 500,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.95,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 500
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Technopol Bratislava",
+      "workshopId": "3861888462",
+      "modPath": "technopol",
+      "footprint": {
+        "boxes": [
+          [
+            -48,
+            -40,
+            48,
+            28
+          ],
+          [
+            -44.18,
+            -16.18,
+            44.18,
+            21.18
+          ],
+          [
+            -13.5,
+            -23.8,
+            13.5,
+            -15.2
+          ],
+          [
+            -36.5,
+            0,
+            -2.5,
+            16
+          ],
+          [
+            -36.65,
+            0,
+            -2.35,
+            16
+          ],
+          [
+            -36.65,
+            -0.15,
+            -2.35,
+            16.15
+          ],
+          [
+            2.5,
+            0,
+            36.5,
+            16
+          ],
+          [
+            2.35,
+            0,
+            36.65,
+            16
+          ],
+          [
+            2.35,
+            -0.15,
+            36.65,
+            16.15
+          ],
+          [
+            -2.6,
+            2.94,
+            2.6,
+            13
+          ],
+          [
+            -47.53,
+            -37.42,
+            47.44,
+            26.67
+          ]
+        ],
+        "height": 95.95
+      }
+    }
+  ],
+  "vehicles": []
+}

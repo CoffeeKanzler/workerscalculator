@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861818414",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-24T11:36:29.671Z",
+  "buildings": [
+    {
+      "id": "3861818414/dc_tower_1",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 600,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.95,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 600
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "DC Tower 1",
+      "workshopId": "3861818414",
+      "modPath": "dc_tower_1",
+      "footprint": {
+        "boxes": [
+          [
+            -46,
+            -32,
+            46,
+            30
+          ],
+          [
+            -29.5,
+            -20,
+            29.5,
+            13
+          ],
+          [
+            -29.74,
+            -15.54,
+            29.74,
+            13.24
+          ],
+          [
+            -29.74,
+            -15.81,
+            29.74,
+            13.24
+          ],
+          [
+            -29.74,
+            -15.86,
+            29.74,
+            13.24
+          ],
+          [
+            -29.74,
+            -15.78,
+            29.74,
+            13.24
+          ],
+          [
+            -29.74,
+            -15.73,
+            29.74,
+            13.24
+          ],
+          [
+            -29.5,
+            -15.3,
+            29.5,
+            13
+          ],
+          [
+            29.6,
+            -23.3,
+            45,
+            27
+          ],
+          [
+            -42.86,
+            -30.72,
+            29.59,
+            13.22
+          ]
+        ],
+        "height": 250.2
+      }
+    }
+  ],
+  "vehicles": []
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861738591",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-24T11:36:29.659Z",
+  "buildings": [
+    {
+      "id": "3861738591/eurovea_tower",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 500,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.95,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 500
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Eurovea Tower",
+      "workshopId": "3861738591",
+      "modPath": "eurovea_tower",
+      "footprint": {
+        "boxes": [
+          [
+            -28,
+            -30,
+            28,
+            29
+          ],
+          [
+            -21.74,
+            -20.6,
+            21.18,
+            20.48
+          ],
+          [
+            -21.09,
+            -21.23,
+            21.02,
+            20.56
+          ],
+          [
+            -21.42,
+            -21.5,
+            21.37,
+            20.91
+          ],
+          [
+            -21.49,
+            -21.57,
+            21.45,
+            21
+          ],
+          [
+            -21.5,
+            -21.57,
+            21.46,
+            21.01
+          ],
+          [
+            -21.23,
+            -21.32,
+            21.17,
+            20.71
+          ],
+          [
+            -20.41,
+            -20.55,
+            20.3,
+            19.81
+          ],
+          [
+            -18.79,
+            -19.06,
+            18.63,
+            18.09
+          ]
+        ],
+        "height": 168.5
+      }
+    }
+  ],
+  "vehicles": []
+}

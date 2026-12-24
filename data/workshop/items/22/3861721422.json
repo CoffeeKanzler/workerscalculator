@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861721422",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-24T11:36:29.656Z",
+  "buildings": [
+    {
+      "id": "3861721422/euromast",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 80,
+      "qualityOfLiving": null,
+      "attractiveScore": 3.5,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Euromast",
+      "workshopId": "3861721422",
+      "modPath": "euromast",
+      "footprint": {
+        "boxes": [
+          [
+            -12,
+            -12,
+            12,
+            12
+          ],
+          [
+            -4.8,
+            -4.8,
+            4.8,
+            4.8
+          ],
+          [
+            -9.45,
+            0.4,
+            9.45,
+            11.6
+          ],
+          [
+            -14.91,
+            -10.32,
+            14.91,
+            18.8
+          ],
+          [
+            -3.8,
+            -3.8,
+            3.8,
+            3.8
+          ],
+          [
+            -14.71,
+            -10.16,
+            14.71,
+            18.58
+          ],
+          [
+            -15.09,
+            -10.5,
+            15.09,
+            18.98
+          ],
+          [
+            -10.77,
+            -6.86,
+            13.12,
+            14.69
+          ],
+          [
+            -4.83,
+            -4.86,
+            4.83,
+            4.83
+          ],
+          [
+            -9.67,
+            1.05,
+            9.67,
+            11.49
+          ],
+          [
+            -13.4,
+            -13.4,
+            13.4,
+            13.4
+          ]
+        ],
+        "height": 184.6
+      }
+    }
+  ],
+  "vehicles": []
+}

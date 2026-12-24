@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861877675",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-24T11:36:29.673Z",
+  "buildings": [
+    {
+      "id": "3861877675/chelyabinsk_city",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 350,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.95,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 350
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Chelyabinsk City",
+      "workshopId": "3861877675",
+      "modPath": "chelyabinsk_city",
+      "footprint": {
+        "boxes": [
+          [
+            -31,
+            -34,
+            31,
+            27
+          ],
+          [
+            -27.9,
+            -23.4,
+            27.9,
+            23.4
+          ],
+          [
+            -10.25,
+            -27.4,
+            10.25,
+            -20.8
+          ],
+          [
+            -21.22,
+            -18.19,
+            21.22,
+            18.19
+          ],
+          [
+            -21.55,
+            -18.55,
+            21.55,
+            18.55
+          ],
+          [
+            -14.6,
+            -13.7,
+            14.9,
+            9.5
+          ],
+          [
+            -23,
+            -3.6,
+            -20.9,
+            3.6
+          ],
+          [
+            -5.17,
+            -5.17,
+            6.9,
+            5.17
+          ],
+          [
+            -30.05,
+            -30.8,
+            30.05,
+            26.22
+          ]
+        ],
+        "height": 111
+      }
+    }
+  ],
+  "vehicles": []
+}
