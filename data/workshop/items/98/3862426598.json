@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3862426598",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-25T11:36:37.370Z",
+  "buildings": [
+    {
+      "id": "3862426598/depot",
+      "nameId": null,
+      "types": [
+        "TYPE_RAILDEPO"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | ÐÐ¾ÐºÐ¾Ð¼Ð¾ÑÐ¸Ð²Ð½Ð¾Ðµ Ð´ÐµÐ¿Ð¾",
+      "workshopId": "3862426598",
+      "modPath": "depot",
+      "footprint": {
+        "boxes": [
+          [
+            -56.82,
+            -37.79,
+            46.56,
+            29.43
+          ]
+        ],
+        "height": 27.07
+      }
+    }
+  ],
+  "vehicles": []
+}

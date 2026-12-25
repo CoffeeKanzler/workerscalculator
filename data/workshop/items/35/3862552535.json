@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3862552535",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-25T11:36:37.394Z",
+  "buildings": [
+    {
+      "id": "3862552535/het_witte_huis",
+      "nameId": null,
+      "types": [
+        "TYPE_HOTEL"
+      ],
+      "workers": 25,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 150,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": 4,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 150
+      },
+      "constructionResources": {
+        "workers": 2500,
+        "concrete": 300,
+        "gravel": 200,
+        "bricks": 900,
+        "steel": 55,
+        "boards": 80
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Het Witte Huis",
+      "workshopId": "3862552535",
+      "modPath": "het_witte_huis"
+    }
+  ],
+  "vehicles": []
+}

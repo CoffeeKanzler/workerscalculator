@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3862430263",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-25T11:36:37.372Z",
+  "buildings": [
+    {
+      "id": "3862430263/yard",
+      "nameId": null,
+      "types": [
+        "TYPE_DISTRIBUTION_OFFICE_RAIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 480
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð ÐÐ | Ð¡Ð¾ÑÑÐ¸ÑÐ¾Ð²Ð¾ÑÐ½Ð°Ñ ÑÑÐ°Ð½ÑÐ¸Ñ",
+      "workshopId": "3862430263",
+      "modPath": "yard",
+      "footprint": {
+        "boxes": [
+          [
+            -219.43,
+            -43.41,
+            108.43,
+            37.41
+          ],
+          [
+            -227.45,
+            -41.6,
+            220,
+            40.84
+          ],
+          [
+            -72,
+            -40.23,
+            105.63,
+            36.23
+          ],
+          [
+            -231.08,
+            -45.08,
+            231,
+            49.08
+          ]
+        ],
+        "height": 19.22
+      }
+    }
+  ],
+  "vehicles": []
+}

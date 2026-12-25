@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3862798280",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-25T11:36:37.409Z",
+  "buildings": [
+    {
+      "id": "3862798280/stadhuis",
+      "nameId": null,
+      "types": [
+        "TYPE_CITYHALL"
+      ],
+      "workers": 25,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 5800,
+        "concrete": 820,
+        "gravel": 400,
+        "asphalt": 120,
+        "steel": 210,
+        "bricks": 450,
+        "boards": 100
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Stadhuis Rotterdam",
+      "workshopId": "3862798280",
+      "modPath": "stadhuis",
+      "footprint": {
+        "boxes": [
+          [
+            -43.55,
+            -56.5,
+            33.4,
+            54.92
+          ],
+          [
+            -43.55,
+            -55.3,
+            43.55,
+            55.05
+          ],
+          [
+            -42.55,
+            -41.9,
+            42.55,
+            52.92
+          ],
+          [
+            -44.5,
+            -60.5,
+            43.35,
+            53.05
+          ],
+          [
+            -43.75,
+            -55.3,
+            43.75,
+            55.25
+          ],
+          [
+            -44,
+            -60,
+            40.7,
+            44.65
+          ]
+        ],
+        "height": 76.4
+      }
+    }
+  ],
+  "vehicles": []
+}

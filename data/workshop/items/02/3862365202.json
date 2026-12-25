@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3862365202",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-25T11:36:37.363Z",
+  "buildings": [
+    {
+      "id": "3862365202/montevideo",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 750,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.9,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 750
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Montevideo (Rotterdam)",
+      "workshopId": "3862365202",
+      "modPath": "montevideo",
+      "footprint": {
+        "boxes": [
+          [
+            -54,
+            -19,
+            54,
+            19.5
+          ],
+          [
+            -26.2,
+            -13,
+            54.7,
+            7
+          ]
+        ],
+        "height": 152.11
+      }
+    }
+  ],
+  "vehicles": []
+}
