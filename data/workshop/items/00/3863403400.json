@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863403400",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-26T11:02:57.277Z",
+  "buildings": [
+    {
+      "id": "3863403400/academy",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_SOVIET"
+      ],
+      "workers": 70,
+      "professors": 70,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 5,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð£Ð¦ÐÐ Ð ÐÐ | ÐÐ°ÑÑÐ¸Ð¹Ð½Ð°Ñ Ð°ÐºÐ°Ð´ÐµÐ¼Ð¸Ñ",
+      "workshopId": "3863403400",
+      "modPath": "academy",
+      "footprint": {
+        "boxes": [
+          [
+            -30.44,
+            -9.96,
+            30.44,
+            14.11
+          ]
+        ],
+        "height": 24.48
+      }
+    },
+    {
+      "id": "3863403400/technical",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_TECHNICAL"
+      ],
+      "workers": 70,
+      "professors": 70,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 5,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ð£Ð¦ÐÐ Ð ÐÐ | Ð¢ÐµÑÐ½Ð¸ÑÐµÑÐºÐ¸Ð¹ ÑÐ½Ð¸Ð²ÐµÑÑÐ¸ÑÐµÑ",
+      "workshopId": "3863403400",
+      "modPath": "technical",
+      "footprint": {
+        "boxes": [
+          [
+            -30.44,
+            -9.96,
+            30.44,
+            14.11
+          ]
+        ],
+        "height": 24.48
+      }
+    }
+  ],
+  "vehicles": []
+}

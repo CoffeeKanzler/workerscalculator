@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863122360",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-26T11:02:57.248Z",
+  "buildings": [
+    {
+      "id": "3863122360/derotterdam",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 750,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.9,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 750
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "De Rotterdam",
+      "workshopId": "3863122360",
+      "modPath": "derotterdam",
+      "footprint": {
+        "boxes": [
+          [
+            -55.8,
+            -21,
+            55.7,
+            21
+          ],
+          [
+            -56.1,
+            -24.5,
+            56.1,
+            21.4
+          ]
+        ],
+        "height": 152
+      }
+    }
+  ],
+  "vehicles": []
+}

@@ -1,0 +1,1203 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863052667",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-26T11:02:57.208Z",
+  "buildings": [
+    {
+      "id": "3863052667/christmas_tree",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "NY Decor - City Christmas Tree",
+      "workshopId": "3863052667",
+      "modPath": "christmas_tree",
+      "footprint": {
+        "boxes": [
+          [
+            -0.42,
+            -0.41,
+            0.42,
+            0.41
+          ],
+          [
+            -1.78,
+            -1.78,
+            1.78,
+            1.78
+          ],
+          [
+            -4.01,
+            -4.1,
+            4.04,
+            4.09
+          ],
+          [
+            -3.15,
+            -3.25,
+            3.2,
+            3.19
+          ],
+          [
+            -1.86,
+            -1.7,
+            1.75,
+            1.73
+          ],
+          [
+            -3.61,
+            -3.63,
+            3.56,
+            3.5
+          ],
+          [
+            -1.57,
+            -1.67,
+            1.57,
+            1.56
+          ],
+          [
+            -3.46,
+            -3.34,
+            3.64,
+            3.56
+          ],
+          [
+            -3.53,
+            -3.62,
+            3.7,
+            3.59
+          ],
+          [
+            -2.96,
+            -3.61,
+            2.82,
+            2.98
+          ],
+          [
+            -0.71,
+            -0.2,
+            0.71,
+            0.2
+          ],
+          [
+            -3.24,
+            -3.28,
+            3.27,
+            3.3
+          ],
+          [
+            -4.2,
+            -4.19,
+            4.2,
+            4.19
+          ],
+          [
+            -3.69,
+            -4,
+            3.35,
+            4.04
+          ]
+        ],
+        "height": 14.28
+      }
+    },
+    {
+      "id": "3863052667/deer_grazing",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "NY Decor - Grazing Light Reindeer",
+      "workshopId": "3863052667",
+      "modPath": "deer_grazing",
+      "footprint": {
+        "boxes": [
+          [
+            -1.32,
+            -0.48,
+            1.83,
+            0.48
+          ],
+          [
+            -1.31,
+            -0.49,
+            1.84,
+            0.49
+          ],
+          [
+            -1.33,
+            -0.52,
+            1.86,
+            0.52
+          ],
+          [
+            0.91,
+            -0.72,
+            2.07,
+            0.7
+          ],
+          [
+            1.59,
+            -0.2,
+            1.82,
+            0.2
+          ],
+          [
+            0.87,
+            -0.37,
+            1.4,
+            0.3
+          ],
+          [
+            -1.31,
+            -0.85,
+            2.13,
+            0.9
+          ]
+        ],
+        "height": 2.58
+      }
+    },
+    {
+      "id": "3863052667/deer_standing",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "NY Decor - Light Reindeer",
+      "workshopId": "3863052667",
+      "modPath": "deer_standing",
+      "footprint": {
+        "boxes": [
+          [
+            -1.32,
+            -0.48,
+            1.66,
+            0.48
+          ],
+          [
+            -1.16,
+            -0.49,
+            1.67,
+            0.49
+          ],
+          [
+            -1.18,
+            -0.52,
+            1.7,
+            0.52
+          ],
+          [
+            0.36,
+            -0.72,
+            1.55,
+            0.7
+          ],
+          [
+            1.26,
+            -0.2,
+            1.7,
+            0.2
+          ],
+          [
+            0.66,
+            -0.37,
+            1.38,
+            0.3
+          ],
+          [
+            -1.32,
+            -0.83,
+            1.92,
+            0.82
+          ]
+        ],
+        "height": 4.6
+      }
+    },
+    {
+      "id": "3863052667/flower_clock",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "City Decor - Flower Clock",
+      "workshopId": "3863052667",
+      "modPath": "flower_clock",
+      "footprint": {
+        "boxes": [
+          [
+            -3.3,
+            -3.16,
+            3.3,
+            3.16
+          ],
+          [
+            -3.38,
+            -1.26,
+            3.4,
+            3.25
+          ],
+          [
+            -3,
+            -2.87,
+            3,
+            2.87
+          ],
+          [
+            -2.95,
+            -2.85,
+            2.98,
+            2.83
+          ],
+          [
+            -2.29,
+            -2.21,
+            2.29,
+            2.17
+          ],
+          [
+            -1.25,
+            -0.4,
+            1.92,
+            0.96
+          ],
+          [
+            -3.13,
+            -3.06,
+            3.13,
+            2.94
+          ],
+          [
+            -3.95,
+            -3.95,
+            3.95,
+            3.95
+          ],
+          [
+            -4.32,
+            -2.62,
+            4.32,
+            5.09
+          ]
+        ],
+        "height": 2.36
+      }
+    },
+    {
+      "id": "3863052667/fountain",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "City Decor - Illuminated Fountain",
+      "workshopId": "3863052667",
+      "modPath": "fountain",
+      "footprint": {
+        "boxes": [
+          [
+            -5.45,
+            -5.45,
+            5.45,
+            5.45
+          ],
+          [
+            -3.9,
+            -3.9,
+            3.9,
+            3.9
+          ],
+          [
+            -3.36,
+            -3.36,
+            3.36,
+            3.36
+          ],
+          [
+            -1.68,
+            -1.68,
+            1.68,
+            1.68
+          ],
+          [
+            -1.56,
+            -1.56,
+            1.56,
+            1.56
+          ],
+          [
+            -1.25,
+            -1.25,
+            1.25,
+            1.25
+          ],
+          [
+            -2.19,
+            -2.15,
+            2.21,
+            2.2
+          ],
+          [
+            -3.26,
+            -3.26,
+            3.26,
+            3.26
+          ],
+          [
+            -0.59,
+            -0.49,
+            0.57,
+            0.53
+          ],
+          [
+            -4.11,
+            -4.11,
+            4.11,
+            4.11
+          ],
+          [
+            -4.7,
+            -4.7,
+            4.7,
+            4.7
+          ],
+          [
+            -5.02,
+            -5.02,
+            5.02,
+            5.02
+          ]
+        ],
+        "height": 5.6
+      }
+    },
+    {
+      "id": "3863052667/gift_pile",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "NY Decor - Pile of Presents",
+      "workshopId": "3863052667",
+      "modPath": "gift_pile",
+      "footprint": {
+        "boxes": [
+          [
+            -2.35,
+            -2.21,
+            2.48,
+            2.16
+          ],
+          [
+            -1.34,
+            -0.64,
+            0.34,
+            1.04
+          ],
+          [
+            0.36,
+            -0.29,
+            1.54,
+            0.89
+          ],
+          [
+            -1.78,
+            -1.36,
+            2.01,
+            -0.19
+          ],
+          [
+            -2.22,
+            0.13,
+            0.75,
+            1.77
+          ],
+          [
+            -0.88,
+            -1.73,
+            -0.03,
+            -0.81
+          ],
+          [
+            -1.12,
+            -1.34,
+            2.18,
+            1.7
+          ],
+          [
+            -1.76,
+            -0.77,
+            1.99,
+            1.47
+          ],
+          [
+            -2.22,
+            -1.79,
+            2.22,
+            1.79
+          ]
+        ],
+        "height": 2.44
+      }
+    },
+    {
+      "id": "3863052667/gift_stack_small",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "NY Decor - Small Present Stack",
+      "workshopId": "3863052667",
+      "modPath": "gift_stack_small",
+      "footprint": {
+        "boxes": [
+          [
+            -1.25,
+            -1.21,
+            1.19,
+            1.14
+          ],
+          [
+            -0.78,
+            -0.83,
+            0.93,
+            0.58
+          ],
+          [
+            -0.63,
+            -0.76,
+            0.52,
+            0.98
+          ],
+          [
+            -1.07,
+            -0.74,
+            0.82,
+            0.56
+          ],
+          [
+            -1.14,
+            -0.97,
+            1.14,
+            0.97
+          ]
+        ],
+        "height": 1.2
+      }
+    },
+    {
+      "id": "3863052667/love_city_sign",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "City Decor - I Love City Sign",
+      "workshopId": "3863052667",
+      "modPath": "love_city_sign",
+      "footprint": {
+        "boxes": [
+          [
+            -5.17,
+            -0.26,
+            -4.57,
+            0.26
+          ],
+          [
+            -4.18,
+            -0.28,
+            -1.97,
+            0.28
+          ],
+          [
+            -1.58,
+            -0.26,
+            0.34,
+            0.26
+          ],
+          [
+            0.48,
+            -0.26,
+            1.07,
+            0.26
+          ],
+          [
+            1.23,
+            -0.26,
+            2.97,
+            0.26
+          ],
+          [
+            3.12,
+            -0.26,
+            5.17,
+            0.26
+          ],
+          [
+            -5.5,
+            -0.48,
+            5.5,
+            0.48
+          ],
+          [
+            -5.55,
+            -1.55,
+            5.55,
+            -0.45
+          ],
+          [
+            -5.41,
+            -1.47,
+            5.43,
+            -0.51
+          ],
+          [
+            -6.59,
+            -1.54,
+            6.6,
+            1.23
+          ],
+          [
+            -5.05,
+            -1.83,
+            4.37,
+            -1.62
+          ]
+        ],
+        "height": 2.33
+      }
+    },
+    {
+      "id": "3863052667/new_year_arch",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "NY Decor - Happy New Year Arch",
+      "workshopId": "3863052667",
+      "modPath": "new_year_arch",
+      "footprint": {
+        "boxes": [
+          [
+            -3.35,
+            -0.37,
+            3.35,
+            0.37
+          ],
+          [
+            -2.88,
+            -0.41,
+            2.88,
+            0.41
+          ],
+          [
+            -3.74,
+            -0.39,
+            3.75,
+            0.39
+          ],
+          [
+            -3.5,
+            -0.52,
+            3.5,
+            0.52
+          ],
+          [
+            -3.7,
+            -0.39,
+            3.69,
+            0.39
+          ],
+          [
+            -2.37,
+            -0.04,
+            2.4,
+            0.04
+          ],
+          [
+            -3.6,
+            -0.13,
+            3.6,
+            0.13
+          ],
+          [
+            -4.01,
+            -0.08,
+            4.01,
+            0.08
+          ],
+          [
+            -3.59,
+            -0.64,
+            3.59,
+            0.64
+          ],
+          [
+            -4.24,
+            -1.06,
+            4.09,
+            1.15
+          ],
+          [
+            -3.96,
+            -0.61,
+            3.96,
+            0.22
+          ]
+        ],
+        "height": 8.21
+      }
+    },
+    {
+      "id": "3863052667/photo_ring",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "City Decor - Swing Ring Photo Spot",
+      "workshopId": "3863052667",
+      "modPath": "photo_ring",
+      "footprint": {
+        "boxes": [
+          [
+            -2.65,
+            -2.65,
+            2.65,
+            2.65
+          ],
+          [
+            -2.37,
+            -0.17,
+            2.37,
+            0.17
+          ],
+          [
+            -2.39,
+            -0.21,
+            2.39,
+            0.21
+          ],
+          [
+            -1.33,
+            -0.34,
+            1.33,
+            0.34
+          ],
+          [
+            -0.86,
+            -0.3,
+            0.86,
+            0.37
+          ],
+          [
+            -2.7,
+            -0.51,
+            2.44,
+            0.52
+          ],
+          [
+            -2.52,
+            -1.19,
+            2.52,
+            1.21
+          ]
+        ],
+        "height": 5.04
+      }
+    },
+    {
+      "id": "3863052667/rotunda",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "City Decor - Rotunda Gazebo",
+      "workshopId": "3863052667",
+      "modPath": "rotunda",
+      "footprint": {
+        "boxes": [
+          [
+            -3.5,
+            -3.5,
+            3.5,
+            3.5
+          ],
+          [
+            -2.56,
+            -2.56,
+            2.56,
+            2.56
+          ],
+          [
+            -3,
+            -3,
+            3,
+            3
+          ],
+          [
+            -2.62,
+            -2.62,
+            2.62,
+            2.62
+          ],
+          [
+            -2.37,
+            -2.2,
+            2.37,
+            2.2
+          ],
+          [
+            -2.96,
+            -2.96,
+            2.96,
+            2.96
+          ],
+          [
+            -4.57,
+            -4.22,
+            4.55,
+            4.22
+          ]
+        ],
+        "height": 7.92
+      }
+    },
+    {
+      "id": "3863052667/santa_sleigh",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "NY Decor - Sleigh with Presents",
+      "workshopId": "3863052667",
+      "modPath": "santa_sleigh",
+      "footprint": {
+        "boxes": [
+          [
+            -1.99,
+            -0.73,
+            1.9,
+            0.73
+          ],
+          [
+            -2.07,
+            -0.78,
+            1.94,
+            0.78
+          ],
+          [
+            -2.22,
+            -0.72,
+            2.4,
+            0.72
+          ],
+          [
+            -0.52,
+            -0.59,
+            1.16,
+            0.6
+          ],
+          [
+            -1.42,
+            -0.53,
+            -0.48,
+            0.51
+          ],
+          [
+            -2.84,
+            -1.52,
+            2.93,
+            1.48
+          ],
+          [
+            -1.14,
+            -1.33,
+            1.54,
+            -0.77
+          ]
+        ],
+        "height": 2.48
+      }
+    },
+    {
+      "id": "3863052667/sign_2027",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "NY Decor - 2027 Light Sign",
+      "workshopId": "3863052667",
+      "modPath": "sign_2027",
+      "footprint": {
+        "boxes": [
+          [
+            -4.09,
+            -0.24,
+            -2.31,
+            0.24
+          ],
+          [
+            -4.12,
+            -0.28,
+            -2.29,
+            0.28
+          ],
+          [
+            -3.93,
+            -0.3,
+            -2.41,
+            0.3
+          ],
+          [
+            -1.97,
+            -0.24,
+            -0.11,
+            0.24
+          ],
+          [
+            -2.01,
+            -0.28,
+            -0.07,
+            0.28
+          ],
+          [
+            -1.88,
+            -0.3,
+            -0.21,
+            0.3
+          ],
+          [
+            0.13,
+            -0.24,
+            1.92,
+            0.24
+          ],
+          [
+            0.1,
+            -0.28,
+            1.94,
+            0.28
+          ],
+          [
+            0.3,
+            -0.3,
+            1.82,
+            0.3
+          ],
+          [
+            2.2,
+            -0.24,
+            3.98,
+            0.24
+          ],
+          [
+            2.17,
+            -0.28,
+            4.02,
+            0.28
+          ],
+          [
+            2.3,
+            -0.3,
+            3.88,
+            0.3
+          ],
+          [
+            -4.34,
+            -0.51,
+            4.34,
+            0.51
+          ],
+          [
+            -4.35,
+            -0.85,
+            4.27,
+            0.83
+          ],
+          [
+            -4.78,
+            -1.3,
+            4.96,
+            1.31
+          ],
+          [
+            -4.87,
+            -0.43,
+            4.87,
+            0.52
+          ]
+        ],
+        "height": 2.56
+      }
+    },
+    {
+      "id": "3863052667/teddy_flowerbed",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "City Decor - Teddy Bear Flower Bed",
+      "workshopId": "3863052667",
+      "modPath": "teddy_flowerbed",
+      "footprint": {
+        "boxes": [
+          [
+            -3.8,
+            -3.8,
+            3.8,
+            3.8
+          ],
+          [
+            -2.82,
+            -2.82,
+            2.82,
+            2.82
+          ],
+          [
+            -1.35,
+            -1.35,
+            1.35,
+            1.35
+          ],
+          [
+            -2.51,
+            -2.52,
+            2.48,
+            2.49
+          ],
+          [
+            -0.97,
+            -1.13,
+            0.97,
+            0.59
+          ],
+          [
+            -1,
+            -1.19,
+            1.01,
+            0.65
+          ],
+          [
+            -0.87,
+            -1.19,
+            0.86,
+            -1.15
+          ],
+          [
+            -1.35,
+            -1.33,
+            1.37,
+            1.34
+          ],
+          [
+            -1.33,
+            -1.56,
+            1.33,
+            -1
+          ],
+          [
+            -0.26,
+            -0.8,
+            0.26,
+            -0.45
+          ],
+          [
+            -0.39,
+            -1.01,
+            0.39,
+            -0.79
+          ],
+          [
+            -0.33,
+            -0.53,
+            0.33,
+            -0.41
+          ],
+          [
+            -3.18,
+            -3.62,
+            3.18,
+            3.62
+          ],
+          [
+            -2.63,
+            -2.63,
+            2.63,
+            2.63
+          ]
+        ],
+        "height": 2.71
+      }
+    }
+  ],
+  "vehicles": []
+}

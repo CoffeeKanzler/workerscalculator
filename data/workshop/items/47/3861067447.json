@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3861067447",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-26T11:02:57.089Z",
+  "buildings": [
+    {
+      "id": "3861067447/mzd_01",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "concrete": 130,
+        "gravel": 90,
+        "steel": 25,
+        "workers": 350
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Mao Zedong Statue",
+      "workshopId": "3861067447",
+      "modPath": "mzd_01",
+      "footprint": {
+        "boxes": [
+          [
+            -3.68,
+            -2.89,
+            3.19,
+            2.82
+          ],
+          [
+            -3.01,
+            -3.02,
+            3.42,
+            3.41
+          ]
+        ],
+        "height": 22.94
+      }
+    }
+  ],
+  "vehicles": []
+}

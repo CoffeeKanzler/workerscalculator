@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863500633",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-26T11:02:57.286Z",
+  "buildings": [
+    {
+      "id": "3863500633/markthal",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 50,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 420,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Markthal (Rotterdam)",
+      "workshopId": "3863500633",
+      "modPath": "markthal",
+      "footprint": {
+        "boxes": [
+          [
+            -35,
+            -60,
+            35,
+            60
+          ],
+          [
+            -36.6,
+            -61.5,
+            36.6,
+            61.5
+          ]
+        ],
+        "height": 40
+      }
+    }
+  ],
+  "vehicles": []
+}

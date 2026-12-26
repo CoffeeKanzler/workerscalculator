@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863114520",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-26T11:02:57.225Z",
+  "buildings": [
+    {
+      "id": "3863114520/ardiye_kare",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_GRAVEL": 100000,
+        "RESOURCE_TRANSPORT_COVERED": 100000,
+        "RESOURCE_TRANSPORT_OPEN": 100000,
+        "RESOURCE_TRANSPORT_COOLER": 100000,
+        "RESOURCE_TRANSPORT_OIL": 100000,
+        "RESOURCE_TRANSPORT_CEMENT": 100000,
+        "RESOURCE_TRANSPORT_CONCRETE": 100000,
+        "RESOURCE_TRANSPORT_LIVESTOCK": 100000,
+        "RESOURCE_TRANSPORT_VEHICLES": 100000,
+        "RESOURCE_TRANSPORT_NUCLEAR1": 100000,
+        "RESOURCE_TRANSPORT_NUCLEAR2": 100000
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "PALA Dev Ardiye Kare 100k",
+      "workshopId": "3863114520",
+      "modPath": "ardiye_kare",
+      "footprint": {
+        "boxes": [
+          [
+            -88,
+            -88,
+            88,
+            88
+          ],
+          [
+            -87.5,
+            -59,
+            87.5,
+            75.35
+          ],
+          [
+            -60,
+            -58,
+            60,
+            30
+          ],
+          [
+            -69.4,
+            -58.6,
+            69.4,
+            33.5
+          ],
+          [
+            -53,
+            -16.5,
+            53,
+            -11.5
+          ],
+          [
+            -73.2,
+            -88,
+            87.25,
+            87.25
+          ],
+          [
+            -58.48,
+            30,
+            58.48,
+            30.35
+          ],
+          [
+            -72.5,
+            -72.3,
+            72.5,
+            56.3
+          ],
+          [
+            -69,
+            -18,
+            69,
+            -10
+          ],
+          [
+            -88,
+            -80.6,
+            88,
+            88
+          ],
+          [
+            -73.4,
+            -88,
+            73.4,
+            -86
+          ]
+        ],
+        "height": 30.6
+      }
+    }
+  ],
+  "vehicles": []
+}

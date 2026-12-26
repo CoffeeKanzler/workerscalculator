@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863462377",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-26T11:02:57.281Z",
+  "buildings": [
+    {
+      "id": "3863462377/sydney_wharf",
+      "nameId": null,
+      "types": [
+        "TYPE_KINO"
+      ],
+      "workers": 45,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 240,
+      "citizenAbleServe": 12,
+      "qualityOfLiving": null,
+      "attractiveScore": 4.5,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 240
+      },
+      "constructionResources": {
+        "workers": 10151,
+        "gravel": 329,
+        "asphalt": 265,
+        "concrete": 1561,
+        "steel": 252
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Sydney Opera House + Passenger Wharf",
+      "workshopId": "3863462377",
+      "modPath": "sydney_wharf",
+      "footprint": {
+        "boxes": [
+          [
+            -24.15,
+            -60.76,
+            184.85,
+            69.43
+          ],
+          [
+            -13.3,
+            -36.7,
+            4.35,
+            40
+          ],
+          [
+            46.86,
+            -41.13,
+            161.72,
+            8.39
+          ],
+          [
+            49.36,
+            -45.24,
+            159.56,
+            8.58
+          ],
+          [
+            60.48,
+            12.2,
+            153.09,
+            52.36
+          ],
+          [
+            60.17,
+            12.02,
+            150.24,
+            55.8
+          ],
+          [
+            13.44,
+            -34.65,
+            56.69,
+            -9.42
+          ],
+          [
+            -9.09,
+            -44.14,
+            147.97,
+            52.25
+          ],
+          [
+            34.69,
+            -44.52,
+            159.13,
+            10.72
+          ],
+          [
+            44.52,
+            10.87,
+            149.84,
+            55.12
+          ],
+          [
+            -21.2,
+            -60.5,
+            184.44,
+            67.19
+          ],
+          [
+            82,
+            -82,
+            156,
+            -60.1
+          ]
+        ],
+        "height": 64.92
+      }
+    }
+  ],
+  "vehicles": []
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3862948775",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-26T11:02:57.142Z",
+  "buildings": [
+    {
+      "id": "3862948775/lokomotywownia",
+      "nameId": 1602,
+      "types": [
+        "TYPE_RAILDEPO"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3862948775",
+      "modPath": "lokomotywownia",
+      "footprint": {
+        "boxes": [
+          [
+            15.34,
+            -79.18,
+            67.31,
+            -28.95
+          ],
+          [
+            -11.76,
+            -8.29,
+            11.73,
+            8.23
+          ],
+          [
+            -12.47,
+            -12.47,
+            12.47,
+            12.47
+          ],
+          [
+            15.26,
+            -78.67,
+            80.16,
+            8.6
+          ],
+          [
+            -11.76,
+            -77.1,
+            49.78,
+            9.3
+          ],
+          [
+            9.5,
+            -81.22,
+            25.58,
+            -47.39
+          ],
+          [
+            -15.68,
+            -37.34,
+            57.49,
+            10.18
+          ],
+          [
+            40.15,
+            -48.9,
+            83.2,
+            9.8
+          ]
+        ],
+        "height": 14.85
+      }
+    }
+  ],
+  "vehicles": []
+}

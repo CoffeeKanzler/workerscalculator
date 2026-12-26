@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3862961576",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-26T11:02:57.146Z",
+  "buildings": [
+    {
+      "id": "3862961576/marriott",
+      "nameId": null,
+      "types": [
+        "TYPE_HOTEL"
+      ],
+      "workers": 100,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": 5,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Marriott Hotel Rotterdam",
+      "workshopId": "3862961576",
+      "modPath": "marriott",
+      "footprint": {
+        "boxes": [
+          [
+            -16.38,
+            -18.18,
+            16.38,
+            26.37
+          ],
+          [
+            -15.57,
+            -17.37,
+            15.57,
+            30.5
+          ]
+        ],
+        "height": 149
+      }
+    }
+  ],
+  "vehicles": []
+}
