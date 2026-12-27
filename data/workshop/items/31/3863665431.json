@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863665431",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-27T11:14:40.021Z",
+  "buildings": [
+    {
+      "id": "3863665431/boijmans",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 60,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 10,
+      "qualityOfLiving": null,
+      "attractiveScore": 4,
+      "storages": {},
+      "constructionResources": {
+        "workers": 16700,
+        "concrete": 2100,
+        "gravel": 1100,
+        "asphalt": 250,
+        "steel": 820,
+        "bricks": 1200,
+        "boards": 240
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Museum Boijmans Van Beuningen",
+      "workshopId": "3863665431",
+      "modPath": "boijmans",
+      "footprint": {
+        "boxes": [
+          [
+            -16.3,
+            -49.4,
+            44,
+            10
+          ],
+          [
+            -42,
+            -40,
+            2,
+            56
+          ],
+          [
+            -97,
+            -38,
+            36,
+            40
+          ],
+          [
+            57,
+            -54,
+            117,
+            6
+          ],
+          [
+            -80,
+            -53.8,
+            116.8,
+            56.6
+          ],
+          [
+            -102.01,
+            -60,
+            120,
+            90.79
+          ]
+        ],
+        "height": 69.3
+      }
+    }
+  ],
+  "vehicles": []
+}

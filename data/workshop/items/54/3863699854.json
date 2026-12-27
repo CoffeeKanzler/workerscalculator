@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863699854",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-27T11:14:40.040Z",
+  "buildings": [
+    {
+      "id": "3863699854/vannelle",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 170,
+      "professors": 0,
+      "production": {
+        "food": 0.12
+      },
+      "consumption": {
+        "plants": 0.25,
+        "eletric": 0.045,
+        "water": 0.02
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Van Nelle Food Factory",
+      "workshopId": "3863699854",
+      "modPath": "vannelle",
+      "footprint": {
+        "boxes": [
+          [
+            -115.36,
+            -39,
+            115,
+            34.4
+          ],
+          [
+            -120,
+            -39.2,
+            120,
+            39.2
+          ]
+        ],
+        "height": 45.6
+      }
+    }
+  ],
+  "vehicles": []
+}

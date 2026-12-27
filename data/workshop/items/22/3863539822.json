@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863539822",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-27T11:14:39.912Z",
+  "buildings": [
+    {
+      "id": "3863539822/hotel_new_york",
+      "nameId": null,
+      "types": [
+        "TYPE_HOTEL"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 4,
+      "qualityOfLiving": null,
+      "attractiveScore": 5,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Hotel New York Rotterdam",
+      "workshopId": "3863539822",
+      "modPath": "hotel_new_york",
+      "footprint": {
+        "boxes": [
+          [
+            -17.6,
+            -25,
+            17.6,
+            20.75
+          ],
+          [
+            -17.9,
+            -25.15,
+            17.9,
+            29
+          ]
+        ],
+        "height": 42
+      }
+    }
+  ],
+  "vehicles": []
+}

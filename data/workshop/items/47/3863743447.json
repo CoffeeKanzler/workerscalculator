@@ -1,0 +1,1765 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863743447",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-27T11:14:40.174Z",
+  "buildings": [
+    {
+      "id": "3863743447/beamjack",
+      "nameId": null,
+      "types": [
+        "TYPE_MINE_OIL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "oil": 5
+      },
+      "consumption": {},
+      "consumptionPerSecond": {
+        "eletric": 0.046
+      },
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 62,
+        "gravel": 2,
+        "concrete": 3,
+        "boards": 8,
+        "steel": 1.9,
+        "ecomponents": 0.22,
+        "mcomponents": 0.62
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 104 Â· Pumpjack",
+      "workshopId": "3863743447",
+      "modPath": "beamjack",
+      "footprint": {
+        "boxes": [
+          [
+            -4.74,
+            -1.46,
+            3.78,
+            1.46
+          ],
+          [
+            -4.49,
+            -1.02,
+            2.67,
+            1.02
+          ],
+          [
+            -4.93,
+            -5.44,
+            3.93,
+            2.87
+          ],
+          [
+            1.7,
+            -1.75,
+            5.2,
+            1.75
+          ]
+        ],
+        "height": 10.84
+      }
+    },
+    {
+      "id": "3863743447/district_coal",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {
+        "eletric": 60
+      },
+      "consumption": {
+        "coal": 1.2
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 1260,
+        "gravel": 98,
+        "concrete": 206,
+        "boards": 56,
+        "bricks": 1110,
+        "steel": 55,
+        "ecomponents": 5,
+        "mcomponents": 9
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 100 Â· Coal power plant",
+      "workshopId": "3863743447",
+      "modPath": "district_coal",
+      "footprint": {
+        "boxes": [
+          [
+            -25.89,
+            -28.59,
+            19.77,
+            27.55
+          ],
+          [
+            -25.75,
+            -25.5,
+            14,
+            22
+          ],
+          [
+            -25.68,
+            -25.48,
+            19.08,
+            10.23
+          ],
+          [
+            -14.36,
+            -23.8,
+            20.02,
+            22.26
+          ],
+          [
+            -14.29,
+            7.66,
+            15.23,
+            22.65
+          ],
+          [
+            -14.4,
+            -6.1,
+            14.4,
+            22.19
+          ],
+          [
+            -0.01,
+            21.63,
+            9.21,
+            22.9
+          ],
+          [
+            -14.43,
+            -22.67,
+            14.36,
+            9.82
+          ],
+          [
+            -3.95,
+            -28.21,
+            1.15,
+            -21.84
+          ],
+          [
+            13.89,
+            -24.68,
+            20.03,
+            3.36
+          ],
+          [
+            -26.56,
+            -26.79,
+            -7.05,
+            13.49
+          ]
+        ],
+        "height": 42
+      }
+    },
+    {
+      "id": "3863743447/dump_rail",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WASTE": 900
+      },
+      "constructionResources": {
+        "workers": 51,
+        "gravel": 13,
+        "boards": 9,
+        "steel": 7.3,
+        "mcomponents": 0.25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 98 Â· Rail dump 900t",
+      "workshopId": "3863743447",
+      "modPath": "dump_rail",
+      "footprint": {
+        "boxes": [
+          [
+            -44.86,
+            -20.51,
+            17.97,
+            5.57
+          ],
+          [
+            -46.62,
+            -20.31,
+            46.62,
+            24.65
+          ],
+          [
+            -46.13,
+            -19.79,
+            46.13,
+            21.23
+          ],
+          [
+            -45.17,
+            1.16,
+            -40.83,
+            5.89
+          ],
+          [
+            -45.2,
+            -20.13,
+            19.28,
+            5.94
+          ]
+        ],
+        "height": 8.1
+      }
+    },
+    {
+      "id": "3863743447/dump_six",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WASTE": 600
+      },
+      "constructionResources": {
+        "workers": 15,
+        "gravel": 3,
+        "boards": 3.8
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 97 Â· Dump 600t",
+      "workshopId": "3863743447",
+      "modPath": "dump_six",
+      "footprint": {
+        "boxes": [
+          [
+            -34.86,
+            -2.19,
+            -31.14,
+            2.08
+          ],
+          [
+            -36.62,
+            -26.97,
+            36.62,
+            28.05
+          ],
+          [
+            -36.13,
+            -2.15,
+            36.13,
+            20.42
+          ],
+          [
+            -35.2,
+            -2.47,
+            -30.8,
+            2.44
+          ]
+        ],
+        "height": 4.24
+      }
+    },
+    {
+      "id": "3863743447/field_cesspit",
+      "nameId": null,
+      "types": [
+        "TYPE_SEWAGE_DISCHARGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 17,
+        "gravel": 1,
+        "boards": 2,
+        "steel": 0.12
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 93 Â· Cesspit",
+      "workshopId": "3863743447",
+      "modPath": "field_cesspit",
+      "footprint": {
+        "boxes": [
+          [
+            -8.99,
+            -8.77,
+            4.33,
+            8.56
+          ],
+          [
+            -9.68,
+            -9.32,
+            4.04,
+            9.32
+          ],
+          [
+            0.88,
+            -6.35,
+            4.52,
+            6.35
+          ],
+          [
+            3.42,
+            5.98,
+            4.44,
+            6.3
+          ],
+          [
+            -7.12,
+            -6.07,
+            4.58,
+            10.82
+          ]
+        ],
+        "height": 5.27
+      }
+    },
+    {
+      "id": "3863743447/field_fuel",
+      "nameId": null,
+      "types": [
+        "TYPE_GAS_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 2,
+        "boards": 0.12,
+        "steel": 0.12
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 107 Â· Field gas station",
+      "workshopId": "3863743447",
+      "modPath": "field_fuel",
+      "footprint": {
+        "boxes": [
+          [
+            -2.03,
+            -2.4,
+            2.89,
+            -0.44
+          ],
+          [
+            -1.62,
+            -2.07,
+            0.92,
+            -0.77
+          ],
+          [
+            -2.62,
+            -2.08,
+            0.62,
+            -0.5
+          ],
+          [
+            -0.57,
+            -1.64,
+            -0.13,
+            -1.2
+          ]
+        ],
+        "height": 2.26
+      }
+    },
+    {
+      "id": "3863743447/field_switch",
+      "nameId": null,
+      "types": [
+        "TYPE_TRANSFORMATOR"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 2,
+        "boards": 0.8,
+        "steel": 0.09,
+        "ecomponents": 0.06
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 126 Â· Medium-voltage switch",
+      "workshopId": "3863743447",
+      "modPath": "field_switch",
+      "footprint": {
+        "boxes": [
+          [
+            -0.45,
+            -0.45,
+            0.45,
+            0.19
+          ],
+          [
+            -1.98,
+            -1.98,
+            1.98,
+            1.98
+          ],
+          [
+            -0.58,
+            -0.18,
+            0.58,
+            0.76
+          ],
+          [
+            -1.8,
+            -1.8,
+            1.8,
+            1.8
+          ]
+        ],
+        "height": 7.65
+      }
+    },
+    {
+      "id": "3863743447/grid_yard",
+      "nameId": null,
+      "types": [
+        "TYPE_TRANSFORMATOR"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 170,
+        "gravel": 14,
+        "concrete": 18,
+        "boards": 19,
+        "steel": 8,
+        "ecomponents": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 102 Â· Power transformer",
+      "workshopId": "3863743447",
+      "modPath": "grid_yard",
+      "footprint": {
+        "boxes": [
+          [
+            -11.59,
+            -27.29,
+            11.59,
+            22.52
+          ],
+          [
+            -11.45,
+            -27.16,
+            11.45,
+            22.98
+          ],
+          [
+            -13.18,
+            -28.08,
+            13.18,
+            23.91
+          ],
+          [
+            -5.72,
+            17.44,
+            0.44,
+            22.26
+          ]
+        ],
+        "height": 8.24
+      }
+    },
+    {
+      "id": "3863743447/hv_switch",
+      "nameId": null,
+      "types": [
+        "TYPE_TRANSFORMATOR"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 75,
+        "gravel": 6,
+        "concrete": 11,
+        "boards": 5,
+        "steel": 5,
+        "ecomponents": 1.5,
+        "mcomponents": 0.4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 135 Â· High-voltage switch",
+      "workshopId": "3863743447",
+      "modPath": "hv_switch",
+      "footprint": {
+        "boxes": [
+          [
+            -9.29,
+            -9.29,
+            9.29,
+            8.67
+          ],
+          [
+            -9.69,
+            -9.69,
+            9.69,
+            8.64
+          ],
+          [
+            -11.36,
+            -11.16,
+            11.36,
+            11.16
+          ],
+          [
+            2.73,
+            5.71,
+            6.81,
+            8.87
+          ]
+        ],
+        "height": 8.13
+      }
+    },
+    {
+      "id": "3863743447/oil_cistern",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OIL": 200
+      },
+      "constructionResources": {
+        "workers": 68,
+        "gravel": 3,
+        "concrete": 4,
+        "steel": 11.2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 105 Â· Oil tank 200t",
+      "workshopId": "3863743447",
+      "modPath": "oil_cistern",
+      "footprint": {
+        "boxes": [
+          [
+            -4.07,
+            -4.07,
+            4.07,
+            4.07
+          ],
+          [
+            -3.85,
+            -3.85,
+            3.85,
+            3.85
+          ],
+          [
+            -0.75,
+            -5.75,
+            3.15,
+            5.75
+          ],
+          [
+            -3.89,
+            -3.89,
+            3.89,
+            3.89
+          ]
+        ],
+        "height": 9.02
+      }
+    },
+    {
+      "id": "3863743447/oil_pump",
+      "nameId": null,
+      "types": [
+        "TYPE_ENGINE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OIL": 1
+      },
+      "constructionResources": {
+        "workers": 54,
+        "gravel": 2,
+        "concrete": 2,
+        "boards": 5,
+        "bricks": 16,
+        "steel": 1.2,
+        "ecomponents": 0.24,
+        "mcomponents": 0.46
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 103 Â· Oil pump",
+      "workshopId": "3863743447",
+      "modPath": "oil_pump",
+      "footprint": {
+        "boxes": [
+          [
+            -3.47,
+            -2.33,
+            3.47,
+            2.33
+          ],
+          [
+            -3.39,
+            -2.17,
+            3.39,
+            2.59
+          ],
+          [
+            -2.85,
+            -5.36,
+            2.85,
+            3.94
+          ],
+          [
+            -3.68,
+            -2.64,
+            3.68,
+            2.64
+          ]
+        ],
+        "height": 4.67
+      }
+    },
+    {
+      "id": "3863743447/oil_siding",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OIL": 1
+      },
+      "constructionResources": {
+        "workers": 123,
+        "gravel": 10,
+        "concrete": 7,
+        "boards": 26,
+        "bricks": 16,
+        "steel": 5.65,
+        "ecomponents": 0.3,
+        "mcomponents": 0.75
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 106 Â· Rail oil/fuel loading",
+      "workshopId": "3863743447",
+      "modPath": "oil_siding",
+      "footprint": {
+        "boxes": [
+          [
+            -18.98,
+            -1.78,
+            18.98,
+            7
+          ],
+          [
+            -19.14,
+            -1.97,
+            19.14,
+            8.76
+          ],
+          [
+            -24.7,
+            -4.8,
+            24.7,
+            7.97
+          ],
+          [
+            -19.12,
+            -1.93,
+            19.12,
+            7.41
+          ]
+        ],
+        "height": 6.54
+      }
+    },
+    {
+      "id": "3863743447/privy",
+      "nameId": null,
+      "types": [
+        "TYPE_SEWAGE_ENDSTATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_SEWAGE": 36
+      },
+      "constructionResources": {
+        "workers": 15,
+        "gravel": 1,
+        "boards": 2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 91 Â· Outhouse",
+      "workshopId": "3863743447",
+      "modPath": "privy",
+      "footprint": {
+        "boxes": [
+          [
+            -1.56,
+            -1.14,
+            1.56,
+            1.55
+          ],
+          [
+            -1.41,
+            -0.85,
+            1.41,
+            0.85
+          ],
+          [
+            -1.31,
+            -1.15,
+            1.31,
+            1.05
+          ],
+          [
+            -1.64,
+            -1.26,
+            1.64,
+            1.48
+          ],
+          [
+            -2.06,
+            -2.97,
+            2.06,
+            1.56
+          ]
+        ],
+        "height": 3.36
+      }
+    },
+    {
+      "id": "3863743447/refuse_l",
+      "nameId": null,
+      "types": [
+        "TYPE_TRASH_CONTAINER"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 7,
+        "gravel": 0.8,
+        "boards": 1.2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 95 Â· Large garbage stand",
+      "workshopId": "3863743447",
+      "modPath": "refuse_l",
+      "footprint": {
+        "boxes": [
+          [
+            -4.03,
+            -5.08,
+            4.03,
+            5.08
+          ],
+          [
+            -4.17,
+            -5.22,
+            4.17,
+            5.16
+          ],
+          [
+            -3.74,
+            -4.55,
+            3.6,
+            3.54
+          ],
+          [
+            -4.12,
+            3.82,
+            4.12,
+            5.18
+          ]
+        ],
+        "height": 2.29
+      }
+    },
+    {
+      "id": "3863743447/refuse_s",
+      "nameId": null,
+      "types": [
+        "TYPE_TRASH_CONTAINER"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 4,
+        "gravel": 0.4,
+        "boards": 0.6
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 94 Â· Small garbage stand",
+      "workshopId": "3863743447",
+      "modPath": "refuse_s",
+      "footprint": {
+        "boxes": [
+          [
+            -2.93,
+            -2.19,
+            2.93,
+            2.19
+          ],
+          [
+            -3.07,
+            -2.33,
+            3.07,
+            2.27
+          ],
+          [
+            -2.88,
+            -1.91,
+            2.71,
+            1.25
+          ],
+          [
+            -3.02,
+            0.9,
+            3.02,
+            2.29
+          ]
+        ],
+        "height": 1.63
+      }
+    },
+    {
+      "id": "3863743447/rural_dump",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WASTE": 220
+      },
+      "constructionResources": {
+        "workers": 5,
+        "gravel": 1,
+        "boards": 0.4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 96 Â· Dump 220t",
+      "workshopId": "3863743447",
+      "modPath": "rural_dump",
+      "footprint": {
+        "boxes": [
+          [
+            -18.32,
+            -18.11,
+            18.32,
+            19.63
+          ],
+          [
+            -18.32,
+            -18.11,
+            18.32,
+            19.63
+          ],
+          [
+            -17.11,
+            2.72,
+            17.27,
+            9.76
+          ],
+          [
+            -18.22,
+            7.86,
+            -17.83,
+            10.63
+          ]
+        ],
+        "height": 2.77
+      }
+    },
+    {
+      "id": "3863743447/sewer_cart",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_SEWAGE": 1
+      },
+      "constructionResources": {
+        "workers": 11,
+        "gravel": 1,
+        "boards": 1,
+        "steel": 0.2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 92 Â· Sewage loading/unloading",
+      "workshopId": "3863743447",
+      "modPath": "sewer_cart",
+      "footprint": {
+        "boxes": [
+          [
+            -4.09,
+            -8.65,
+            1.74,
+            1.85
+          ],
+          [
+            -3.92,
+            -7.87,
+            3.21,
+            7.87
+          ],
+          [
+            -3.91,
+            -1.65,
+            -2.29,
+            1.65
+          ],
+          [
+            -4.19,
+            -1.97,
+            -1.98,
+            1.97
+          ],
+          [
+            -4.82,
+            -9.82,
+            -2.67,
+            0.43
+          ]
+        ],
+        "height": 3.4
+      }
+    },
+    {
+      "id": "3863743447/skid_generator",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 45
+      },
+      "consumption": {
+        "fuel": 0.54
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 58,
+        "gravel": 3,
+        "boards": 7.49,
+        "steel": 1.565,
+        "ecomponents": 0.72,
+        "mcomponents": 1.2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 99 Â· Power generator",
+      "workshopId": "3863743447",
+      "modPath": "skid_generator",
+      "footprint": {
+        "boxes": [
+          [
+            -7.03,
+            -3.64,
+            6.57,
+            3.47
+          ],
+          [
+            -7.07,
+            -5.28,
+            7.03,
+            3.44
+          ],
+          [
+            -8.19,
+            -6.29,
+            11.2,
+            8.51
+          ],
+          [
+            -7.35,
+            -3.44,
+            4.78,
+            3.56
+          ]
+        ],
+        "height": 5.49
+      }
+    },
+    {
+      "id": "3863743447/standpipe",
+      "nameId": null,
+      "types": [
+        "TYPE_WATER_ENDSTATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WATER": 20
+      },
+      "constructionResources": {
+        "workers": 17,
+        "gravel": 1,
+        "boards": 4,
+        "steel": 0.2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 88 Â· Water substation",
+      "workshopId": "3863743447",
+      "modPath": "standpipe",
+      "footprint": {
+        "boxes": [
+          [
+            -2.21,
+            -1.72,
+            2.21,
+            2.62
+          ],
+          [
+            -1.63,
+            -1.72,
+            1.63,
+            0.96
+          ],
+          [
+            -2.1,
+            -0.8,
+            2.1,
+            2.4
+          ],
+          [
+            -2.2,
+            -2.29,
+            2.2,
+            2.68
+          ],
+          [
+            -1.67,
+            -3.77,
+            1.67,
+            1.42
+          ]
+        ],
+        "height": 3.91
+      }
+    },
+    {
+      "id": "3863743447/tank_tower",
+      "nameId": null,
+      "types": [
+        "TYPE_WATER_PUMP"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WATER": 70
+      },
+      "constructionResources": {
+        "workers": 125,
+        "gravel": 5.4,
+        "concrete": 9.5,
+        "boards": 25,
+        "steel": 4.1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 90 Â· Water tower",
+      "workshopId": "3863743447",
+      "modPath": "tank_tower",
+      "footprint": {
+        "boxes": [
+          [
+            -3.13,
+            -3.13,
+            3.13,
+            3.13
+          ],
+          [
+            -3.62,
+            -3.59,
+            3.62,
+            3.59
+          ],
+          [
+            -3.55,
+            -3.55,
+            3.55,
+            3.72
+          ],
+          [
+            -3.26,
+            -3.26,
+            3.26,
+            3.26
+          ],
+          [
+            -5.57,
+            -5.57,
+            5.57,
+            5.57
+          ]
+        ],
+        "height": 19.05
+      }
+    },
+    {
+      "id": "3863743447/village_fuel",
+      "nameId": null,
+      "types": [
+        "TYPE_GAS_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 26,
+        "gravel": 3,
+        "boards": 4,
+        "steel": 1.25,
+        "mcomponents": 0.05
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 108 Â· Village gas station",
+      "workshopId": "3863743447",
+      "modPath": "village_fuel",
+      "footprint": {
+        "boxes": [
+          [
+            -3.87,
+            -17.65,
+            5.61,
+            -6.77
+          ],
+          [
+            -27.62,
+            -18.19,
+            28.58,
+            18.03
+          ],
+          [
+            -27.76,
+            -17.7,
+            28.22,
+            5.07
+          ],
+          [
+            -27.92,
+            -18.05,
+            2.08,
+            -7.05
+          ]
+        ],
+        "height": 4.04
+      }
+    },
+    {
+      "id": "3863743447/village_furnace",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 6,
+      "professors": 0,
+      "production": {},
+      "consumption": {
+        "waste": 2
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 212,
+        "gravel": 14,
+        "concrete": 12,
+        "boards": 9,
+        "bricks": 86,
+        "steel": 3.2,
+        "ecomponents": 0.06,
+        "mcomponents": 0.36
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 117 Â· Incinerator",
+      "workshopId": "3863743447",
+      "modPath": "village_furnace",
+      "footprint": {
+        "boxes": [
+          [
+            -12.58,
+            -12.26,
+            4.93,
+            3.93
+          ],
+          [
+            -12.69,
+            -12.44,
+            14.16,
+            16.45
+          ],
+          [
+            -13.28,
+            -4.08,
+            4.28,
+            2.75
+          ],
+          [
+            -12.94,
+            -6.64,
+            -3.46,
+            0.64
+          ]
+        ],
+        "height": 16.95
+      }
+    },
+    {
+      "id": "3863743447/village_sub",
+      "nameId": null,
+      "types": [
+        "TYPE_SUBSTATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 35,
+        "gravel": 1.5,
+        "concrete": 2.4,
+        "boards": 1,
+        "bricks": 9,
+        "steel": 0.6,
+        "ecomponents": 0.5
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 101 Â· Electric substation",
+      "workshopId": "3863743447",
+      "modPath": "village_sub",
+      "footprint": {
+        "boxes": [
+          [
+            -1.92,
+            -1.84,
+            1.92,
+            1.84
+          ],
+          [
+            -2.28,
+            -1.8,
+            2.28,
+            1.8
+          ],
+          [
+            -2.24,
+            -1.76,
+            2.24,
+            2.54
+          ],
+          [
+            -2.45,
+            -2.39,
+            2.45,
+            2.39
+          ]
+        ],
+        "height": 6.01
+      }
+    },
+    {
+      "id": "3863743447/vime_d12",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 0.6
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 76,
+        "gravel": 3,
+        "concrete": 23,
+        "bricks": 1.4,
+        "boards": 2.88,
+        "steel": 2.6,
+        "mcomponents": 1.46,
+        "ecomponents": 0.45
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 125 Â· Wind power turbine",
+      "workshopId": "3863743447",
+      "modPath": "vime_d12",
+      "footprint": {
+        "boxes": [
+          [
+            -2.59,
+            -2.59,
+            2.59,
+            2.59
+          ],
+          [
+            -1.79,
+            -1.71,
+            1.86,
+            2.15
+          ],
+          [
+            -2.51,
+            -6.2,
+            2.6,
+            2.36
+          ],
+          [
+            -1.91,
+            -1.93,
+            1.91,
+            1.93
+          ]
+        ],
+        "height": 17.43
+      }
+    },
+    {
+      "id": "3863743447/water_booster",
+      "nameId": null,
+      "types": [
+        "TYPE_WATER_PUMP"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WATER": 2
+      },
+      "constructionResources": {
+        "workers": 19,
+        "gravel": 1,
+        "concrete": 1,
+        "boards": 3,
+        "steel": 0.3,
+        "mcomponents": 0.2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 87 Â· Water pump",
+      "workshopId": "3863743447",
+      "modPath": "water_booster",
+      "footprint": {
+        "boxes": [
+          [
+            -2.16,
+            -1.18,
+            2.16,
+            1.18
+          ],
+          [
+            -1.99,
+            -1.03,
+            1.99,
+            1
+          ],
+          [
+            -1.83,
+            -0.78,
+            1.62,
+            0.42
+          ],
+          [
+            -2.38,
+            -1.37,
+            2.38,
+            1.37
+          ],
+          [
+            -3.97,
+            -0.4,
+            3.97,
+            0.31
+          ]
+        ],
+        "height": 3.73
+      }
+    },
+    {
+      "id": "3863743447/water_cart",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_WATER": 1
+      },
+      "constructionResources": {
+        "workers": 20,
+        "gravel": 2,
+        "boards": 3,
+        "steel": 0.55
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 89 Â· Water loading/unloading",
+      "workshopId": "3863743447",
+      "modPath": "water_cart",
+      "footprint": {
+        "boxes": [
+          [
+            -5.46,
+            -8.5,
+            5.46,
+            7.56
+          ],
+          [
+            -5.18,
+            -10.36,
+            5.18,
+            0.23
+          ],
+          [
+            -5.1,
+            -0.15,
+            5.1,
+            0.55
+          ],
+          [
+            -5.04,
+            -0.16,
+            5.04,
+            0.16
+          ],
+          [
+            -7.47,
+            -0.31,
+            7.47,
+            0.31
+          ]
+        ],
+        "height": 5.14
+      }
+    },
+    {
+      "id": "3863743447/water_filter",
+      "nameId": null,
+      "types": [
+        "TYPE_WATER_TREATMENT"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {
+        "water": 12
+      },
+      "consumption": {
+        "usagewater": 2.6,
+        "chemicals": 0.05
+      },
+      "consumptionPerSecond": {
+        "eletric": 0.025
+      },
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 80,
+        "gravel": 4,
+        "concrete": 7,
+        "boards": 17,
+        "bricks": 2,
+        "steel": 1.1,
+        "mcomponents": 0.4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 86 Â· Water treatment",
+      "workshopId": "3863743447",
+      "modPath": "water_filter",
+      "footprint": {
+        "boxes": [
+          [
+            -7.61,
+            -6.1,
+            3.8,
+            4.7
+          ],
+          [
+            -7.3,
+            -5.8,
+            3.8,
+            3.63
+          ],
+          [
+            -7.37,
+            -6,
+            3.97,
+            3.83
+          ],
+          [
+            -4.07,
+            -1.82,
+            4.23,
+            4.02
+          ],
+          [
+            -9.02,
+            -8.42,
+            -5.19,
+            1.56
+          ]
+        ],
+        "height": 9.34
+      }
+    },
+    {
+      "id": "3863743447/well",
+      "nameId": null,
+      "types": [
+        "TYPE_MINE_WATER"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {
+        "water": 15
+      },
+      "consumption": {},
+      "consumptionPerSecond": {
+        "eletric": 0.009
+      },
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 22,
+        "gravel": 2,
+        "boards": 6,
+        "steel": 0.2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 85 Â· Water well",
+      "workshopId": "3863743447",
+      "modPath": "well",
+      "footprint": {
+        "boxes": [
+          [
+            -1.52,
+            -1.57,
+            1.52,
+            1.57
+          ],
+          [
+            -1.25,
+            -1.24,
+            1.25,
+            1.24
+          ],
+          [
+            -1.25,
+            -1.19,
+            1.25,
+            1.19
+          ],
+          [
+            -1.55,
+            -1.55,
+            1.55,
+            1.55
+          ],
+          [
+            -4.07,
+            -0.88,
+            0.88,
+            0.88
+          ]
+        ],
+        "height": 8.11
+      }
+    }
+  ],
+  "vehicles": []
+}

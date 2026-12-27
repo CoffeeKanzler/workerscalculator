@@ -1,0 +1,1805 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863742561",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-27T11:14:40.090Z",
+  "buildings": [
+    {
+      "id": "3863742561/cattle_yard",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_LIVESTOCK": 60
+      },
+      "constructionResources": {
+        "workers": 82,
+        "gravel": 9,
+        "boards": 24,
+        "steel": 0.2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 83 Â· Livestock yard 60t",
+      "workshopId": "3863742561",
+      "modPath": "cattle_yard",
+      "footprint": {
+        "boxes": [
+          [
+            -15.93,
+            -16.37,
+            10.43,
+            15.41
+          ],
+          [
+            -15.87,
+            -16.27,
+            -11.09,
+            1.11
+          ],
+          [
+            -14.53,
+            -16.5,
+            15.99,
+            6.38
+          ],
+          [
+            -16.2,
+            -16.73,
+            -10.76,
+            1.57
+          ]
+        ],
+        "height": 4.7
+      }
+    },
+    {
+      "id": "3863742561/coop_dry_store",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 120
+      },
+      "constructionResources": {
+        "workers": 92,
+        "gravel": 8,
+        "boards": 31,
+        "steel": 0.23
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 114 Â· Warehouse 120t",
+      "workshopId": "3863742561",
+      "modPath": "coop_dry_store",
+      "footprint": {
+        "boxes": [
+          [
+            -10.08,
+            -4.18,
+            10,
+            6.41
+          ],
+          [
+            -10.15,
+            -4.25,
+            10.02,
+            6.46
+          ],
+          [
+            -9.4,
+            -3.39,
+            13.48,
+            6.2
+          ],
+          [
+            -10.84,
+            -4.82,
+            10.52,
+            6.65
+          ]
+        ],
+        "height": 6.67
+      }
+    },
+    {
+      "id": "3863742561/farm_big",
+      "nameId": null,
+      "types": [
+        "TYPE_FARM"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "plants": 10
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 821,
+        "boards": 195,
+        "steel": 7.63,
+        "bricks": 1.4,
+        "mcomponents": 0.1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 75 Â· Large farm",
+      "workshopId": "3863742561",
+      "modPath": "farm_big",
+      "footprint": {
+        "boxes": [
+          [
+            -67.65,
+            -38.06,
+            64.43,
+            38.06
+          ],
+          [
+            -67.58,
+            -37.97,
+            64.44,
+            37.97
+          ],
+          [
+            -68.89,
+            -40.85,
+            66.01,
+            40.89
+          ],
+          [
+            -68.17,
+            -38.4,
+            64.96,
+            38.4
+          ]
+        ],
+        "height": 15.92
+      }
+    },
+    {
+      "id": "3863742561/farm_mid",
+      "nameId": null,
+      "types": [
+        "TYPE_FARM"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "plants": 10
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 508,
+        "boards": 136,
+        "steel": 2.34,
+        "bricks": 1.1,
+        "mcomponents": 0.025
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 74 Â· Medium farm",
+      "workshopId": "3863742561",
+      "modPath": "farm_mid",
+      "footprint": {
+        "boxes": [
+          [
+            -49.65,
+            -35.15,
+            40.95,
+            35.15
+          ],
+          [
+            -49.58,
+            -35.07,
+            41.16,
+            35.07
+          ],
+          [
+            -50.88,
+            -37.85,
+            43.74,
+            37.89
+          ],
+          [
+            -50.17,
+            -35.49,
+            41.49,
+            35.49
+          ]
+        ],
+        "height": 9.57
+      }
+    },
+    {
+      "id": "3863742561/forest",
+      "nameId": null,
+      "types": [
+        "TYPE_MINE_WOOD"
+      ],
+      "workers": 6,
+      "professors": 0,
+      "production": {
+        "wood": 6.25
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 98,
+        "gravel": 6.9,
+        "boards": 23.1,
+        "bricks": 2,
+        "steel": 0.2
+      },
+      "electricWorkerFactors": {
+        "lighting": 0.6,
+        "living": 0.2,
+        "heating": 0.2
+      },
+      "nameStr": "Lesp 60 Â· Woodcutting post",
+      "workshopId": "3863742561",
+      "modPath": "forest",
+      "footprint": {
+        "boxes": [
+          [
+            -10.83,
+            -17.69,
+            10.87,
+            4.16
+          ],
+          [
+            -10.85,
+            -17.71,
+            10.98,
+            4.3
+          ],
+          [
+            -12.25,
+            -19.87,
+            11.34,
+            9.69
+          ],
+          [
+            -11.1,
+            -17.99,
+            11.32,
+            5.49
+          ]
+        ],
+        "height": 6.1
+      }
+    },
+    {
+      "id": "3863742561/freight_barn",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 240
+      },
+      "constructionResources": {
+        "workers": 110,
+        "gravel": 10,
+        "boards": 39,
+        "steel": 0.3
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 69 Â· Warehouse 240t",
+      "workshopId": "3863742561",
+      "modPath": "freight_barn",
+      "footprint": {
+        "boxes": [
+          [
+            -12.08,
+            -4.53,
+            12.08,
+            6.76
+          ],
+          [
+            -12.15,
+            -4.6,
+            12.15,
+            6.81
+          ],
+          [
+            -11.4,
+            4.49,
+            15.69,
+            6.55
+          ],
+          [
+            -12.84,
+            -5.17,
+            12.84,
+            7
+          ]
+        ],
+        "height": 6.73
+      }
+    },
+    {
+      "id": "3863742561/granary_l",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 540,
+        "gravel": 30,
+        "boards": 224,
+        "steel": 2.38,
+        "ecomponents": 0.1,
+        "mcomponents": 0.82
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 78 Â· Large granary 2200t",
+      "workshopId": "3863742561",
+      "modPath": "granary_l",
+      "footprint": {
+        "boxes": [
+          [
+            -18.66,
+            -14.44,
+            23.11,
+            14.44
+          ],
+          [
+            -18.72,
+            -14.46,
+            23.06,
+            14.46
+          ],
+          [
+            -17.64,
+            -17.08,
+            22.39,
+            37
+          ],
+          [
+            -19.31,
+            -14.94,
+            23.65,
+            14.94
+          ]
+        ],
+        "height": 15.57
+      }
+    },
+    {
+      "id": "3863742561/granary_m",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 164,
+        "gravel": 8,
+        "boards": 60,
+        "steel": 0.1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 77 Â· Medium granary 400t",
+      "workshopId": "3863742561",
+      "modPath": "granary_m",
+      "footprint": {
+        "boxes": [
+          [
+            -7.72,
+            -5.79,
+            7.72,
+            5.79
+          ],
+          [
+            -7.92,
+            -6,
+            7.92,
+            6
+          ],
+          [
+            -7.88,
+            -6.02,
+            7.88,
+            9.67
+          ],
+          [
+            -8.34,
+            -6.32,
+            8.34,
+            6.32
+          ]
+        ],
+        "height": 9.8
+      }
+    },
+    {
+      "id": "3863742561/granary_rail",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 892,
+        "gravel": 64,
+        "boards": 374,
+        "steel": 9.14,
+        "ecomponents": 0.2,
+        "mcomponents": 1.17
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 79 Â· Rail granary 4000t",
+      "workshopId": "3863742561",
+      "modPath": "granary_rail",
+      "footprint": {
+        "boxes": [
+          [
+            -31.06,
+            -14.44,
+            35.51,
+            14.44
+          ],
+          [
+            -31.12,
+            -14.46,
+            35.46,
+            14.46
+          ],
+          [
+            -30.04,
+            -16.81,
+            34.78,
+            36.05
+          ],
+          [
+            -31.71,
+            -14.94,
+            36.04,
+            14.94
+          ]
+        ],
+        "height": 15.72
+      }
+    },
+    {
+      "id": "3863742561/granary_s",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 80,
+        "gravel": 4,
+        "boards": 26,
+        "steel": 0.04
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 76 Â· Small granary 125t",
+      "workshopId": "3863742561",
+      "modPath": "granary_s",
+      "footprint": {
+        "boxes": [
+          [
+            -4.33,
+            -3.13,
+            4.33,
+            3.13
+          ],
+          [
+            -4.49,
+            -3.34,
+            4.49,
+            3.34
+          ],
+          [
+            -3.95,
+            3.08,
+            6.13,
+            7
+          ],
+          [
+            -4.94,
+            -3.66,
+            4.94,
+            5.21
+          ]
+        ],
+        "height": 8.76
+      }
+    },
+    {
+      "id": "3863742561/hamlet_store",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 40
+      },
+      "constructionResources": {
+        "workers": 45,
+        "gravel": 3,
+        "boards": 14
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 68 Â· Warehouse 40t",
+      "workshopId": "3863742561",
+      "modPath": "hamlet_store",
+      "footprint": {
+        "boxes": [
+          [
+            -3.48,
+            -3.43,
+            3.48,
+            5.66
+          ],
+          [
+            -3.63,
+            -3.6,
+            3.63,
+            5.71
+          ],
+          [
+            -2.16,
+            3.39,
+            5.03,
+            5.45
+          ],
+          [
+            -4.12,
+            -4.19,
+            4.12,
+            4.19
+          ]
+        ],
+        "height": 5.62
+      }
+    },
+    {
+      "id": "3863742561/ice_annex",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 120,
+        "RESOURCE_TRANSPORT_COOLER": 36
+      },
+      "constructionResources": {
+        "workers": 120,
+        "gravel": 11,
+        "boards": 35,
+        "bricks": 6,
+        "steel": 0.6
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 70 Â· Ice warehouse 120/36t",
+      "workshopId": "3863742561",
+      "modPath": "ice_annex",
+      "footprint": {
+        "boxes": [
+          [
+            -10.08,
+            -4.66,
+            10.24,
+            6.41
+          ],
+          [
+            -10.15,
+            -4.72,
+            10.15,
+            6.46
+          ],
+          [
+            -9.4,
+            4.14,
+            13.48,
+            6.2
+          ],
+          [
+            -10.84,
+            -5.17,
+            10.56,
+            6.65
+          ]
+        ],
+        "height": 6.85
+      }
+    },
+    {
+      "id": "3863742561/ice_cellar",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COOLER": 240
+      },
+      "constructionResources": {
+        "workers": 145,
+        "gravel": 13,
+        "concrete": 4,
+        "boards": 36,
+        "bricks": 17,
+        "steel": 1.1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 71 Â· Icehouse 240t",
+      "workshopId": "3863742561",
+      "modPath": "ice_cellar",
+      "footprint": {
+        "boxes": [
+          [
+            -10.89,
+            -5.44,
+            10.89,
+            8.06
+          ],
+          [
+            -10.95,
+            -5.35,
+            10.95,
+            8.12
+          ],
+          [
+            -9.3,
+            3.43,
+            13.74,
+            7.86
+          ],
+          [
+            -11.4,
+            -5.76,
+            11.4,
+            7.56
+          ]
+        ],
+        "height": 7.11
+      }
+    },
+    {
+      "id": "3863742561/kolkhoz_cowshed",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 35,
+      "professors": 0,
+      "production": {
+        "livestock": 0.2
+      },
+      "consumption": {
+        "plants": 0.4,
+        "water": 0.25
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 426,
+        "gravel": 36,
+        "boards": 136,
+        "bricks": 9,
+        "steel": 1.85
+      },
+      "electricWorkerFactors": {
+        "lighting": 1.3
+      },
+      "nameStr": "Lesp 113 Â· Medium livestock farm",
+      "workshopId": "3863742561",
+      "modPath": "kolkhoz_cowshed",
+      "footprint": {
+        "boxes": [
+          [
+            -32.12,
+            -15.69,
+            32.13,
+            30.31
+          ],
+          [
+            -32.25,
+            -15.83,
+            32.25,
+            -2.17
+          ],
+          [
+            -34.13,
+            -15.94,
+            34.13,
+            16.76
+          ],
+          [
+            -32.66,
+            -16,
+            32.66,
+            -2
+          ]
+        ],
+        "height": 7.66
+      }
+    },
+    {
+      "id": "3863742561/logyard",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 80
+      },
+      "constructionResources": {
+        "workers": 40,
+        "gravel": 7,
+        "boards": 14,
+        "steel": 0.4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 63 Â· Log yard 80t",
+      "workshopId": "3863742561",
+      "modPath": "logyard",
+      "footprint": {
+        "boxes": [
+          [
+            -10.76,
+            -8.47,
+            11.44,
+            8.44
+          ],
+          [
+            -10.57,
+            -7.28,
+            12.09,
+            7.28
+          ],
+          [
+            -3.65,
+            -0.22,
+            -3.05,
+            0.33
+          ],
+          [
+            -11.1,
+            -0.48,
+            0.8,
+            0.48
+          ]
+        ],
+        "height": 8.03
+      }
+    },
+    {
+      "id": "3863742561/mill_bread",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 12,
+      "professors": 0,
+      "production": {
+        "food": 0.09
+      },
+      "consumption": {
+        "plants": 0.25,
+        "water": 0.05
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 278,
+        "gravel": 16,
+        "concrete": 6,
+        "boards": 87,
+        "bricks": 27,
+        "steel": 2,
+        "mcomponents": 1.2
+      },
+      "electricWorkerFactors": {
+        "living": 0.4
+      },
+      "nameStr": "Lesp 80 Â· Small food factory",
+      "workshopId": "3863742561",
+      "modPath": "mill_bread",
+      "footprint": {
+        "boxes": [
+          [
+            -13.61,
+            -4.72,
+            13.05,
+            4.72
+          ],
+          [
+            -13.67,
+            -4.93,
+            13.01,
+            4.93
+          ],
+          [
+            -12.87,
+            -5.05,
+            12.91,
+            8.31
+          ],
+          [
+            -14.26,
+            -5.26,
+            13.6,
+            6.5
+          ]
+        ],
+        "height": 13.99
+      }
+    },
+    {
+      "id": "3863742561/mill_brick",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {
+        "food": 0.1
+      },
+      "consumption": {
+        "plants": 0.25,
+        "water": 0.05
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 586,
+        "gravel": 30,
+        "concrete": 26,
+        "boards": 121,
+        "bricks": 643,
+        "steel": 7,
+        "mcomponents": 2.4
+      },
+      "electricWorkerFactors": {
+        "living": 0.4
+      },
+      "nameStr": "Lesp 81 Â· Medium food factory",
+      "workshopId": "3863742561",
+      "modPath": "mill_brick",
+      "footprint": {
+        "boxes": [
+          [
+            -20.47,
+            -6.38,
+            24.17,
+            6.38
+          ],
+          [
+            -19.79,
+            -6.42,
+            24.23,
+            7.13
+          ],
+          [
+            -19.65,
+            -8.56,
+            22.97,
+            10.16
+          ],
+          [
+            -15.55,
+            -8.87,
+            24.53,
+            8.92
+          ]
+        ],
+        "height": 23.68
+      }
+    },
+    {
+      "id": "3863742561/open_lot_l",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 384
+      },
+      "constructionResources": {
+        "workers": 73,
+        "gravel": 18,
+        "boards": 31,
+        "steel": 0.7
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 65 Â· Open storage 384t",
+      "workshopId": "3863742561",
+      "modPath": "open_lot_l",
+      "footprint": {
+        "boxes": [
+          [
+            -15,
+            -11.67,
+            15,
+            22.81
+          ],
+          [
+            -15.44,
+            -13.25,
+            15.44,
+            24.39
+          ],
+          [
+            -16.69,
+            3.17,
+            15.58,
+            12.61
+          ],
+          [
+            -16.16,
+            -13.47,
+            16.77,
+            23.65
+          ]
+        ],
+        "height": 9.69
+      }
+    },
+    {
+      "id": "3863742561/open_lot_m",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 160
+      },
+      "constructionResources": {
+        "workers": 44,
+        "gravel": 10,
+        "boards": 16,
+        "steel": 0.45
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 64 Â· Open storage 160t",
+      "workshopId": "3863742561",
+      "modPath": "open_lot_m",
+      "footprint": {
+        "boxes": [
+          [
+            -10,
+            -7.69,
+            10,
+            8.16
+          ],
+          [
+            -10.44,
+            -9.27,
+            10.44,
+            9.74
+          ],
+          [
+            -11.69,
+            6.51,
+            10.58,
+            8.64
+          ],
+          [
+            -11.16,
+            -9.49,
+            11.77,
+            12.55
+          ]
+        ],
+        "height": 8.84
+      }
+    },
+    {
+      "id": "3863742561/open_lot_s",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 48
+      },
+      "constructionResources": {
+        "workers": 17,
+        "gravel": 5,
+        "boards": 3
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 62 Â· Open storage 48t",
+      "workshopId": "3863742561",
+      "modPath": "open_lot_s",
+      "footprint": {
+        "boxes": [
+          [
+            -5,
+            -3.97,
+            5,
+            3.97
+          ],
+          [
+            -5.44,
+            -4.64,
+            5.44,
+            4.97
+          ],
+          [
+            -6.69,
+            3.86,
+            5.58,
+            5.9
+          ],
+          [
+            5.89,
+            2.22,
+            6.77,
+            3.87
+          ]
+        ],
+        "height": 2.22
+      }
+    },
+    {
+      "id": "3863742561/rail_dry_depot",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 420
+      },
+      "constructionResources": {
+        "workers": 167,
+        "gravel": 20,
+        "boards": 62,
+        "steel": 4.35
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 73 Â· Rail warehouse 420t",
+      "workshopId": "3863742561",
+      "modPath": "rail_dry_depot",
+      "footprint": {
+        "boxes": [
+          [
+            -17.68,
+            -7.01,
+            17.68,
+            7.01
+          ],
+          [
+            -17.75,
+            -7.06,
+            17.75,
+            7.06
+          ],
+          [
+            -17,
+            -6.46,
+            21.83,
+            6.8
+          ],
+          [
+            -18.32,
+            -7.25,
+            18.32,
+            7.25
+          ],
+          [
+            -15.77,
+            -5.03,
+            15.77,
+            5.03
+          ],
+          [
+            -18.44,
+            -7.23,
+            18.44,
+            7.23
+          ]
+        ],
+        "height": 6.88
+      }
+    },
+    {
+      "id": "3863742561/rail_ice_depot",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 300,
+        "RESOURCE_TRANSPORT_COOLER": 96
+      },
+      "constructionResources": {
+        "workers": 182,
+        "gravel": 20,
+        "boards": 59,
+        "bricks": 9,
+        "steel": 4.65
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 72 Â· Rail ice warehouse 300/96t",
+      "workshopId": "3863742561",
+      "modPath": "rail_ice_depot",
+      "footprint": {
+        "boxes": [
+          [
+            -17.68,
+            -7.01,
+            17.84,
+            7.01
+          ],
+          [
+            -17.75,
+            -7.06,
+            17.75,
+            7.06
+          ],
+          [
+            -17,
+            -6.46,
+            21.83,
+            6.8
+          ],
+          [
+            -18.32,
+            -7.25,
+            18.11,
+            7.25
+          ],
+          [
+            -16.12,
+            -5.5,
+            14.28,
+            5.5
+          ],
+          [
+            -18.44,
+            -7.23,
+            18.16,
+            7.23
+          ]
+        ],
+        "height": 7.06
+      }
+    },
+    {
+      "id": "3863742561/rail_lot_l",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 384
+      },
+      "constructionResources": {
+        "workers": 122,
+        "gravel": 34,
+        "boards": 39,
+        "steel": 5.8
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 67 Â· Rail open storage 384t",
+      "workshopId": "3863742561",
+      "modPath": "rail_lot_l",
+      "footprint": {
+        "boxes": [
+          [
+            -15,
+            -13.11,
+            15,
+            22.81
+          ],
+          [
+            -15.44,
+            -11.76,
+            15.44,
+            22.9
+          ],
+          [
+            -37.07,
+            -13.22,
+            37.07,
+            12.61
+          ],
+          [
+            -16.16,
+            -13.47,
+            16.77,
+            23.65
+          ],
+          [
+            1.88,
+            -13.25,
+            6.48,
+            24.39
+          ],
+          [
+            3.62,
+            -13.39,
+            4.74,
+            23.64
+          ]
+        ],
+        "height": 9.69
+      }
+    },
+    {
+      "id": "3863742561/rail_lot_m",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 160
+      },
+      "constructionResources": {
+        "workers": 76,
+        "gravel": 21,
+        "boards": 22,
+        "steel": 4.05
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 66 Â· Rail open storage 160t",
+      "workshopId": "3863742561",
+      "modPath": "rail_lot_m",
+      "footprint": {
+        "boxes": [
+          [
+            -10,
+            -9.14,
+            10,
+            18.83
+          ],
+          [
+            -10.44,
+            -7.78,
+            10.44,
+            18.92
+          ],
+          [
+            -25.57,
+            -9.25,
+            25.57,
+            8.64
+          ],
+          [
+            -11.16,
+            -9.49,
+            11.77,
+            19.68
+          ],
+          [
+            0.2,
+            -9.27,
+            4.8,
+            20.41
+          ],
+          [
+            1.94,
+            -9.41,
+            3.06,
+            19.66
+          ]
+        ],
+        "height": 9.69
+      }
+    },
+    {
+      "id": "3863742561/sawmill",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 4,
+      "professors": 0,
+      "production": {
+        "boards": 7
+      },
+      "consumption": {
+        "wood": 9
+      },
+      "consumptionPerSecond": {
+        "eletric": 0.0054
+      },
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 155,
+        "gravel": 10,
+        "concrete": 4,
+        "boards": 33,
+        "bricks": 5,
+        "steel": 1.5,
+        "mcomponents": 0.6
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 61 Â· Sawmill",
+      "workshopId": "3863742561",
+      "modPath": "sawmill",
+      "footprint": {
+        "boxes": [
+          [
+            -9.27,
+            -3.87,
+            10.37,
+            3.87
+          ],
+          [
+            -9.31,
+            -3.92,
+            10.53,
+            3.92
+          ],
+          [
+            -14.57,
+            -9.43,
+            14.57,
+            5.9
+          ],
+          [
+            -9.55,
+            -4.32,
+            10.77,
+            4.32
+          ]
+        ],
+        "height": 10.75
+      }
+    },
+    {
+      "id": "3863742561/village_abattoir",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 4,
+      "professors": 0,
+      "production": {
+        "meat": 0.24
+      },
+      "consumption": {
+        "livestock": 0.6
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 171,
+        "gravel": 13,
+        "concrete": 4,
+        "boards": 21,
+        "bricks": 55,
+        "steel": 1.8,
+        "mcomponents": 0.35
+      },
+      "electricWorkerFactors": {
+        "living": 1.5
+      },
+      "nameStr": "Lesp 84 Â· Slaughterhouse",
+      "workshopId": "3863742561",
+      "modPath": "village_abattoir",
+      "footprint": {
+        "boxes": [
+          [
+            -10.79,
+            -12.48,
+            10.43,
+            15.41
+          ],
+          [
+            -10.72,
+            -12.42,
+            -1.28,
+            -1.34
+          ],
+          [
+            -11.07,
+            -12.77,
+            10.99,
+            1.81
+          ],
+          [
+            -11.11,
+            -12.9,
+            -0.89,
+            2.04
+          ]
+        ],
+        "height": 10.54
+      }
+    },
+    {
+      "id": "3863742561/village_cowshed",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 12,
+      "professors": 0,
+      "production": {
+        "livestock": 0.2
+      },
+      "consumption": {
+        "plants": 0.4,
+        "water": 0.25
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 160,
+        "gravel": 14,
+        "boards": 46,
+        "bricks": 3,
+        "steel": 0.65
+      },
+      "electricWorkerFactors": {
+        "lighting": 1.3,
+        "heating": 2
+      },
+      "nameStr": "Lesp 82 Â· Small livestock farm",
+      "workshopId": "3863742561",
+      "modPath": "village_cowshed",
+      "footprint": {
+        "boxes": [
+          [
+            -13.91,
+            -16.42,
+            10.43,
+            15.41
+          ],
+          [
+            -13.87,
+            -16.39,
+            -3.99,
+            1.69
+          ],
+          [
+            -14.19,
+            -16.71,
+            16.49,
+            4.28
+          ],
+          [
+            -14.23,
+            -16.84,
+            -3.63,
+            2.14
+          ]
+        ],
+        "height": 7.58
+      }
+    },
+    {
+      "id": "3863742561/vodka_works_medium",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 40,
+      "professors": 0,
+      "production": {
+        "alcohol": 0.06
+      },
+      "consumption": {
+        "plants": 0.3,
+        "water": 0.135
+      },
+      "consumptionPerSecond": {
+        "eletric": 0.068
+      },
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 480,
+        "gravel": 28,
+        "concrete": 21,
+        "boards": 59,
+        "bricks": 515,
+        "steel": 5.6,
+        "mcomponents": 2.1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 116 Â· Medium distillery",
+      "workshopId": "3863742561",
+      "modPath": "vodka_works_medium",
+      "footprint": {
+        "boxes": [
+          [
+            -18.17,
+            -13.92,
+            17.17,
+            5.74
+          ],
+          [
+            -18.12,
+            -13.72,
+            17.12,
+            2.62
+          ],
+          [
+            -18.27,
+            -13.32,
+            17.27,
+            5.74
+          ],
+          [
+            -18.31,
+            -11.91,
+            17.31,
+            6.06
+          ]
+        ],
+        "height": 22
+      }
+    },
+    {
+      "id": "3863742561/vodka_works_small",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 15,
+      "professors": 0,
+      "production": {
+        "alcohol": 0.06
+      },
+      "consumption": {
+        "plants": 0.3,
+        "water": 0.135
+      },
+      "consumptionPerSecond": {
+        "eletric": 0.0255
+      },
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 256,
+        "gravel": 16,
+        "concrete": 9,
+        "boards": 25,
+        "bricks": 245,
+        "steel": 2.25,
+        "mcomponents": 0.85
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 115 Â· Small distillery",
+      "workshopId": "3863742561",
+      "modPath": "vodka_works_small",
+      "footprint": {
+        "boxes": [
+          [
+            -12.17,
+            -12.62,
+            12.17,
+            5
+          ],
+          [
+            -12.12,
+            -12.57,
+            12.12,
+            1.88
+          ],
+          [
+            -14.12,
+            -12.73,
+            12.27,
+            5
+          ],
+          [
+            -12.31,
+            -12.86,
+            12.31,
+            5.32
+          ]
+        ],
+        "height": 13
+      }
+    }
+  ],
+  "vehicles": []
+}

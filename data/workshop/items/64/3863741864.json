@@ -1,0 +1,1738 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863741864",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-27T11:14:40.043Z",
+  "buildings": [
+    {
+      "id": "3863741864/aviary",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 2,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 5,
+      "qualityOfLiving": null,
+      "attractiveScore": 1.2,
+      "storages": {},
+      "constructionResources": {
+        "workers": 36,
+        "gravel": 1.8,
+        "boards": 6.5,
+        "bricks": 1,
+        "steel": 0.25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 129 Â· Peacock aviary",
+      "workshopId": "3863741864",
+      "modPath": "aviary",
+      "footprint": {
+        "boxes": [
+          [
+            -3.2,
+            -4.47,
+            3.2,
+            -1
+          ],
+          [
+            -4.73,
+            -4.49,
+            4.73,
+            2.76
+          ],
+          [
+            -4.72,
+            -5.09,
+            4.72,
+            5.45
+          ],
+          [
+            -3.62,
+            -4.86,
+            3.62,
+            -0.6
+          ],
+          [
+            -0.33,
+            1,
+            2.67,
+            2.1
+          ],
+          [
+            -2.77,
+            -0.16,
+            -0.89,
+            2.2
+          ]
+        ],
+        "height": 5.23
+      }
+    },
+    {
+      "id": "3863741864/bath",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 4,
+      "qualityOfLiving": null,
+      "attractiveScore": 1,
+      "storages": {},
+      "constructionResources": {
+        "workers": 105,
+        "gravel": 6,
+        "concrete": 2,
+        "boards": 29,
+        "bricks": 5,
+        "steel": 0.3
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 31 Â· Bathhouse",
+      "workshopId": "3863741864",
+      "modPath": "bath",
+      "footprint": {
+        "boxes": [
+          [
+            -6.03,
+            -4.03,
+            6.03,
+            6.93
+          ],
+          [
+            -6.29,
+            -4.28,
+            6.29,
+            4.28
+          ],
+          [
+            -6.31,
+            -6.34,
+            7.37,
+            6.36
+          ],
+          [
+            -6.59,
+            -4.7,
+            6.59,
+            6.52
+          ]
+        ],
+        "height": 7.24
+      }
+    },
+    {
+      "id": "3863741864/canteen",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP",
+        "SUBTYPE_RESTAURANT"
+      ],
+      "workers": 6,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 6,
+      "qualityOfLiving": null,
+      "attractiveScore": 1,
+      "storages": {},
+      "constructionResources": {
+        "workers": 115,
+        "gravel": 7,
+        "boards": 35,
+        "bricks": 5,
+        "steel": 0.3
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 29 Â· Canteen",
+      "workshopId": "3863741864",
+      "modPath": "canteen",
+      "footprint": {
+        "boxes": [
+          [
+            -8.48,
+            -10.5,
+            8.48,
+            7.41
+          ],
+          [
+            -8.65,
+            -4.35,
+            8.65,
+            4.35
+          ],
+          [
+            -8.76,
+            -6.51,
+            8.76,
+            7.38
+          ],
+          [
+            -9.11,
+            -4.76,
+            9.11,
+            6.94
+          ]
+        ],
+        "height": 7.48
+      }
+    },
+    {
+      "id": "3863741864/clinic",
+      "nameId": null,
+      "types": [
+        "TYPE_HOSPITAL"
+      ],
+      "workers": 3,
+      "professors": 3,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 141,
+        "gravel": 8,
+        "concrete": 4,
+        "boards": 39,
+        "bricks": 2,
+        "steel": 0.3
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 21 Â· Hospital",
+      "workshopId": "3863741864",
+      "modPath": "clinic",
+      "footprint": {
+        "boxes": [
+          [
+            -9.91,
+            -10.49,
+            9.32,
+            3.56
+          ],
+          [
+            -10.11,
+            -10.4,
+            9.26,
+            -0.29
+          ],
+          [
+            -10.24,
+            -10.61,
+            9.27,
+            7.61
+          ],
+          [
+            -10.47,
+            -10.86,
+            9.56,
+            1.84
+          ]
+        ],
+        "height": 6.99
+      }
+    },
+    {
+      "id": "3863741864/club",
+      "nameId": null,
+      "types": [
+        "TYPE_KINO"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 10,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 180,
+        "gravel": 10,
+        "boards": 51,
+        "bricks": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 35 Â· House of culture",
+      "workshopId": "3863741864",
+      "modPath": "club",
+      "footprint": {
+        "boxes": [
+          [
+            -6.32,
+            -10.27,
+            6.32,
+            8.96
+          ],
+          [
+            -6.46,
+            -10.41,
+            6.46,
+            9.1
+          ],
+          [
+            -6.59,
+            -10.65,
+            6.59,
+            12.23
+          ],
+          [
+            -6.71,
+            -10.69,
+            6.71,
+            11.13
+          ]
+        ],
+        "height": 8.1
+      }
+    },
+    {
+      "id": "3863741864/court",
+      "nameId": null,
+      "types": [
+        "TYPE_COURT_HOUSE"
+      ],
+      "workers": 6,
+      "professors": 4,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 155,
+        "gravel": 9,
+        "boards": 42,
+        "bricks": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 20 Â· Courthouse",
+      "workshopId": "3863741864",
+      "modPath": "court",
+      "footprint": {
+        "boxes": [
+          [
+            -8.57,
+            -7.07,
+            8.57,
+            6.74
+          ],
+          [
+            -8.71,
+            -7.21,
+            8.71,
+            6.61
+          ],
+          [
+            -8.83,
+            -7.33,
+            8.83,
+            9.56
+          ],
+          [
+            -9.11,
+            -7.58,
+            9.11,
+            8.56
+          ]
+        ],
+        "height": 8.05
+      }
+    },
+    {
+      "id": "3863741864/fair_wheel",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": 1.7,
+      "storages": {},
+      "constructionResources": {
+        "workers": 84,
+        "gravel": 4,
+        "concrete": 7,
+        "boards": 6,
+        "steel": 4,
+        "ecomponents": 0.35,
+        "mcomponents": 0.8
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 34 Â· Ferris wheel",
+      "workshopId": "3863741864",
+      "modPath": "fair_wheel",
+      "footprint": {
+        "boxes": [
+          [
+            -4.31,
+            -2.38,
+            7.3,
+            4.84
+          ],
+          [
+            -3.87,
+            -2.16,
+            7.32,
+            4.86
+          ],
+          [
+            -7.77,
+            -3.62,
+            7.77,
+            5.58
+          ],
+          [
+            4.14,
+            2.21,
+            7.74,
+            5.35
+          ]
+        ],
+        "height": 8.85
+      }
+    },
+    {
+      "id": "3863741864/feldsher_school",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_MEDICAL"
+      ],
+      "workers": 13,
+      "professors": 13,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 6,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 277,
+        "gravel": 15.7,
+        "boards": 102,
+        "bricks": 6,
+        "steel": 0.67
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 121 Â· Medical college",
+      "workshopId": "3863741864",
+      "modPath": "feldsher_school",
+      "footprint": {
+        "boxes": [
+          [
+            -11.06,
+            -7.86,
+            11.06,
+            6.38
+          ],
+          [
+            -11.23,
+            -8.03,
+            11.23,
+            3.43
+          ],
+          [
+            -11.4,
+            -8.2,
+            11.4,
+            7.68
+          ],
+          [
+            -11.62,
+            -8.42,
+            11.62,
+            5.72
+          ]
+        ],
+        "height": 11.49
+      }
+    },
+    {
+      "id": "3863741864/field_cinema",
+      "nameId": null,
+      "types": [
+        "TYPE_KINO"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 24,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 30,
+        "gravel": 2,
+        "boards": 8,
+        "steel": 0.12,
+        "ecomponents": 0.12
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 37 Â· Cinema",
+      "workshopId": "3863741864",
+      "modPath": "field_cinema",
+      "footprint": {
+        "boxes": [
+          [
+            -4.09,
+            -7.26,
+            4.09,
+            8.92
+          ],
+          [
+            -4.89,
+            -9.06,
+            4.89,
+            8.94
+          ],
+          [
+            -5.54,
+            -7.38,
+            5.54,
+            9.66
+          ],
+          [
+            -4.76,
+            -6.6,
+            4.76,
+            9.42
+          ]
+        ],
+        "height": 6.75
+      }
+    },
+    {
+      "id": "3863741864/field_kitchen",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 5,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 1,
+        "boards": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 27 Â· Field kitchen",
+      "workshopId": "3863741864",
+      "modPath": "field_kitchen",
+      "footprint": {
+        "boxes": [
+          [
+            -0.2,
+            -5.09,
+            4.74,
+            1.48
+          ],
+          [
+            -4.77,
+            -1.24,
+            3.1,
+            1.5
+          ],
+          [
+            -3.78,
+            -1.82,
+            6.25,
+            4.45
+          ],
+          [
+            -0.39,
+            -1.53,
+            3.31,
+            1.78
+          ]
+        ],
+        "height": 3.27
+      }
+    },
+    {
+      "id": "3863741864/fire",
+      "nameId": null,
+      "types": [
+        "TYPE_FIRESTATION"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 184,
+        "gravel": 11.5,
+        "concrete": 9,
+        "boards": 48.870000000000005,
+        "bricks": 2,
+        "steel": 0.98,
+        "mcomponents": 0.06
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 24 Â· Fire station",
+      "workshopId": "3863741864",
+      "modPath": "fire",
+      "footprint": {
+        "boxes": [
+          [
+            -10.94,
+            -12.84,
+            10.99,
+            4.69
+          ],
+          [
+            -11.05,
+            -12.75,
+            10.93,
+            0.79
+          ],
+          [
+            -11.21,
+            -14.34,
+            10.94,
+            4.03
+          ],
+          [
+            -11.5,
+            -13.21,
+            11.23,
+            2.97
+          ]
+        ],
+        "height": 15.2
+      }
+    },
+    {
+      "id": "3863741864/football",
+      "nameId": null,
+      "types": [
+        "TYPE_SPORT"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 8,
+        "gravel": 1,
+        "boards": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 33 Â· Football field",
+      "workshopId": "3863741864",
+      "modPath": "football",
+      "footprint": {
+        "boxes": [
+          [
+            -32,
+            -21,
+            32,
+            21
+          ],
+          [
+            -29.27,
+            -3.19,
+            29.12,
+            3.04
+          ],
+          [
+            -29.31,
+            -18.89,
+            29.26,
+            18.97
+          ],
+          [
+            -29.19,
+            -3.06,
+            29.03,
+            3.04
+          ]
+        ],
+        "height": 2.58
+      }
+    },
+    {
+      "id": "3863741864/gym",
+      "nameId": null,
+      "types": [
+        "TYPE_SPORT"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 4,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 26,
+        "gravel": 4,
+        "boards": 3,
+        "steel": 0.2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 32 Â· Sports ground",
+      "workshopId": "3863741864",
+      "modPath": "gym",
+      "footprint": {
+        "boxes": [
+          [
+            -7.5,
+            -9.5,
+            7.5,
+            9.5
+          ],
+          [
+            -5.99,
+            -5.38,
+            5.56,
+            4.82
+          ],
+          [
+            -6.82,
+            -8.76,
+            6.82,
+            8.76
+          ],
+          [
+            -5.65,
+            -8.42,
+            -1.03,
+            -5.69
+          ]
+        ],
+        "height": 3.17
+      }
+    },
+    {
+      "id": "3863741864/kindergarten",
+      "nameId": null,
+      "types": [
+        "TYPE_KINDERGARTEN"
+      ],
+      "workers": 5,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 10,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 267,
+        "gravel": 20.6,
+        "boards": 87.6,
+        "bricks": 5,
+        "steel": 0.51
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 18 Â· Kindergarten",
+      "workshopId": "3863741864",
+      "modPath": "kindergarten",
+      "footprint": {
+        "boxes": [
+          [
+            -16.56,
+            -8.56,
+            16.56,
+            6.65
+          ],
+          [
+            -16.51,
+            -8.73,
+            16.51,
+            6.71
+          ],
+          [
+            -15.87,
+            -8.9,
+            15.87,
+            11.63
+          ],
+          [
+            -16.9,
+            -9.12,
+            16.9,
+            6.17
+          ]
+        ],
+        "height": 7.94
+      }
+    },
+    {
+      "id": "3863741864/lookout",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 1,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": null,
+      "attractiveScore": 1.65,
+      "storages": {},
+      "constructionResources": {
+        "workers": 59,
+        "gravel": 0.85,
+        "concrete": 1.7,
+        "boards": 1.9,
+        "steel": 2.1,
+        "ecomponents": 0.02
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 128 Â· Lookout tower",
+      "workshopId": "3863741864",
+      "modPath": "lookout",
+      "footprint": {
+        "boxes": [
+          [
+            -1.83,
+            -1.83,
+            1.83,
+            1.83
+          ],
+          [
+            -1.71,
+            -1.71,
+            1.71,
+            1.71
+          ],
+          [
+            -1.28,
+            -2.66,
+            1.28,
+            1.27
+          ],
+          [
+            -1.47,
+            -1.47,
+            1.47,
+            1.47
+          ]
+        ],
+        "height": 14
+      }
+    },
+    {
+      "id": "3863741864/mechanisation_college",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_TECHNICAL"
+      ],
+      "workers": 10,
+      "professors": 10,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 5,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 298,
+        "gravel": 22.1,
+        "boards": 95.7,
+        "bricks": 7,
+        "steel": 1.96,
+        "mcomponents": 0.38
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 122 Â· Farm tech college",
+      "workshopId": "3863741864",
+      "modPath": "mechanisation_college",
+      "footprint": {
+        "boxes": [
+          [
+            -16.76,
+            -8.86,
+            16.32,
+            6.38
+          ],
+          [
+            -16.93,
+            -9.03,
+            16.49,
+            3.43
+          ],
+          [
+            -17.1,
+            -9.2,
+            16.66,
+            6.18
+          ],
+          [
+            -17.37,
+            -9.47,
+            16.88,
+            5.72
+          ]
+        ],
+        "height": 7.77
+      }
+    },
+    {
+      "id": "3863741864/museum",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 6,
+      "qualityOfLiving": null,
+      "attractiveScore": 1.6,
+      "storages": {},
+      "constructionResources": {
+        "workers": 80,
+        "gravel": 3.5,
+        "bricks": 4.5,
+        "boards": 20.3,
+        "steel": 0.65
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 130 Â· Party museum",
+      "workshopId": "3863741864",
+      "modPath": "museum",
+      "footprint": {
+        "boxes": [
+          [
+            -6.07,
+            -5.11,
+            6.07,
+            4.92
+          ],
+          [
+            -6.09,
+            -5.14,
+            6.09,
+            2.64
+          ],
+          [
+            -6.42,
+            -5.33,
+            6.66,
+            5.81
+          ],
+          [
+            -6.47,
+            -5.48,
+            6.47,
+            4.46
+          ],
+          [
+            3.31,
+            3.85,
+            5.53,
+            4.38
+          ]
+        ],
+        "height": 7.12
+      }
+    },
+    {
+      "id": "3863741864/nkvd_district",
+      "nameId": null,
+      "types": [
+        "TYPE_SECRET_POLICE"
+      ],
+      "workers": 0,
+      "professors": 9,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 260,
+        "gravel": 13,
+        "boards": 72,
+        "bricks": 6,
+        "steel": 0.74
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 23 Â· NKVD",
+      "workshopId": "3863741864",
+      "modPath": "nkvd_district",
+      "footprint": {
+        "boxes": [
+          [
+            -11.16,
+            -6.47,
+            3.96,
+            7.46
+          ],
+          [
+            -11.43,
+            -6.73,
+            4.23,
+            3.98
+          ],
+          [
+            -13.33,
+            -9.32,
+            13.67,
+            8.63
+          ],
+          [
+            -11.83,
+            -8.25,
+            11.91,
+            5.76
+          ]
+        ],
+        "height": 11.04
+      }
+    },
+    {
+      "id": "3863741864/orphanage",
+      "nameId": null,
+      "types": [
+        "TYPE_ORPHANAGE"
+      ],
+      "workers": 8,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": 0.78,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 185,
+        "gravel": 11,
+        "boards": 54,
+        "bricks": 6
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 17 Â· Orphanage",
+      "workshopId": "3863741864",
+      "modPath": "orphanage",
+      "footprint": {
+        "boxes": [
+          [
+            -10.48,
+            -10.75,
+            10.48,
+            4.43
+          ],
+          [
+            -10.7,
+            -4.65,
+            10.7,
+            4.65
+          ],
+          [
+            -10.8,
+            -6.76,
+            10.8,
+            8.99
+          ],
+          [
+            -11.1,
+            -5.05,
+            11.1,
+            7.62
+          ]
+        ],
+        "height": 8.06
+      }
+    },
+    {
+      "id": "3863741864/park_stage",
+      "nameId": null,
+      "types": [
+        "TYPE_KINO"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 20,
+      "qualityOfLiving": null,
+      "attractiveScore": 1.5,
+      "storages": {},
+      "constructionResources": {
+        "workers": 34,
+        "gravel": 2,
+        "boards": 11
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 36 Â· Philharmonic",
+      "workshopId": "3863741864",
+      "modPath": "park_stage",
+      "footprint": {
+        "boxes": [
+          [
+            -3.88,
+            -7.26,
+            3.88,
+            -3.73
+          ],
+          [
+            -4.7,
+            -7.5,
+            4.7,
+            -2.4
+          ],
+          [
+            -5.54,
+            -7.38,
+            5.54,
+            6.76
+          ],
+          [
+            -4.85,
+            -7.7,
+            4.85,
+            -3.28
+          ]
+        ],
+        "height": 5.97
+      }
+    },
+    {
+      "id": "3863741864/police",
+      "nameId": null,
+      "types": [
+        "TYPE_POLICE_STATION"
+      ],
+      "workers": 5,
+      "professors": 5,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 140,
+        "gravel": 8,
+        "boards": 36,
+        "bricks": 2,
+        "steel": 0.2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 22 Â· Police station",
+      "workshopId": "3863741864",
+      "modPath": "police",
+      "footprint": {
+        "boxes": [
+          [
+            -10.61,
+            -10.04,
+            10.24,
+            4.86
+          ],
+          [
+            -10.72,
+            -9.95,
+            10.18,
+            -0.43
+          ],
+          [
+            -10.88,
+            -10.04,
+            -0.94,
+            7.57
+          ],
+          [
+            -11.17,
+            -10.41,
+            10.46,
+            1.79
+          ]
+        ],
+        "height": 7.16
+      }
+    },
+    {
+      "id": "3863741864/prison",
+      "nameId": null,
+      "types": [
+        "TYPE_PRISON"
+      ],
+      "workers": 16,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 341,
+        "gravel": 20.5,
+        "concrete": 4,
+        "boards": 86,
+        "bricks": 7,
+        "steel": 1.54
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 25 Â· Prison",
+      "workshopId": "3863741864",
+      "modPath": "prison",
+      "footprint": {
+        "boxes": [
+          [
+            -14.37,
+            -12.26,
+            9.86,
+            13.14
+          ],
+          [
+            -15.41,
+            -14.73,
+            15.38,
+            9.34
+          ],
+          [
+            -16,
+            -15.32,
+            15.97,
+            11.84
+          ],
+          [
+            -16.04,
+            -15.36,
+            16.01,
+            11.42
+          ]
+        ],
+        "height": 10.88
+      }
+    },
+    {
+      "id": "3863741864/prison_large",
+      "nameId": null,
+      "types": [
+        "TYPE_PRISON"
+      ],
+      "workers": 32,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": 0.5,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 564,
+        "gravel": 32,
+        "concrete": 10,
+        "boards": 142,
+        "bricks": 84,
+        "steel": 3.6
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 26 Â· District prison",
+      "workshopId": "3863741864",
+      "modPath": "prison_large",
+      "footprint": {
+        "boxes": [
+          [
+            -20.44,
+            -18.04,
+            20.44,
+            20.76
+          ],
+          [
+            -21.06,
+            -18.68,
+            21.06,
+            18.47
+          ],
+          [
+            -21.03,
+            -18.65,
+            21.03,
+            20.69
+          ],
+          [
+            -21.08,
+            -18.68,
+            21.08,
+            20.34
+          ]
+        ],
+        "height": 10.93
+      }
+    },
+    {
+      "id": "3863741864/pub",
+      "nameId": null,
+      "types": [
+        "TYPE_PUB"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 85,
+        "gravel": 5,
+        "boards": 21,
+        "bricks": 2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 28 Â· Pub",
+      "workshopId": "3863741864",
+      "modPath": "pub",
+      "footprint": {
+        "boxes": [
+          [
+            -4.73,
+            -10.95,
+            6.88,
+            4.63
+          ],
+          [
+            -4.95,
+            -4.85,
+            4.95,
+            4.85
+          ],
+          [
+            -5.05,
+            -6.96,
+            5.05,
+            7.41
+          ],
+          [
+            -5.34,
+            -5.32,
+            5.34,
+            6.84
+          ]
+        ],
+        "height": 7.3
+      }
+    },
+    {
+      "id": "3863741864/radio",
+      "nameId": null,
+      "types": [
+        "TYPE_BROADCAST",
+        "SUBTYPE_RADIO"
+      ],
+      "workers": 20,
+      "professors": 10,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 240,
+        "gravel": 10.4,
+        "concrete": 7,
+        "boards": 72.94,
+        "bricks": 6,
+        "steel": 2.49,
+        "ecomponents": 1.1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 38 Â· Radio station",
+      "workshopId": "3863741864",
+      "modPath": "radio",
+      "footprint": {
+        "boxes": [
+          [
+            -12.06,
+            -5.06,
+            11.13,
+            8.18
+          ],
+          [
+            -12.23,
+            -5.23,
+            4.23,
+            5.23
+          ],
+          [
+            -12.4,
+            -5.4,
+            12.16,
+            7.64
+          ],
+          [
+            -12.62,
+            -5.62,
+            4.62,
+            7.52
+          ]
+        ],
+        "height": 24.44
+      }
+    },
+    {
+      "id": "3863741864/rooster",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 1,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 4,
+      "qualityOfLiving": null,
+      "attractiveScore": 1.1,
+      "storages": {},
+      "constructionResources": {
+        "workers": 14,
+        "gravel": 0.45,
+        "boards": 0.9,
+        "steel": 0.14,
+        "mcomponents": 0.05
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 127 Â· Rooster carousel",
+      "workshopId": "3863741864",
+      "modPath": "rooster",
+      "footprint": {
+        "boxes": [
+          [
+            -0.71,
+            -0.71,
+            0.71,
+            0.71
+          ],
+          [
+            -3.06,
+            -3.06,
+            3.06,
+            3.06
+          ],
+          [
+            -0.92,
+            -2.87,
+            0.92,
+            -2.37
+          ],
+          [
+            -3.07,
+            -3.07,
+            3.07,
+            3.07
+          ]
+        ],
+        "height": 1.85
+      }
+    },
+    {
+      "id": "3863741864/school",
+      "nameId": null,
+      "types": [
+        "TYPE_SCHOOL"
+      ],
+      "workers": 5,
+      "professors": 5,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 12,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 170,
+        "gravel": 9,
+        "boards": 44,
+        "bricks": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 19 Â· Primary school",
+      "workshopId": "3863741864",
+      "modPath": "school",
+      "footprint": {
+        "boxes": [
+          [
+            -12.07,
+            -5.57,
+            12.07,
+            5.28
+          ],
+          [
+            -12.21,
+            -5.71,
+            12.21,
+            5.42
+          ],
+          [
+            -12.47,
+            -5.83,
+            12.33,
+            8.31
+          ],
+          [
+            -12.61,
+            -6.08,
+            12.61,
+            7.09
+          ]
+        ],
+        "height": 8.59
+      }
+    },
+    {
+      "id": "3863741864/selpo",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 6,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 7,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 120,
+        "gravel": 7,
+        "boards": 31,
+        "bricks": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 30 Â· Co-op store",
+      "workshopId": "3863741864",
+      "modPath": "selpo",
+      "footprint": {
+        "boxes": [
+          [
+            -7.33,
+            -10.2,
+            7.33,
+            3.88
+          ],
+          [
+            -7.46,
+            -4.01,
+            7.46,
+            4.01
+          ],
+          [
+            -7.65,
+            -6.21,
+            7.65,
+            6.99
+          ],
+          [
+            -8.02,
+            -4.49,
+            8.02,
+            6.1
+          ]
+        ],
+        "height": 7.16
+      }
+    },
+    {
+      "id": "3863741864/soviet_party_school",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_SOVIET"
+      ],
+      "workers": 10,
+      "professors": 10,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 5,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 214,
+        "gravel": 11.3,
+        "boards": 75.3,
+        "bricks": 5,
+        "steel": 0.49
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 123 Â· Communist Party school",
+      "workshopId": "3863741864",
+      "modPath": "soviet_party_school",
+      "footprint": {
+        "boxes": [
+          [
+            -7.06,
+            -7.86,
+            7.06,
+            7.78
+          ],
+          [
+            -7.23,
+            -8.03,
+            7.23,
+            4.83
+          ],
+          [
+            -7.4,
+            -8.2,
+            7.4,
+            7.63
+          ],
+          [
+            -7.62,
+            -8.47,
+            7.62,
+            5.27
+          ]
+        ],
+        "height": 10.96
+      }
+    },
+    {
+      "id": "3863741864/village_poster",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 3,
+        "boards": 0.55,
+        "steel": 0.012
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 124 Â· Propaganda board",
+      "workshopId": "3863741864",
+      "modPath": "village_poster",
+      "footprint": {
+        "boxes": [
+          [
+            -1.47,
+            -1.54,
+            1.47,
+            0.18
+          ],
+          [
+            -1.46,
+            -1.48,
+            1.46,
+            0.09
+          ],
+          [
+            -1.74,
+            0.05,
+            1.74,
+            0.33
+          ],
+          [
+            -1.85,
+            -0.19,
+            1.85,
+            0.46
+          ]
+        ],
+        "height": 4.98
+      }
+    }
+  ],
+  "vehicles": []
+}

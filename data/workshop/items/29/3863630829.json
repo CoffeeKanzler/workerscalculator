@@ -1,0 +1,1797 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863630829",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-27T11:14:39.979Z",
+  "buildings": [
+    {
+      "id": "3863630829/gc_alley",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Group - Linden Alley",
+      "workshopId": "3863630829",
+      "modPath": "gc_alley",
+      "footprint": {
+        "boxes": [
+          [
+            -16,
+            -1.8,
+            16,
+            1.8
+          ],
+          [
+            -14.69,
+            -1.78,
+            -10.89,
+            1.93
+          ],
+          [
+            -8.37,
+            -1.91,
+            -4.44,
+            1.99
+          ],
+          [
+            -1.81,
+            -1.82,
+            1.95,
+            1.98
+          ],
+          [
+            4.38,
+            -2.08,
+            8.46,
+            1.86
+          ],
+          [
+            10.91,
+            -2.13,
+            14.84,
+            2.15
+          ],
+          [
+            -15.23,
+            -1.46,
+            15.19,
+            1.43
+          ]
+        ],
+        "height": 6.19
+      }
+    },
+    {
+      "id": "3863630829/gc_bell",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Fire - Memorial Bell",
+      "workshopId": "3863630829",
+      "modPath": "gc_bell",
+      "footprint": {
+        "boxes": [
+          [
+            -3.35,
+            -3.35,
+            3.35,
+            3.35
+          ],
+          [
+            -3.1,
+            -3.1,
+            3.1,
+            3.1
+          ]
+        ],
+        "height": 2.65
+      }
+    },
+    {
+      "id": "3863630829/gc_benches",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Street - Bench Set",
+      "workshopId": "3863630829",
+      "modPath": "gc_benches",
+      "footprint": {
+        "boxes": [
+          [
+            -3.5,
+            -1.4,
+            3.5,
+            1.4
+          ],
+          [
+            -2.45,
+            -0.17,
+            3.4,
+            0.75
+          ],
+          [
+            -3.43,
+            -0.15,
+            -2.48,
+            0.75
+          ]
+        ],
+        "height": 1.1
+      }
+    },
+    {
+      "id": "3863630829/gc_bikes",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Street - Bike Stands",
+      "workshopId": "3863630829",
+      "modPath": "gc_bikes",
+      "footprint": {
+        "boxes": [
+          [
+            -3.1,
+            -1.2,
+            3.1,
+            1.2
+          ],
+          [
+            -2.03,
+            -0.53,
+            2.38,
+            0.53
+          ],
+          [
+            -2.95,
+            -0.04,
+            -2.35,
+            0.04
+          ]
+        ],
+        "height": 2.45
+      }
+    },
+    {
+      "id": "3863630829/gc_birch",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Tree - Birch",
+      "workshopId": "3863630829",
+      "modPath": "gc_birch",
+      "footprint": {
+        "boxes": [
+          [
+            -1.35,
+            -1.35,
+            1.35,
+            1.35
+          ],
+          [
+            -1.51,
+            -1.29,
+            1.44,
+            1.25
+          ],
+          [
+            -0.66,
+            -1.04,
+            1.02,
+            0.76
+          ]
+        ],
+        "height": 7.23
+      }
+    },
+    {
+      "id": "3863630829/gc_birches",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Group - Birches",
+      "workshopId": "3863630829",
+      "modPath": "gc_birches",
+      "footprint": {
+        "boxes": [
+          [
+            -3.6,
+            -3.6,
+            3.6,
+            3.6
+          ],
+          [
+            -2.65,
+            -0.51,
+            0.14,
+            1.91
+          ],
+          [
+            0.19,
+            -0.16,
+            2.61,
+            1.97
+          ],
+          [
+            -1,
+            -2.29,
+            1.41,
+            0.09
+          ],
+          [
+            -3.05,
+            -3.05,
+            3.08,
+            3.01
+          ]
+        ],
+        "height": 7.24
+      }
+    },
+    {
+      "id": "3863630829/gc_bollards",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Street - Posts with Chain",
+      "workshopId": "3863630829",
+      "modPath": "gc_bollards",
+      "footprint": {
+        "boxes": [
+          [
+            -3.95,
+            -0.4,
+            3.95,
+            0.4
+          ],
+          [
+            -3.63,
+            -0.13,
+            3.63,
+            0.13
+          ]
+        ],
+        "height": 1.09
+      }
+    },
+    {
+      "id": "3863630829/gc_bushes",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Garden - Bushes",
+      "workshopId": "3863630829",
+      "modPath": "gc_bushes",
+      "footprint": {
+        "boxes": [
+          [
+            -4,
+            -2.5,
+            4,
+            2.5
+          ],
+          [
+            -3.49,
+            -1.11,
+            3.56,
+            1.8
+          ],
+          [
+            -3.49,
+            -2.2,
+            3.51,
+            2.16
+          ]
+        ],
+        "height": 1.47
+      }
+    },
+    {
+      "id": "3863630829/gc_chestnut",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Tree - Horse Chestnut",
+      "workshopId": "3863630829",
+      "modPath": "gc_chestnut",
+      "footprint": {
+        "boxes": [
+          [
+            -1.5,
+            -1.5,
+            1.5,
+            1.5
+          ],
+          [
+            -2.35,
+            -2.35,
+            2.4,
+            2.4
+          ],
+          [
+            -1.63,
+            -1.59,
+            1.87,
+            1.26
+          ],
+          [
+            -1.17,
+            -1.19,
+            1.19,
+            1.15
+          ]
+        ],
+        "height": 6.8
+      }
+    },
+    {
+      "id": "3863630829/gc_court",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Sport - Basketball Court",
+      "workshopId": "3863630829",
+      "modPath": "gc_court",
+      "footprint": {
+        "boxes": [
+          [
+            -8.2,
+            -5.2,
+            8.2,
+            5.2
+          ],
+          [
+            -7.8,
+            -4.8,
+            7.8,
+            4.8
+          ]
+        ],
+        "height": 4
+      }
+    },
+    {
+      "id": "3863630829/gc_drill",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Fire - Drill Tower",
+      "workshopId": "3863630829",
+      "modPath": "gc_drill",
+      "footprint": {
+        "boxes": [
+          [
+            -3.5,
+            -3.5,
+            3.5,
+            3.5
+          ],
+          [
+            -3.2,
+            -3.2,
+            3.2,
+            3.2
+          ]
+        ],
+        "height": 13.2
+      }
+    },
+    {
+      "id": "3863630829/gc_fence",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Street - Forged Fence",
+      "workshopId": "3863630829",
+      "modPath": "gc_fence",
+      "footprint": {
+        "boxes": [
+          [
+            -5.3,
+            -0.45,
+            5.3,
+            0.45
+          ],
+          [
+            -5.19,
+            -0.29,
+            5.19,
+            0.29
+          ],
+          [
+            -4.66,
+            -0.04,
+            4.66,
+            0.04
+          ]
+        ],
+        "height": 2.3
+      }
+    },
+    {
+      "id": "3863630829/gc_fuel",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Yard - Diesel Canopy",
+      "workshopId": "3863630829",
+      "modPath": "gc_fuel",
+      "footprint": {
+        "boxes": [
+          [
+            -4,
+            -2.8,
+            4,
+            2.8
+          ],
+          [
+            -3.6,
+            -2.4,
+            3.6,
+            2.4
+          ],
+          [
+            -1.88,
+            -1.08,
+            1.88,
+            1.08
+          ]
+        ],
+        "height": 4.35
+      }
+    },
+    {
+      "id": "3863630829/gc_globe",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Tree - Globe Maple",
+      "workshopId": "3863630829",
+      "modPath": "gc_globe",
+      "footprint": {
+        "boxes": [
+          [
+            -1.1,
+            -1.1,
+            1.1,
+            1.1
+          ],
+          [
+            -1.55,
+            -1.54,
+            1.63,
+            1.52
+          ],
+          [
+            -0.81,
+            -0.76,
+            0.79,
+            0.75
+          ]
+        ],
+        "height": 5.19
+      }
+    },
+    {
+      "id": "3863630829/gc_grove",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Group - Small Grove",
+      "workshopId": "3863630829",
+      "modPath": "gc_grove",
+      "footprint": {
+        "boxes": [
+          [
+            -8.6,
+            -8.6,
+            8.6,
+            8.6
+          ],
+          [
+            -5.97,
+            0.07,
+            -1.27,
+            5.05
+          ],
+          [
+            1.29,
+            0.84,
+            5.59,
+            5.43
+          ],
+          [
+            -1.88,
+            -2.42,
+            2.74,
+            1.99
+          ],
+          [
+            -0.99,
+            -2.24,
+            1.79,
+            1.49
+          ],
+          [
+            -5.36,
+            -4.37,
+            -2.98,
+            -1.57
+          ],
+          [
+            2.43,
+            -4.57,
+            6.37,
+            -0.63
+          ],
+          [
+            -7.48,
+            -7.06,
+            7.76,
+            7.17
+          ]
+        ],
+        "height": 7.12
+      }
+    },
+    {
+      "id": "3863630829/gc_gym",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Sport - Outdoor Gym",
+      "workshopId": "3863630829",
+      "modPath": "gc_gym",
+      "footprint": {
+        "boxes": [
+          [
+            -4.5,
+            -4.7,
+            4.5,
+            4.7
+          ],
+          [
+            -4.2,
+            -4.4,
+            4.2,
+            4.4
+          ]
+        ],
+        "height": 2.72
+      }
+    },
+    {
+      "id": "3863630829/gc_hedge",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Garden - Hedge Straight",
+      "workshopId": "3863630829",
+      "modPath": "gc_hedge",
+      "footprint": {
+        "boxes": [
+          [
+            -5.2,
+            -0.65,
+            5.2,
+            0.65
+          ],
+          [
+            -4.98,
+            -0.44,
+            4.97,
+            0.43
+          ],
+          [
+            -4.92,
+            -0.44,
+            4.94,
+            0.44
+          ]
+        ],
+        "height": 1.24
+      }
+    },
+    {
+      "id": "3863630829/gc_hedge_l",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Garden - Hedge Corner",
+      "workshopId": "3863630829",
+      "modPath": "gc_hedge_l",
+      "footprint": {
+        "boxes": [
+          [
+            -3.2,
+            -3.2,
+            3.2,
+            3.2
+          ],
+          [
+            -3,
+            -3,
+            3.02,
+            -2.11
+          ],
+          [
+            -3.01,
+            -2.15,
+            -2.09,
+            3.02
+          ]
+        ],
+        "height": 1.24
+      }
+    },
+    {
+      "id": "3863630829/gc_hosemast",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Fire - Hose Drying Mast",
+      "workshopId": "3863630829",
+      "modPath": "gc_hosemast",
+      "footprint": {
+        "boxes": [
+          [
+            -2.2,
+            -2.2,
+            3.6,
+            2.2
+          ],
+          [
+            -1.6,
+            -1.6,
+            2.69,
+            1.6
+          ]
+        ],
+        "height": 15.6
+      }
+    },
+    {
+      "id": "3863630829/gc_lamp",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Street - Modern Lamp",
+      "workshopId": "3863630829",
+      "modPath": "gc_lamp",
+      "footprint": {
+        "boxes": [
+          [
+            -0.55,
+            -0.55,
+            0.55,
+            0.55
+          ],
+          [
+            -0.36,
+            -0.36,
+            0.36,
+            0.36
+          ]
+        ],
+        "height": 5.04
+      }
+    },
+    {
+      "id": "3863630829/gc_lantern",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Street - Old Park Lantern",
+      "workshopId": "3863630829",
+      "modPath": "gc_lantern",
+      "footprint": {
+        "boxes": [
+          [
+            -0.7,
+            -0.7,
+            0.7,
+            0.7
+          ],
+          [
+            -0.34,
+            -0.3,
+            0.34,
+            0.3
+          ]
+        ],
+        "height": 4.04
+      }
+    },
+    {
+      "id": "3863630829/gc_linden",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Tree - Linden",
+      "workshopId": "3863630829",
+      "modPath": "gc_linden",
+      "footprint": {
+        "boxes": [
+          [
+            -1.35,
+            -1.35,
+            1.35,
+            1.35
+          ],
+          [
+            -2.16,
+            -2.12,
+            2.16,
+            2.01
+          ],
+          [
+            -1.03,
+            -1.08,
+            0.95,
+            1.01
+          ]
+        ],
+        "height": 6.52
+      }
+    },
+    {
+      "id": "3863630829/gc_longbed",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Garden - Long Flower Bed",
+      "workshopId": "3863630829",
+      "modPath": "gc_longbed",
+      "footprint": {
+        "boxes": [
+          [
+            -5,
+            -1.3,
+            5,
+            1.3
+          ],
+          [
+            -4.86,
+            -1.02,
+            2.67,
+            1.11
+          ],
+          [
+            2.01,
+            -1.02,
+            4.81,
+            1.09
+          ]
+        ],
+        "height": 0.6
+      }
+    },
+    {
+      "id": "3863630829/gc_maple",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Tree - Maple",
+      "workshopId": "3863630829",
+      "modPath": "gc_maple",
+      "footprint": {
+        "boxes": [
+          [
+            -1.35,
+            -1.35,
+            1.35,
+            1.35
+          ],
+          [
+            -2.23,
+            -2.27,
+            2.3,
+            2.4
+          ],
+          [
+            -1.04,
+            -1.05,
+            1.06,
+            1.03
+          ]
+        ],
+        "height": 6.1
+      }
+    },
+    {
+      "id": "3863630829/gc_pergola",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Street - Pergola with Wisteria",
+      "workshopId": "3863630829",
+      "modPath": "gc_pergola",
+      "footprint": {
+        "boxes": [
+          [
+            -3.5,
+            -1.9,
+            3.5,
+            1.9
+          ],
+          [
+            -3.3,
+            -1.75,
+            3.3,
+            1.75
+          ],
+          [
+            -3.46,
+            -2.03,
+            3.18,
+            1.9
+          ],
+          [
+            -3.09,
+            -1.7,
+            3.01,
+            1.75
+          ],
+          [
+            -2.4,
+            0.53,
+            2.4,
+            1.16
+          ]
+        ],
+        "height": 3.37
+      }
+    },
+    {
+      "id": "3863630829/gc_picnic",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Street - Picnic Tables",
+      "workshopId": "3863630829",
+      "modPath": "gc_picnic",
+      "footprint": {
+        "boxes": [
+          [
+            -3.3,
+            -2,
+            3.3,
+            2
+          ],
+          [
+            -2.55,
+            -0.95,
+            3.03,
+            1.18
+          ],
+          [
+            -3.26,
+            -1.73,
+            3.15,
+            1.73
+          ]
+        ],
+        "height": 0.96
+      }
+    },
+    {
+      "id": "3863630829/gc_poplar",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Tree - Poplar",
+      "workshopId": "3863630829",
+      "modPath": "gc_poplar",
+      "footprint": {
+        "boxes": [
+          [
+            -1.15,
+            -1.15,
+            1.15,
+            1.15
+          ],
+          [
+            -0.98,
+            -1.1,
+            1.16,
+            0.97
+          ],
+          [
+            -0.89,
+            -0.82,
+            0.85,
+            0.85
+          ]
+        ],
+        "height": 10.57
+      }
+    },
+    {
+      "id": "3863630829/gc_pylon",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Fire - 112 Post",
+      "workshopId": "3863630829",
+      "modPath": "gc_pylon",
+      "footprint": {
+        "boxes": [
+          [
+            -1.1,
+            -0.75,
+            1.1,
+            0.75
+          ],
+          [
+            -0.65,
+            -0.3,
+            0.65,
+            0.3
+          ]
+        ],
+        "height": 3.82
+      }
+    },
+    {
+      "id": "3863630829/gc_recycling",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Street - Recycling Point",
+      "workshopId": "3863630829",
+      "modPath": "gc_recycling",
+      "footprint": {
+        "boxes": [
+          [
+            -2.2,
+            -0.9,
+            2.2,
+            0.9
+          ],
+          [
+            -1.75,
+            -0.4,
+            1.75,
+            0.46
+          ],
+          [
+            -2.06,
+            0.61,
+            2.06,
+            0.72
+          ]
+        ],
+        "height": 1.6
+      }
+    },
+    {
+      "id": "3863630829/gc_rocks",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Garden - Rock Garden",
+      "workshopId": "3863630829",
+      "modPath": "gc_rocks",
+      "footprint": {
+        "boxes": [
+          [
+            -3.2,
+            -2.1,
+            3.2,
+            2.1
+          ],
+          [
+            -2.33,
+            -0.98,
+            2.22,
+            1.14
+          ],
+          [
+            0.05,
+            0.55,
+            0.65,
+            1.15
+          ],
+          [
+            -2.84,
+            -1.36,
+            2.63,
+            1.62
+          ]
+        ],
+        "height": 2.26
+      }
+    },
+    {
+      "id": "3863630829/gc_roundbed",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Garden - Round Flower Bed",
+      "workshopId": "3863630829",
+      "modPath": "gc_roundbed",
+      "footprint": {
+        "boxes": [
+          [
+            -3.1,
+            -3.1,
+            3.1,
+            3.1
+          ],
+          [
+            -2.7,
+            -2.79,
+            2.73,
+            2.67
+          ],
+          [
+            0.33,
+            -0.67,
+            0.69,
+            -0.28
+          ],
+          [
+            -0.78,
+            -0.79,
+            0.82,
+            0.86
+          ]
+        ],
+        "height": 0.89
+      }
+    },
+    {
+      "id": "3863630829/gc_roundbench",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Street - Bench Round a Tree",
+      "workshopId": "3863630829",
+      "modPath": "gc_roundbench",
+      "footprint": {
+        "boxes": [
+          [
+            -2.3,
+            -2.3,
+            2.3,
+            2.3
+          ],
+          [
+            -0.86,
+            -0.86,
+            0.86,
+            0.86
+          ],
+          [
+            -1.48,
+            -1.48,
+            1.48,
+            1.48
+          ],
+          [
+            -1.68,
+            -1.82,
+            1.75,
+            1.87
+          ]
+        ],
+        "height": 5.77
+      }
+    },
+    {
+      "id": "3863630829/gc_sakura",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Tree - Sakura",
+      "workshopId": "3863630829",
+      "modPath": "gc_sakura",
+      "footprint": {
+        "boxes": [
+          [
+            -1.7,
+            -1.7,
+            1.7,
+            1.7
+          ],
+          [
+            -2.35,
+            -2.11,
+            2.13,
+            2.11
+          ],
+          [
+            -1.48,
+            -1.51,
+            1.44,
+            1.46
+          ]
+        ],
+        "height": 5.04
+      }
+    },
+    {
+      "id": "3863630829/gc_spruce",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Tree - Spruce",
+      "workshopId": "3863630829",
+      "modPath": "gc_spruce",
+      "footprint": {
+        "boxes": [
+          [
+            -1.75,
+            -1.75,
+            1.75,
+            1.75
+          ],
+          [
+            -2.17,
+            -2.17,
+            2.17,
+            2.17
+          ],
+          [
+            -1.2,
+            -1.36,
+            0.95,
+            1.36
+          ]
+        ],
+        "height": 7.02
+      }
+    },
+    {
+      "id": "3863630829/gc_spruces",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Group - Spruces",
+      "workshopId": "3863630829",
+      "modPath": "gc_spruces",
+      "footprint": {
+        "boxes": [
+          [
+            -3.8,
+            -3.8,
+            3.8,
+            3.8
+          ],
+          [
+            -3.67,
+            -1.67,
+            0.87,
+            2.87
+          ],
+          [
+            -0.37,
+            -0.97,
+            3.37,
+            2.77
+          ],
+          [
+            -1.18,
+            -2.78,
+            1.78,
+            0.18
+          ],
+          [
+            -2.87,
+            -2.61,
+            2.84,
+            3.25
+          ]
+        ],
+        "height": 7.32
+      }
+    },
+    {
+      "id": "3863630829/gc_thujas",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Tree - Thuja Trio",
+      "workshopId": "3863630829",
+      "modPath": "gc_thujas",
+      "footprint": {
+        "boxes": [
+          [
+            -2.3,
+            -0.9,
+            2.3,
+            0.9
+          ],
+          [
+            -1.95,
+            -0.5,
+            -0.95,
+            0.51
+          ],
+          [
+            -0.61,
+            -0.6,
+            0.6,
+            0.61
+          ],
+          [
+            0.96,
+            -0.49,
+            1.94,
+            0.5
+          ],
+          [
+            -0.91,
+            -0.56,
+            0.9,
+            0.62
+          ]
+        ],
+        "height": 4.51
+      }
+    },
+    {
+      "id": "3863630829/gc_vases",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Garden - Stone Vases",
+      "workshopId": "3863630829",
+      "modPath": "gc_vases",
+      "footprint": {
+        "boxes": [
+          [
+            -1.8,
+            -0.8,
+            1.8,
+            0.8
+          ],
+          [
+            -1.56,
+            -0.56,
+            -0.44,
+            0.57
+          ],
+          [
+            0.43,
+            -0.57,
+            1.58,
+            0.57
+          ]
+        ],
+        "height": 2.03
+      }
+    },
+    {
+      "id": "3863630829/gc_willow",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Green City Tree - Weeping Willow",
+      "workshopId": "3863630829",
+      "modPath": "gc_willow",
+      "footprint": {
+        "boxes": [
+          [
+            -2,
+            -2,
+            2,
+            2
+          ],
+          [
+            -2.93,
+            -2.85,
+            2.93,
+            2.85
+          ],
+          [
+            -2.59,
+            -2.68,
+            2.63,
+            2.09
+          ],
+          [
+            -1.74,
+            -1.63,
+            1.71,
+            1.66
+          ]
+        ],
+        "height": 5.57
+      }
+    }
+  ],
+  "vehicles": []
+}

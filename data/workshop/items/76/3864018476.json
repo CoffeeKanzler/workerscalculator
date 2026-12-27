@@ -1,0 +1,1193 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3864018476",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-27T11:14:40.324Z",
+  "buildings": [
+    {
+      "id": "3864018476/barrack_2",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 40,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.48,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 40
+      },
+      "constructionResources": {
+        "workers": 240,
+        "gravel": 12,
+        "boards": 83,
+        "bricks": 12
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 15 Â· Two-storey barracks",
+      "workshopId": "3864018476",
+      "modPath": "barrack_2",
+      "footprint": {
+        "boxes": [
+          [
+            -12.02,
+            -5.02,
+            12.02,
+            5.02
+          ],
+          [
+            -12.15,
+            -5.14,
+            12.15,
+            5.14
+          ],
+          [
+            -14.24,
+            -5.28,
+            14.24,
+            6.28
+          ],
+          [
+            -12.69,
+            -5.61,
+            12.69,
+            5.61
+          ]
+        ],
+        "height": 10.39
+      }
+    },
+    {
+      "id": "3864018476/barrack_l",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 24,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.45,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 24
+      },
+      "constructionResources": {
+        "workers": 160,
+        "gravel": 10,
+        "boards": 52,
+        "bricks": 8
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 14 Â· Long barracks",
+      "workshopId": "3864018476",
+      "modPath": "barrack_l",
+      "footprint": {
+        "boxes": [
+          [
+            -12.02,
+            -5.02,
+            12.02,
+            5.02
+          ],
+          [
+            -12.15,
+            -5.14,
+            12.15,
+            5.14
+          ],
+          [
+            -14.24,
+            -5.28,
+            14.24,
+            6.28
+          ],
+          [
+            -12.69,
+            -5.61,
+            12.69,
+            5.6
+          ]
+        ],
+        "height": 6.81
+      }
+    },
+    {
+      "id": "3864018476/barrack_s",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 16,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.47,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 16
+      },
+      "constructionResources": {
+        "workers": 92,
+        "gravel": 5,
+        "boards": 29,
+        "bricks": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 13 Â· Small barracks",
+      "workshopId": "3864018476",
+      "modPath": "barrack_s",
+      "footprint": {
+        "boxes": [
+          [
+            -7.52,
+            -4.02,
+            7.52,
+            4.02
+          ],
+          [
+            -7.76,
+            -4.26,
+            7.76,
+            4.26
+          ],
+          [
+            -7.86,
+            -4.35,
+            9.74,
+            5.28
+          ],
+          [
+            -8.19,
+            -4.61,
+            8.19,
+            4.61
+          ]
+        ],
+        "height": 6.56
+      }
+    },
+    {
+      "id": "3864018476/brick",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 24,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.74,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 24
+      },
+      "constructionResources": {
+        "workers": 385,
+        "gravel": 18,
+        "concrete": 32,
+        "boards": 32,
+        "bricks": 144,
+        "steel": 3
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 12 Â· Brick apartments",
+      "workshopId": "3864018476",
+      "modPath": "brick",
+      "footprint": {
+        "boxes": [
+          [
+            -11.17,
+            -5.67,
+            11.17,
+            6.2
+          ],
+          [
+            -11.22,
+            -5.72,
+            11.22,
+            6.32
+          ],
+          [
+            -11.29,
+            -5.79,
+            11.29,
+            8.56
+          ],
+          [
+            -11.41,
+            -5.89,
+            11.41,
+            5.89
+          ]
+        ],
+        "height": 9.27
+      }
+    },
+    {
+      "id": "3864018476/brick_bay",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 24,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.74,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 24
+      },
+      "constructionResources": {
+        "workers": 410,
+        "gravel": 14,
+        "concrete": 28,
+        "boards": 31,
+        "bricks": 164,
+        "steel": 3
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 134 Â· Brick apartments (3F)",
+      "workshopId": "3864018476",
+      "modPath": "brick_bay",
+      "footprint": {
+        "boxes": [
+          [
+            -9.18,
+            -6.39,
+            9.18,
+            4.18
+          ],
+          [
+            -9.2,
+            -6.41,
+            9.2,
+            4.27
+          ],
+          [
+            -9.3,
+            -6.91,
+            9.3,
+            6.91
+          ],
+          [
+            -9.48,
+            -6.7,
+            9.48,
+            3.28
+          ]
+        ],
+        "height": 13.22
+      }
+    },
+    {
+      "id": "3864018476/dorm",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 48,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.51,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 48
+      },
+      "constructionResources": {
+        "workers": 300,
+        "gravel": 15,
+        "boards": 102,
+        "bricks": 15
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 16 Â· Workers' bunkhouse",
+      "workshopId": "3864018476",
+      "modPath": "dorm",
+      "footprint": {
+        "boxes": [
+          [
+            -15.17,
+            -5.17,
+            15.17,
+            6.08
+          ],
+          [
+            -15.2,
+            -5.2,
+            15.2,
+            6.2
+          ],
+          [
+            -15.29,
+            -5.29,
+            15.29,
+            8.44
+          ],
+          [
+            -15.62,
+            -5.61,
+            15.62,
+            6.5
+          ]
+        ],
+        "height": 10.59
+      }
+    },
+    {
+      "id": "3864018476/flats",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 20,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.7,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 20
+      },
+      "constructionResources": {
+        "workers": 280,
+        "gravel": 14,
+        "boards": 92,
+        "bricks": 12
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 11 Â· Wooden apartments",
+      "workshopId": "3864018476",
+      "modPath": "flats",
+      "footprint": {
+        "boxes": [
+          [
+            -12.17,
+            -6.17,
+            12.17,
+            7.42
+          ],
+          [
+            -12.2,
+            -6.2,
+            12.2,
+            7.54
+          ],
+          [
+            -12.29,
+            -6.29,
+            12.29,
+            9.78
+          ],
+          [
+            -12.62,
+            -6.61,
+            12.62,
+            7.8
+          ]
+        ],
+        "height": 11.18
+      }
+    },
+    {
+      "id": "3864018476/flats_gallery",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 20,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.7,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 20
+      },
+      "constructionResources": {
+        "workers": 288,
+        "gravel": 14,
+        "boards": 94,
+        "bricks": 12
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 133 Â· Wooden gallery apartments",
+      "workshopId": "3864018476",
+      "modPath": "flats_gallery",
+      "footprint": {
+        "boxes": [
+          [
+            -12.68,
+            -6.62,
+            12.68,
+            6.13
+          ],
+          [
+            -12.64,
+            -6.66,
+            12.64,
+            4.46
+          ],
+          [
+            -12.71,
+            -6.72,
+            12.71,
+            7.03
+          ],
+          [
+            -13.13,
+            -7.03,
+            13.13,
+            6.5
+          ]
+        ],
+        "height": 10.98
+      }
+    },
+    {
+      "id": "3864018476/izba",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 3,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.61,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 3
+      },
+      "constructionResources": {
+        "workers": 45,
+        "gravel": 2,
+        "boards": 12,
+        "bricks": 2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 01 Â· Log cabin",
+      "workshopId": "3864018476",
+      "modPath": "izba",
+      "footprint": {
+        "boxes": [
+          [
+            -3.08,
+            -4.58,
+            3.08,
+            4.58
+          ],
+          [
+            -3.3,
+            -4.68,
+            3.3,
+            4.81
+          ],
+          [
+            -3.38,
+            -4.72,
+            4.84,
+            4.89
+          ],
+          [
+            -3.56,
+            -5.12,
+            3.56,
+            5.13
+          ]
+        ],
+        "height": 7.22
+      }
+    },
+    {
+      "id": "3864018476/izba_bench",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 3,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.61,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 3
+      },
+      "constructionResources": {
+        "workers": 45,
+        "gravel": 2,
+        "boards": 12,
+        "bricks": 2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 02 Â· Log cabin (bench)",
+      "workshopId": "3864018476",
+      "modPath": "izba_bench",
+      "footprint": {
+        "boxes": [
+          [
+            -2.88,
+            -3.64,
+            2.89,
+            3.64
+          ],
+          [
+            -3.12,
+            -3.93,
+            3.12,
+            3.93
+          ],
+          [
+            -3.19,
+            -3.78,
+            4.77,
+            4.67
+          ],
+          [
+            -3.44,
+            -4.35,
+            3.44,
+            4.35
+          ]
+        ],
+        "height": 6.43
+      }
+    },
+    {
+      "id": "3864018476/izba_porch",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 3,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.61,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 3
+      },
+      "constructionResources": {
+        "workers": 50,
+        "gravel": 2,
+        "boards": 14,
+        "bricks": 2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 04 Â· Log cabin (porch)",
+      "workshopId": "3864018476",
+      "modPath": "izba_porch",
+      "footprint": {
+        "boxes": [
+          [
+            -3.23,
+            -4.18,
+            3.24,
+            4.19
+          ],
+          [
+            -3.47,
+            -4.49,
+            3.47,
+            4.49
+          ],
+          [
+            -3.54,
+            -4.32,
+            5.72,
+            4.49
+          ],
+          [
+            -3.89,
+            -5.47,
+            3.89,
+            4.91
+          ]
+        ],
+        "height": 7.16
+      }
+    },
+    {
+      "id": "3864018476/izba_wood",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 3,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.61,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 3
+      },
+      "constructionResources": {
+        "workers": 47,
+        "gravel": 2,
+        "boards": 13,
+        "bricks": 2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 03 Â· Log cabin (woodpile)",
+      "workshopId": "3864018476",
+      "modPath": "izba_wood",
+      "footprint": {
+        "boxes": [
+          [
+            -3.03,
+            -3.93,
+            3.04,
+            3.94
+          ],
+          [
+            -3.27,
+            -4.24,
+            3.27,
+            4.24
+          ],
+          [
+            -4.92,
+            -4.07,
+            3.34,
+            5.81
+          ],
+          [
+            -3.69,
+            -4.65,
+            3.69,
+            4.65
+          ]
+        ],
+        "height": 6.47
+      }
+    },
+    {
+      "id": "3864018476/pyat_palisade",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 5,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.66,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 5
+      },
+      "constructionResources": {
+        "workers": 63,
+        "gravel": 3,
+        "boards": 18,
+        "bricks": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 07 Â· Large cabin (garden)",
+      "workshopId": "3864018476",
+      "modPath": "pyat_palisade",
+      "footprint": {
+        "boxes": [
+          [
+            -5.04,
+            -3.41,
+            5.04,
+            3.41
+          ],
+          [
+            -5.28,
+            -3.65,
+            5.28,
+            3.65
+          ],
+          [
+            -5.34,
+            -3.71,
+            6.74,
+            5.98
+          ],
+          [
+            -5.63,
+            -4.01,
+            6.95,
+            4.01
+          ]
+        ],
+        "height": 7.07
+      }
+    },
+    {
+      "id": "3864018476/pyat_sled",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 5,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.66,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 5
+      },
+      "constructionResources": {
+        "workers": 60,
+        "gravel": 3,
+        "boards": 17,
+        "bricks": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 06 Â· Large cabin (sled)",
+      "workshopId": "3864018476",
+      "modPath": "pyat_sled",
+      "footprint": {
+        "boxes": [
+          [
+            -4.74,
+            -3.19,
+            4.74,
+            3.19
+          ],
+          [
+            -4.98,
+            -3.43,
+            4.98,
+            3.43
+          ],
+          [
+            -5.04,
+            -3.49,
+            6.44,
+            5.36
+          ],
+          [
+            -5.37,
+            -3.76,
+            6.65,
+            3.76
+          ]
+        ],
+        "height": 7.03
+      }
+    },
+    {
+      "id": "3864018476/pyat_woodhouse",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 5,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.66,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 5
+      },
+      "constructionResources": {
+        "workers": 65,
+        "gravel": 3,
+        "boards": 19,
+        "bricks": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 08 Â· Large cabin (woodshed)",
+      "workshopId": "3864018476",
+      "modPath": "pyat_woodhouse",
+      "footprint": {
+        "boxes": [
+          [
+            -4.55,
+            -3.85,
+            4.55,
+            3.85
+          ],
+          [
+            -4.79,
+            -4.09,
+            4.79,
+            4.09
+          ],
+          [
+            -6.48,
+            -4.15,
+            6.25,
+            4.15
+          ],
+          [
+            -6.58,
+            -4.5,
+            6.55,
+            4.5
+          ]
+        ],
+        "height": 7.68
+      }
+    },
+    {
+      "id": "3864018476/pyatistenok",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 5,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.66,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 5
+      },
+      "constructionResources": {
+        "workers": 60,
+        "gravel": 3,
+        "boards": 17,
+        "bricks": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 05 Â· Large cabin",
+      "workshopId": "3864018476",
+      "modPath": "pyatistenok",
+      "footprint": {
+        "boxes": [
+          [
+            -4.58,
+            -4.58,
+            4.58,
+            4.58
+          ],
+          [
+            -4.8,
+            -4.68,
+            4.8,
+            4.81
+          ],
+          [
+            -4.88,
+            -4.72,
+            6.34,
+            4.89
+          ],
+          [
+            -5.06,
+            -5.12,
+            5.06,
+            5.13
+          ]
+        ],
+        "height": 7.72
+      }
+    },
+    {
+      "id": "3864018476/yard",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 5,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.65,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 5
+      },
+      "constructionResources": {
+        "workers": 72,
+        "gravel": 4,
+        "boards": 24,
+        "bricks": 2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 10 Â· House (covered yard)",
+      "workshopId": "3864018476",
+      "modPath": "yard",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -8.57,
+            3.11,
+            8.58
+          ],
+          [
+            -3.3,
+            -8.59,
+            3.3,
+            8.81
+          ],
+          [
+            -3.38,
+            -9.12,
+            4.84,
+            8.89
+          ],
+          [
+            -3.61,
+            -9.19,
+            3.61,
+            9.19
+          ]
+        ],
+        "height": 7.22
+      }
+    },
+    {
+      "id": "3864018476/yard_elbow",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 6,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.65,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 6
+      },
+      "constructionResources": {
+        "workers": 80,
+        "gravel": 4,
+        "boards": 27,
+        "bricks": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 132 Â· House (corner canopy)",
+      "workshopId": "3864018476",
+      "modPath": "yard_elbow",
+      "footprint": {
+        "boxes": [
+          [
+            -7.37,
+            -5.95,
+            7.52,
+            5.53
+          ],
+          [
+            -7.45,
+            -5.88,
+            7.52,
+            5.78
+          ],
+          [
+            -7.51,
+            -6.16,
+            7.19,
+            5.84
+          ],
+          [
+            -7.78,
+            -6.18,
+            7.78,
+            6.18
+          ]
+        ],
+        "height": 7.68
+      }
+    },
+    {
+      "id": "3864018476/yard_twin",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 6,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.65,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 6
+      },
+      "constructionResources": {
+        "workers": 82,
+        "gravel": 4,
+        "boards": 28,
+        "bricks": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 131 Â· House (side yard)",
+      "workshopId": "3864018476",
+      "modPath": "yard_twin",
+      "footprint": {
+        "boxes": [
+          [
+            -8.4,
+            -4.41,
+            8.04,
+            3.1
+          ],
+          [
+            -8.36,
+            -4.55,
+            8.28,
+            3.24
+          ],
+          [
+            -8.37,
+            -4.61,
+            8.34,
+            4.7
+          ],
+          [
+            -8.62,
+            -4.91,
+            8.62,
+            4.91
+          ]
+        ],
+        "height": 7.07
+      }
+    },
+    {
+      "id": "3864018476/yard_workshop",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 5,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.65,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 5
+      },
+      "constructionResources": {
+        "workers": 62,
+        "gravel": 3,
+        "boards": 20,
+        "bricks": 2
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Lesp 09 Â· House (workshop)",
+      "workshopId": "3864018476",
+      "modPath": "yard_workshop",
+      "footprint": {
+        "boxes": [
+          [
+            -3.14,
+            -8.47,
+            3.14,
+            8.58
+          ],
+          [
+            -3.5,
+            -9.02,
+            3.5,
+            8.81
+          ],
+          [
+            -3.38,
+            -8.45,
+            4.84,
+            8.89
+          ],
+          [
+            -3.6,
+            -9.19,
+            3.6,
+            9.19
+          ]
+        ],
+        "height": 7.22
+      }
+    }
+  ],
+  "vehicles": []
+}
