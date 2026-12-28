@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3865026222",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-28T13:17:38.605Z",
+  "buildings": [
+    {
+      "id": "3865026222/ventilatiegebouw",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Ventilatiegebouw Maastunnel (Rotterdam)",
+      "workshopId": "3865026222",
+      "modPath": "ventilatiegebouw",
+      "footprint": {
+        "boxes": [
+          [
+            -17,
+            -14.6,
+            17,
+            13.5
+          ],
+          [
+            -17.18,
+            -14.15,
+            17.18,
+            13.5
+          ]
+        ],
+        "height": 35.3
+      }
+    }
+  ],
+  "vehicles": []
+}

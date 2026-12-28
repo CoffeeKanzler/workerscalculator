@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3822472000",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-28T13:16:31.745Z",
+  "buildings": [
+    {
+      "id": "3822472000/rural_house#13",
+      "nameId": 6410,
+      "types": [
+        "TYPE_LIVING",
+        "CIVIL_BUILDING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 2,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.7,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 2
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3822472000",
+      "modPath": "rural_house#13",
+      "footprint": {
+        "boxes": [
+          [
+            -4.37,
+            -5.41,
+            4.37,
+            4.37
+          ],
+          [
+            -4.85,
+            -5.61,
+            6.51,
+            4.85
+          ],
+          [
+            -4.4,
+            -6.42,
+            6.28,
+            4.32
+          ],
+          [
+            -4.48,
+            -5.36,
+            4.48,
+            4.39
+          ]
+        ],
+        "height": 7.07
+      }
+    }
+  ],
+  "vehicles": []
+}

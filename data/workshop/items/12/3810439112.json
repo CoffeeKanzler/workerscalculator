@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3810439112",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-28T13:16:31.719Z",
+  "buildings": [
+    {
+      "id": "3810439112/church1",
+      "nameId": 6415,
+      "types": [
+        "TYPE_CHURCH"
+      ],
+      "workers": 5,
+      "professors": 5,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 140,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3810439112",
+      "modPath": "church1",
+      "footprint": {
+        "boxes": [
+          [
+            -21.74,
+            -6.54,
+            12.23,
+            6.46
+          ],
+          [
+            -21.39,
+            -6.29,
+            11.78,
+            6.29
+          ],
+          [
+            -21.18,
+            -5.83,
+            11.71,
+            5.83
+          ],
+          [
+            -21.52,
+            -8.25,
+            13.97,
+            8.25
+          ],
+          [
+            -21.72,
+            -6.29,
+            12.17,
+            6.29
+          ]
+        ],
+        "height": 28.57
+      }
+    }
+  ],
+  "vehicles": []
+}

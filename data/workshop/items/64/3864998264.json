@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3864998264",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-28T13:17:38.595Z",
+  "buildings": [
+    {
+      "id": "3864998264/barbary_2",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 300,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.9,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 300
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Blok Osiedle Barbary (2 klatki)",
+      "workshopId": "3864998264",
+      "modPath": "barbary_2",
+      "footprint": {
+        "boxes": [
+          [
+            -30,
+            -8.5,
+            30,
+            7.07
+          ]
+        ],
+        "height": 38.4
+      }
+    },
+    {
+      "id": "3864998264/barbary_3_niski",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 240,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.9,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 240
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Blok Osiedle Barbary (3 klatki, niski)",
+      "workshopId": "3864998264",
+      "modPath": "barbary_3_niski",
+      "footprint": {
+        "boxes": [
+          [
+            -45,
+            -8.5,
+            45,
+            7.07
+          ]
+        ],
+        "height": 23.4
+      }
+    },
+    {
+      "id": "3864998264/barbary_5_niski",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 400,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.9,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 400
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Blok Osiedle Barbary (5 klatek, niski)",
+      "workshopId": "3864998264",
+      "modPath": "barbary_5_niski",
+      "footprint": {
+        "boxes": [
+          [
+            -75,
+            -8.5,
+            75,
+            7.07
+          ]
+        ],
+        "height": 23.4
+      }
+    },
+    {
+      "id": "3864998264/barbary_6",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 900,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.9,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 900
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Blok Osiedle Barbary (6 klatek)",
+      "workshopId": "3864998264",
+      "modPath": "barbary_6",
+      "footprint": {
+        "boxes": [
+          [
+            -90,
+            -8.5,
+            90,
+            7.07
+          ]
+        ],
+        "height": 38.4
+      }
+    }
+  ],
+  "vehicles": []
+}

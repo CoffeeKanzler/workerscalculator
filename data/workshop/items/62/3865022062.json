@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3865022062",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-28T13:17:38.603Z",
+  "buildings": [
+    {
+      "id": "3865022062/schielandshuis",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 5,
+      "qualityOfLiving": null,
+      "attractiveScore": 3.5,
+      "storages": {},
+      "constructionResources": {
+        "workers": 5600,
+        "concrete": 410,
+        "gravel": 340,
+        "asphalt": 60,
+        "steel": 95,
+        "bricks": 480,
+        "boards": 140
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Schielandshuis (Museum)",
+      "workshopId": "3865022062",
+      "modPath": "schielandshuis",
+      "footprint": {
+        "boxes": [
+          [
+            -12.5,
+            -11.35,
+            12.5,
+            11
+          ],
+          [
+            -7.22,
+            -13.65,
+            7.22,
+            -11.35
+          ],
+          [
+            -13,
+            -12,
+            13,
+            11.5
+          ],
+          [
+            -12.9,
+            -11.8,
+            12.9,
+            11.4
+          ],
+          [
+            -13.17,
+            -18.17,
+            13.17,
+            11.6
+          ],
+          [
+            -15,
+            -19,
+            15,
+            15
+          ]
+        ],
+        "height": 23.35
+      }
+    }
+  ],
+  "vehicles": []
+}

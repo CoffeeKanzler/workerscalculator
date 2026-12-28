@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3865024786",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-28T13:17:38.604Z",
+  "buildings": [
+    {
+      "id": "3865024786/dutchpub",
+      "nameId": null,
+      "types": [
+        "TYPE_PUB"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 12,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 1880,
+        "concrete": 25,
+        "gravel": 45,
+        "bricks": 175,
+        "boards": 69,
+        "steel": 16
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Redtown People's Pub",
+      "workshopId": "3865024786",
+      "modPath": "dutchpub",
+      "footprint": {
+        "boxes": [
+          [
+            -10.5,
+            -2.56,
+            -1.9,
+            12
+          ],
+          [
+            -2,
+            -2.56,
+            4.5,
+            12
+          ],
+          [
+            4.5,
+            -2.56,
+            10.5,
+            12
+          ],
+          [
+            -10.5,
+            -0.25,
+            10.5,
+            12
+          ],
+          [
+            -10.5,
+            -5.8,
+            10.5,
+            17
+          ]
+        ],
+        "height": 22.3
+      }
+    }
+  ],
+  "vehicles": []
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3864996204",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-28T13:17:38.594Z",
+  "buildings": [
+    {
+      "id": "3864996204/grotekerk",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 15,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 10,
+      "qualityOfLiving": null,
+      "attractiveScore": 3.5,
+      "storages": {},
+      "constructionResources": {
+        "workers": 6600,
+        "concrete": 470,
+        "gravel": 340,
+        "asphalt": 40,
+        "steel": 150,
+        "bricks": 820,
+        "boards": 200
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Grote Kerk Overschie",
+      "workshopId": "3864996204",
+      "modPath": "grotekerk",
+      "footprint": {
+        "boxes": [
+          [
+            -20.3,
+            -17.7,
+            17.3,
+            18.3
+          ],
+          [
+            -20,
+            -17.4,
+            17,
+            18
+          ],
+          [
+            -22.88,
+            -18.7,
+            17.61,
+            18.27
+          ],
+          [
+            -22,
+            -11,
+            -13,
+            -2
+          ],
+          [
+            -21.1,
+            -10.1,
+            -13.9,
+            -2.9
+          ],
+          [
+            -27,
+            -28,
+            25,
+            25
+          ],
+          [
+            -26.6,
+            -27.05,
+            21.5,
+            22.55
+          ]
+        ],
+        "height": 48.95
+      }
+    }
+  ],
+  "vehicles": []
+}

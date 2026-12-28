@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3864701219",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-28T13:17:38.583Z",
+  "buildings": [
+    {
+      "id": "3864701219/chineseboot",
+      "nameId": null,
+      "types": [
+        "TYPE_PUB"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 60,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 7900,
+        "gravel": 160,
+        "concrete": 190,
+        "steel": 570,
+        "bricks": 470,
+        "boards": 380
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Chinese Boot - New Ocean Paradise",
+      "workshopId": "3864701219",
+      "modPath": "chineseboot",
+      "footprint": {
+        "boxes": [
+          [
+            -12.15,
+            -33.15,
+            12.15,
+            33.15
+          ],
+          [
+            -11.78,
+            -31.78,
+            11.78,
+            31.78
+          ],
+          [
+            -13.7,
+            -32.06,
+            13.65,
+            32.06
+          ],
+          [
+            -14.28,
+            -35.44,
+            14.28,
+            35.44
+          ],
+          [
+            -10.66,
+            -30.26,
+            10.66,
+            30.26
+          ],
+          [
+            -23.16,
+            -3.42,
+            -11.94,
+            7.42
+          ]
+        ],
+        "height": 17.7
+      }
+    }
+  ],
+  "vehicles": []
+}

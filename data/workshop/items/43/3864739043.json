@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3864739043",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-28T13:17:38.584Z",
+  "buildings": [
+    {
+      "id": "3864739043/new_orleans",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 600,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.9,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 600
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "New Orleans (Rotterdam)",
+      "workshopId": "3864739043",
+      "modPath": "new_orleans",
+      "footprint": {
+        "boxes": [
+          [
+            -39,
+            -17,
+            38.9,
+            16
+          ],
+          [
+            -39,
+            -16,
+            38.85,
+            19.5
+          ]
+        ],
+        "height": 163.1
+      }
+    }
+  ],
+  "vehicles": []
+}

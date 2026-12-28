@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3864436246",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-28T13:16:31.891Z",
+  "buildings": [
+    {
+      "id": "3864436246/MOORWERK_WZ_35",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "MOORWERK_Wohnmodul",
+      "workshopId": "3864436246",
+      "modPath": "MOORWERK_WZ_35",
+      "footprint": {
+        "boxes": [
+          [
+            -3.25,
+            -2.35,
+            3,
+            2.36
+          ],
+          [
+            -1.89,
+            -1.78,
+            2.43,
+            1.5
+          ],
+          [
+            -1.79,
+            -1.68,
+            2.32,
+            1.39
+          ],
+          [
+            -3.11,
+            -2.13,
+            2.96,
+            1.96
+          ]
+        ],
+        "height": 4.64
+      }
+    }
+  ],
+  "vehicles": []
+}

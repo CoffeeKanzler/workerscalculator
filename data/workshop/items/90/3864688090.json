@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3864688090",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-28T13:17:38.582Z",
+  "buildings": [
+    {
+      "id": "3864688090/delftse_poort",
+      "nameId": null,
+      "types": [
+        "TYPE_CITYHALL"
+      ],
+      "workers": 150,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Delftse Poort (Rotterdam)",
+      "workshopId": "3864688090",
+      "modPath": "delftse_poort",
+      "footprint": {
+        "boxes": [
+          [
+            -54,
+            -40,
+            40,
+            42
+          ],
+          [
+            -54,
+            -40,
+            40.1,
+            35.15
+          ]
+        ],
+        "height": 153.6
+      }
+    }
+  ],
+  "vehicles": []
+}
