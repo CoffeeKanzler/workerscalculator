@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863641958",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-29T12:40:35.207Z",
+  "buildings": [
+    {
+      "id": "3863641958/rural_administration_2",
+      "nameId": 13500,
+      "types": [
+        "TYPE_CITYHALL"
+      ],
+      "workers": 4,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3863641958",
+      "modPath": "rural_administration_2",
+      "footprint": {
+        "boxes": [
+          [
+            -6.52,
+            -3.32,
+            6.52,
+            3.32
+          ],
+          [
+            -6.69,
+            -3.47,
+            6.68,
+            3.56
+          ],
+          [
+            -7.23,
+            -4.83,
+            7.23,
+            5.98
+          ],
+          [
+            -6.6,
+            -5.27,
+            6.6,
+            7.14
+          ]
+        ],
+        "height": 7.56
+      }
+    },
+    {
+      "id": "3863641958/rural_administration_2_police",
+      "nameId": 9073,
+      "types": [
+        "TYPE_POLICE_STATION"
+      ],
+      "workers": 2,
+      "professors": 2,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3863641958",
+      "modPath": "rural_administration_2_police",
+      "footprint": {
+        "boxes": [
+          [
+            -6.52,
+            -3.32,
+            6.52,
+            3.32
+          ],
+          [
+            -6.69,
+            -3.47,
+            6.68,
+            3.56
+          ],
+          [
+            -7.23,
+            -4.83,
+            7.23,
+            5.98
+          ],
+          [
+            -6.6,
+            -5.27,
+            6.6,
+            7.14
+          ]
+        ],
+        "height": 7.56
+      }
+    },
+    {
+      "id": "3863641958/rural_administration_2_secretpolice",
+      "nameId": 6266,
+      "types": [
+        "TYPE_SECRET_POLICE"
+      ],
+      "workers": 0,
+      "professors": 4,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3863641958",
+      "modPath": "rural_administration_2_secretpolice",
+      "footprint": {
+        "boxes": [
+          [
+            -6.52,
+            -3.32,
+            6.52,
+            3.32
+          ],
+          [
+            -6.69,
+            -3.47,
+            6.68,
+            3.56
+          ],
+          [
+            -7.23,
+            -4.83,
+            7.23,
+            5.98
+          ],
+          [
+            -6.6,
+            -5.27,
+            6.6,
+            7.14
+          ]
+        ],
+        "height": 7.56
+      }
+    }
+  ],
+  "vehicles": []
+}

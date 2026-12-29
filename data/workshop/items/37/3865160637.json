@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3865160637",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-29T12:40:35.249Z",
+  "buildings": [
+    {
+      "id": "3865160637/zanieczyszczenia",
+      "nameId": 6313,
+      "types": [
+        "TYPE_POLLUTION_METER"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3865160637",
+      "modPath": "zanieczyszczenia",
+      "footprint": {
+        "boxes": [
+          [
+            -7.26,
+            -6.46,
+            7.48,
+            5.49
+          ],
+          [
+            -7.3,
+            -6.49,
+            7.52,
+            8.3
+          ],
+          [
+            -6.43,
+            1.85,
+            -3.16,
+            8.3
+          ],
+          [
+            -5.93,
+            -5.76,
+            0.97,
+            4.67
+          ]
+        ],
+        "height": 11.68
+      }
+    }
+  ],
+  "vehicles": []
+}

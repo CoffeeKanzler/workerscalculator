@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3865143077",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-29T12:40:35.244Z",
+  "buildings": [
+    {
+      "id": "3865143077/uscapitol",
+      "nameId": null,
+      "types": [
+        "TYPE_CITYHALL"
+      ],
+      "workers": 100,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 38000,
+        "concrete": 6200,
+        "gravel": 3000,
+        "asphalt": 400,
+        "steel": 1550,
+        "prefabpanels": 900,
+        "bricks": 2200,
+        "boards": 650
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "US Capitol",
+      "workshopId": "3865143077",
+      "modPath": "uscapitol",
+      "footprint": {
+        "boxes": [
+          [
+            -53.6,
+            -50,
+            53.6,
+            36
+          ],
+          [
+            -116,
+            -40.1,
+            -52.4,
+            42
+          ],
+          [
+            52.4,
+            -40.1,
+            116,
+            42
+          ],
+          [
+            -22,
+            -17,
+            22,
+            27
+          ],
+          [
+            -115.74,
+            -40.05,
+            115.74,
+            42.05
+          ],
+          [
+            -101.7,
+            -74,
+            101.7,
+            29.4
+          ],
+          [
+            -115.4,
+            -40.9,
+            114.4,
+            39.4
+          ],
+          [
+            71.6,
+            -40.9,
+            115.4,
+            39.4
+          ]
+        ],
+        "height": 88.6
+      }
+    }
+  ],
+  "vehicles": []
+}

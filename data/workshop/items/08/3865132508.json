@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3865132508",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-29T12:40:35.242Z",
+  "buildings": [
+    {
+      "id": "3865132508/rt70",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 7800,
+        "concrete": 850,
+        "gravel": 350,
+        "steel": 670,
+        "bricks": 200,
+        "mcomponents": 40,
+        "ecomponents": 25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "RT-70 Radio Telescope",
+      "workshopId": "3865132508",
+      "modPath": "rt70",
+      "footprint": {
+        "boxes": [
+          [
+            -14.6,
+            -15.7,
+            14.6,
+            14.6
+          ],
+          [
+            -10.2,
+            -10.2,
+            10.2,
+            11.2
+          ],
+          [
+            -4.85,
+            -8,
+            4.85,
+            10.93
+          ],
+          [
+            -24,
+            -25.16,
+            24,
+            8.88
+          ],
+          [
+            -24.3,
+            -25.46,
+            24.3,
+            9.44
+          ],
+          [
+            -12.26,
+            -18.09,
+            12.26,
+            3.27
+          ]
+        ],
+        "height": 57.46
+      }
+    }
+  ],
+  "vehicles": []
+}

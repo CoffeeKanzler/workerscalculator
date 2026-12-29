@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3865725890",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-29T12:40:35.295Z",
+  "buildings": [
+    {
+      "id": "3865725890/cologne_cathedral",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 90,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 15,
+      "qualityOfLiving": null,
+      "attractiveScore": 5,
+      "storages": {},
+      "constructionResources": {
+        "workers": 30000,
+        "concrete": 4200,
+        "gravel": 2300,
+        "asphalt": 300,
+        "steel": 1490,
+        "bricks": 3800,
+        "boards": 600
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Cologne Cathedral",
+      "workshopId": "3865725890",
+      "modPath": "cologne_cathedral",
+      "footprint": {
+        "boxes": [
+          [
+            -33.6,
+            -74.6,
+            33.6,
+            -45.26
+          ],
+          [
+            -5.8,
+            -72.14,
+            32.3,
+            -45.86
+          ],
+          [
+            -31.24,
+            -72.24,
+            30.14,
+            -45.76
+          ],
+          [
+            4.76,
+            -71.14,
+            31.24,
+            -46.54
+          ],
+          [
+            -26.5,
+            -67.5,
+            26.5,
+            -50.5
+          ],
+          [
+            -23.48,
+            -69.03,
+            23.48,
+            -7.86
+          ],
+          [
+            -23.48,
+            21.76,
+            23.48,
+            73.03
+          ],
+          [
+            -20.78,
+            51.81,
+            -16.82,
+            60.18
+          ],
+          [
+            -42.77,
+            -8.85,
+            42.77,
+            22.85
+          ],
+          [
+            -40.27,
+            -55.16,
+            40.27,
+            72.54
+          ],
+          [
+            -43.4,
+            -48,
+            43.4,
+            74.4
+          ],
+          [
+            -5.73,
+            1.27,
+            5.73,
+            12.73
+          ],
+          [
+            -38.66,
+            30,
+            -22.5,
+            46
+          ]
+        ],
+        "height": 157.11
+      }
+    }
+  ],
+  "vehicles": []
+}

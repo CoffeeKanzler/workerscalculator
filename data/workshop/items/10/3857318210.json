@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3857318210",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-29T12:40:35.182Z",
+  "buildings": [
+    {
+      "id": "3857318210/rural_baths2",
+      "nameId": 6271,
+      "types": [
+        "TYPE_SPORT"
+      ],
+      "workers": 2,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": null,
+      "attractiveScore": 2,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3857318210",
+      "modPath": "rural_baths2",
+      "footprint": {
+        "boxes": [
+          [
+            -3.14,
+            -2.6,
+            9.72,
+            2.6
+          ],
+          [
+            3.12,
+            0.61,
+            6.26,
+            1.9
+          ],
+          [
+            -3.5,
+            -2.75,
+            9.9,
+            2.75
+          ],
+          [
+            -2.18,
+            -2.47,
+            8.87,
+            2.5
+          ],
+          [
+            -4.15,
+            -3.58,
+            10.11,
+            3.58
+          ]
+        ],
+        "height": 5.79
+      }
+    }
+  ],
+  "vehicles": []
+}

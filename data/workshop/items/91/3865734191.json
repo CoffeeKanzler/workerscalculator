@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3865734191",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-29T12:40:35.298Z",
+  "buildings": [
+    {
+      "id": "3865734191/frauenkirche",
+      "nameId": null,
+      "types": [
+        "TYPE_CHURCH"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 150,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 27800,
+        "concrete": 700,
+        "gravel": 900,
+        "bricks": 6800,
+        "boards": 1200,
+        "steel": 650
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Frauenkirche",
+      "workshopId": "3865734191",
+      "modPath": "frauenkirche",
+      "footprint": {
+        "boxes": [
+          [
+            -28,
+            -70,
+            28,
+            62
+          ],
+          [
+            -20.5,
+            -50.68,
+            20.5,
+            55.5
+          ],
+          [
+            -20.85,
+            -54.9,
+            20.85,
+            -38.6
+          ],
+          [
+            -19.45,
+            -53.5,
+            19.45,
+            -40
+          ],
+          [
+            -20,
+            -51.9,
+            20,
+            55
+          ],
+          [
+            -19.7,
+            -53.75,
+            19.7,
+            -39.75
+          ],
+          [
+            -19.84,
+            -53.89,
+            19.84,
+            53.58
+          ],
+          [
+            -20.75,
+            -54.75,
+            20.75,
+            55.75
+          ],
+          [
+            -21.18,
+            -54.7,
+            21.18,
+            56.05
+          ],
+          [
+            -25.35,
+            -64.35,
+            25.35,
+            56.35
+          ]
+        ],
+        "height": 100.43
+      }
+    }
+  ],
+  "vehicles": []
+}
