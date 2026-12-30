@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3865747821",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-30T11:57:48.224Z",
+  "buildings": [
+    {
+      "id": "3865747821/praguecastle",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 120,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 30,
+      "qualityOfLiving": null,
+      "attractiveScore": 4.8,
+      "storages": {},
+      "constructionResources": {
+        "workers": 41500,
+        "concrete": 5300,
+        "gravel": 3000,
+        "asphalt": 700,
+        "steel": 1800,
+        "bricks": 3200,
+        "boards": 660
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Prague Castle",
+      "workshopId": "3865747821",
+      "modPath": "praguecastle",
+      "footprint": {
+        "boxes": [
+          [
+            -200.94,
+            -60.09,
+            0.07,
+            86.1
+          ],
+          [
+            -66.28,
+            4.17,
+            8.88,
+            42.17
+          ],
+          [
+            -74.28,
+            -2.83,
+            -41.28,
+            36.67
+          ],
+          [
+            -25.03,
+            -45.74,
+            200.98,
+            76.1
+          ],
+          [
+            -200.79,
+            -59.93,
+            70.2,
+            85.95
+          ],
+          [
+            -221.25,
+            -84.13,
+            222.25,
+            111.8
+          ],
+          [
+            24.91,
+            -31.86,
+            200.17,
+            54.05
+          ],
+          [
+            -67.14,
+            -18.46,
+            195.29,
+            74.68
+          ],
+          [
+            -60.81,
+            4.39,
+            -3.43,
+            41.95
+          ],
+          [
+            -42.57,
+            3.35,
+            13.85,
+            41.95
+          ],
+          [
+            -75.76,
+            1.54,
+            -4.28,
+            44.81
+          ],
+          [
+            -75.76,
+            -3.08,
+            -44.21,
+            38.12
+          ],
+          [
+            -217.92,
+            -33.96,
+            209.55,
+            64.43
+          ]
+        ],
+        "height": 75.4
+      }
+    }
+  ],
+  "vehicles": []
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3863204808",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-30T11:57:48.220Z",
+  "buildings": [
+    {
+      "id": "3863204808/rural_school4",
+      "nameId": 6252,
+      "types": [
+        "TYPE_SCHOOL"
+      ],
+      "workers": 8,
+      "professors": 8,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 20,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3863204808",
+      "modPath": "rural_school4",
+      "footprint": {
+        "boxes": [
+          [
+            -14.96,
+            -17.05,
+            14.96,
+            6.57
+          ],
+          [
+            -15,
+            -17.1,
+            15,
+            6.6
+          ],
+          [
+            -16.72,
+            -17.54,
+            16.72,
+            7.04
+          ],
+          [
+            -16.79,
+            -17.21,
+            16.79,
+            8.58
+          ]
+        ],
+        "height": 9.09
+      }
+    }
+  ],
+  "vehicles": []
+}

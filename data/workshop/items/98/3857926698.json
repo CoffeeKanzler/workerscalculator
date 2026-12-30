@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3857926698",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-30T11:57:48.201Z",
+  "buildings": [
+    {
+      "id": "3857926698/rural_kindergarten5",
+      "nameId": 6251,
+      "types": [
+        "TYPE_KINDERGARTEN"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 5,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "workshopId": "3857926698",
+      "modPath": "rural_kindergarten5",
+      "footprint": {
+        "boxes": [
+          [
+            -13.79,
+            -6.38,
+            13.77,
+            6.38
+          ],
+          [
+            -13.48,
+            -6.13,
+            13.48,
+            6.14
+          ],
+          [
+            -14.77,
+            -7.67,
+            14.77,
+            7.23
+          ],
+          [
+            -15.53,
+            -7.83,
+            15.53,
+            8.29
+          ]
+        ],
+        "height": 10.42
+      }
+    }
+  ],
+  "vehicles": []
+}

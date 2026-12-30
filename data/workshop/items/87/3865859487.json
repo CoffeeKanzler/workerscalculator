@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3865859487",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-30T11:57:48.229Z",
+  "buildings": [
+    {
+      "id": "3865859487/bursa_zsme",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING",
+        "SUBTYPE_HOSTEL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 80,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 80
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Bursa ZSME ze stolowka",
+      "workshopId": "3865859487",
+      "modPath": "bursa_zsme",
+      "footprint": {
+        "boxes": [
+          [
+            -20,
+            -40,
+            21.6,
+            39.2
+          ]
+        ],
+        "height": 21
+      }
+    },
+    {
+      "id": "3865859487/ckp_zywiec",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_TECHNICAL"
+      ],
+      "workers": 35,
+      "professors": 40,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Centrum Ksztalcenia Praktycznego",
+      "workshopId": "3865859487",
+      "modPath": "ckp_zywiec",
+      "footprint": {
+        "boxes": [
+          [
+            -32,
+            -28,
+            34.35,
+            28
+          ]
+        ],
+        "height": 11.93
+      }
+    },
+    {
+      "id": "3865859487/hala_sportowa",
+      "nameId": null,
+      "types": [
+        "TYPE_SPORT"
+      ],
+      "workers": 4,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 15,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Hala sportowa ZSME",
+      "workshopId": "3865859487",
+      "modPath": "hala_sportowa",
+      "footprint": {
+        "boxes": [
+          [
+            -13.13,
+            -20,
+            14,
+            29.2
+          ]
+        ],
+        "height": 12.43
+      }
+    },
+    {
+      "id": "3865859487/kompleks_sportowy",
+      "nameId": null,
+      "types": [
+        "TYPE_SPORT"
+      ],
+      "workers": 3,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 20,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Kompleks sportowy ZSME",
+      "workshopId": "3865859487",
+      "modPath": "kompleks_sportowy",
+      "footprint": {
+        "boxes": [
+          [
+            -33.1,
+            -27,
+            34,
+            26.8
+          ],
+          [
+            -32.95,
+            -20.25,
+            31.55,
+            26.65
+          ]
+        ],
+        "height": 4.72
+      }
+    },
+    {
+      "id": "3865859487/szkola_zsme",
+      "nameId": null,
+      "types": [
+        "TYPE_SCHOOL"
+      ],
+      "workers": 12,
+      "professors": 20,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 12,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Technikum ZSME",
+      "workshopId": "3865859487",
+      "modPath": "szkola_zsme",
+      "footprint": {
+        "boxes": [
+          [
+            -10.15,
+            -30.15,
+            8.31,
+            30.15
+          ]
+        ],
+        "height": 14.81
+      }
+    }
+  ],
+  "vehicles": []
+}

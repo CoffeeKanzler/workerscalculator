@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3865967935",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-30T11:57:48.251Z",
+  "buildings": [
+    {
+      "id": "3865967935/costanera",
+      "nameId": null,
+      "types": [
+        "TYPE_CITYHALL"
+      ],
+      "workers": 200,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 16000,
+        "gravel": 300,
+        "asphalt": 80,
+        "concrete": 2790,
+        "steel": 800,
+        "boards": 140,
+        "ecomponents": 12
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Costanera Center - Gran Torre Santiago",
+      "workshopId": "3865967935",
+      "modPath": "costanera",
+      "footprint": {
+        "boxes": [
+          [
+            -41,
+            -42,
+            41,
+            42
+          ],
+          [
+            -26.75,
+            -26.75,
+            26.75,
+            31.6
+          ],
+          [
+            -25.44,
+            -25.44,
+            25.44,
+            25.44
+          ],
+          [
+            -20.81,
+            -20.81,
+            20.81,
+            20.81
+          ]
+        ],
+        "height": 300
+      }
+    }
+  ],
+  "vehicles": []
+}
