@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3867148382",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2026-12-31T12:25:46.735Z",
+  "buildings": [
+    {
+      "id": "3867148382/Unimo",
+      "nameId": null,
+      "types": [
+        "CIVIL_BUILDING",
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 100,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.55,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 100
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Unimo",
+      "workshopId": "3867148382",
+      "modPath": "Unimo",
+      "footprint": {
+        "boxes": [
+          [
+            -6.5,
+            -25.5,
+            -2.5,
+            -18.5
+          ],
+          [
+            -6.55,
+            -18.51,
+            6.55,
+            18.5
+          ],
+          [
+            -1.1,
+            -20.1,
+            6.08,
+            20
+          ]
+        ],
+        "height": 6.6
+      }
+    }
+  ],
+  "vehicles": []
+}
