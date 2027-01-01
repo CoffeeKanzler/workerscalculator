@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3867212255",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-01T12:55:53.382Z",
+  "buildings": [
+    {
+      "id": "3867212255/monument_shevchenko_kharkiv",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Monument to Taras Shevchenko, Kharkiv",
+      "workshopId": "3867212255",
+      "modPath": "monument_shevchenko_kharkiv",
+      "footprint": {
+        "boxes": [
+          [
+            -1.49,
+            -1.78,
+            1.54,
+            0.85
+          ],
+          [
+            -1.33,
+            -1.6,
+            1.38,
+            0.76
+          ],
+          [
+            0.3,
+            -1.25,
+            1.24,
+            0.33
+          ],
+          [
+            -0.73,
+            -0.8,
+            0.69,
+            0.91
+          ],
+          [
+            -1.1,
+            -1.11,
+            1.37,
+            0.74
+          ],
+          [
+            -0.76,
+            -0.87,
+            0.62,
+            0.25
+          ],
+          [
+            -0.91,
+            -1.55,
+            0.91,
+            -0.06
+          ],
+          [
+            -0.31,
+            -0.85,
+            0.42,
+            0.05
+          ]
+        ],
+        "height": 16.5
+      }
+    }
+  ],
+  "vehicles": []
+}

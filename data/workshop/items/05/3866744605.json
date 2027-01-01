@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3866744605",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-01T12:55:53.122Z",
+  "buildings": [
+    {
+      "id": "3866744605/derzhprom",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 100,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 6,
+      "qualityOfLiving": null,
+      "attractiveScore": 5,
+      "storages": {},
+      "constructionResources": {
+        "concrete": 1350,
+        "gravel": 300,
+        "asphalt": 240,
+        "workers": 13000,
+        "steel": 520,
+        "boards": 150,
+        "bricks": 120
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Derzhprom Museum, Kharkiv",
+      "workshopId": "3866744605",
+      "modPath": "derzhprom",
+      "footprint": {
+        "boxes": [
+          [
+            -152.23,
+            -58.05,
+            144.82,
+            58.04
+          ],
+          [
+            -83.81,
+            -29.99,
+            83.81,
+            55.72
+          ],
+          [
+            -151.98,
+            -58.97,
+            144.57,
+            57.83
+          ],
+          [
+            28,
+            7.26,
+            35.66,
+            17.28
+          ],
+          [
+            -149.82,
+            -53.64,
+            142.21,
+            53.11
+          ],
+          [
+            -152.23,
+            -58.04,
+            144.81,
+            58.04
+          ],
+          [
+            -54.31,
+            -25.07,
+            54.31,
+            57.98
+          ],
+          [
+            54.03,
+            -53.92,
+            144.74,
+            46.71
+          ],
+          [
+            -152.15,
+            -57.97,
+            -54.03,
+            46.71
+          ]
+        ],
+        "height": 108.5
+      }
+    }
+  ],
+  "vehicles": []
+}

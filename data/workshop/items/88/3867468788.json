@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3867468788",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-01T12:55:53.413Z",
+  "buildings": [
+    {
+      "id": "3867468788/sobor_church",
+      "nameId": null,
+      "types": [
+        "TYPE_CHURCH"
+      ],
+      "workers": 10,
+      "professors": 10,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 400,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "gravel": 85,
+        "concrete": 102,
+        "bricks": 705,
+        "workers": 1940,
+        "steel": 60,
+        "boards": 75
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Annunciation Cathedral, Kharkiv (church)",
+      "workshopId": "3867468788",
+      "modPath": "sobor_church",
+      "footprint": {
+        "boxes": [
+          [
+            -18.05,
+            -19.32,
+            18.05,
+            19.32
+          ],
+          [
+            -45.15,
+            -17.21,
+            18.21,
+            17.21
+          ],
+          [
+            -35.75,
+            -17.75,
+            16.26,
+            17.75
+          ],
+          [
+            -16.74,
+            -15.64,
+            16.74,
+            15.64
+          ],
+          [
+            -37.35,
+            -19.22,
+            27.9,
+            19.22
+          ],
+          [
+            -35.75,
+            -19.34,
+            27.95,
+            19.34
+          ],
+          [
+            -33.72,
+            -3.22,
+            -27.28,
+            3.22
+          ],
+          [
+            -39.66,
+            -21.8,
+            14.9,
+            21.9
+          ],
+          [
+            -16.8,
+            -11.58,
+            27.65,
+            11.58
+          ],
+          [
+            -17.6,
+            -18.8,
+            17.65,
+            18.8
+          ],
+          [
+            -35.95,
+            -17.95,
+            -15.6,
+            17.95
+          ],
+          [
+            -37.86,
+            -9.64,
+            -23.21,
+            9.64
+          ]
+        ],
+        "height": 81
+      }
+    },
+    {
+      "id": "3867468788/sobor_church_gate",
+      "nameId": null,
+      "types": [
+        "TYPE_CHURCH"
+      ],
+      "workers": 10,
+      "professors": 10,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 400,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "gravel": 85,
+        "concrete": 102,
+        "bricks": 706,
+        "workers": 1945,
+        "steel": 60,
+        "boards": 75
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Annunciation Cathedral, Kharkiv (church, with gate)",
+      "workshopId": "3867468788",
+      "modPath": "sobor_church_gate",
+      "footprint": {
+        "boxes": [
+          [
+            -18.05,
+            -19.32,
+            18.05,
+            19.32
+          ],
+          [
+            -45.15,
+            -17.21,
+            18.21,
+            17.21
+          ],
+          [
+            33.85,
+            -24.65,
+            36.4,
+            -11.75
+          ],
+          [
+            -35.75,
+            -17.75,
+            16.26,
+            17.75
+          ],
+          [
+            -16.74,
+            -15.64,
+            16.74,
+            15.64
+          ],
+          [
+            -37.35,
+            -19.22,
+            27.9,
+            19.22
+          ],
+          [
+            -35.75,
+            -19.34,
+            27.95,
+            19.34
+          ],
+          [
+            -33.72,
+            -3.22,
+            -27.28,
+            3.22
+          ],
+          [
+            -39.66,
+            -21.8,
+            14.9,
+            21.9
+          ],
+          [
+            -16.8,
+            -11.58,
+            27.65,
+            11.58
+          ],
+          [
+            -17.6,
+            -18.8,
+            17.65,
+            18.8
+          ],
+          [
+            -35.95,
+            -17.95,
+            -15.6,
+            17.95
+          ],
+          [
+            -37.86,
+            -9.64,
+            -23.21,
+            9.64
+          ]
+        ],
+        "height": 81
+      }
+    },
+    {
+      "id": "3867468788/sobor_museum",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 400,
+      "qualityOfLiving": null,
+      "attractiveScore": 5,
+      "storages": {},
+      "constructionResources": {
+        "gravel": 85,
+        "concrete": 102,
+        "bricks": 705,
+        "workers": 1940,
+        "steel": 60,
+        "boards": 75
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Annunciation Cathedral, Kharkiv (museum)",
+      "workshopId": "3867468788",
+      "modPath": "sobor_museum",
+      "footprint": {
+        "boxes": [
+          [
+            -18.05,
+            -19.32,
+            18.05,
+            19.32
+          ],
+          [
+            -45.15,
+            -17.21,
+            18.21,
+            17.21
+          ],
+          [
+            -35.75,
+            -17.75,
+            16.26,
+            17.75
+          ],
+          [
+            -16.74,
+            -15.64,
+            16.74,
+            15.64
+          ],
+          [
+            -37.35,
+            -19.22,
+            27.9,
+            19.22
+          ],
+          [
+            -35.75,
+            -19.34,
+            27.95,
+            19.34
+          ],
+          [
+            -33.72,
+            -3.22,
+            -27.28,
+            3.22
+          ],
+          [
+            -39.66,
+            -21.8,
+            14.9,
+            21.9
+          ],
+          [
+            -16.8,
+            -11.58,
+            27.65,
+            11.58
+          ],
+          [
+            -17.6,
+            -18.8,
+            17.65,
+            18.8
+          ],
+          [
+            -35.95,
+            -17.95,
+            -15.6,
+            17.95
+          ],
+          [
+            -37.86,
+            -9.64,
+            -23.21,
+            9.64
+          ]
+        ],
+        "height": 81
+      }
+    },
+    {
+      "id": "3867468788/sobor_museum_gate",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 400,
+      "qualityOfLiving": null,
+      "attractiveScore": 5,
+      "storages": {},
+      "constructionResources": {
+        "gravel": 85,
+        "concrete": 102,
+        "bricks": 706,
+        "workers": 1945,
+        "steel": 60,
+        "boards": 75
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Annunciation Cathedral, Kharkiv (museum, with gate)",
+      "workshopId": "3867468788",
+      "modPath": "sobor_museum_gate",
+      "footprint": {
+        "boxes": [
+          [
+            -18.05,
+            -19.32,
+            18.05,
+            19.32
+          ],
+          [
+            -45.15,
+            -17.21,
+            18.21,
+            17.21
+          ],
+          [
+            33.85,
+            -24.65,
+            36.4,
+            -11.75
+          ],
+          [
+            -35.75,
+            -17.75,
+            16.26,
+            17.75
+          ],
+          [
+            -16.74,
+            -15.64,
+            16.74,
+            15.64
+          ],
+          [
+            -37.35,
+            -19.22,
+            27.9,
+            19.22
+          ],
+          [
+            -35.75,
+            -19.34,
+            27.95,
+            19.34
+          ],
+          [
+            -33.72,
+            -3.22,
+            -27.28,
+            3.22
+          ],
+          [
+            -39.66,
+            -21.8,
+            14.9,
+            21.9
+          ],
+          [
+            -16.8,
+            -11.58,
+            27.65,
+            11.58
+          ],
+          [
+            -17.6,
+            -18.8,
+            17.65,
+            18.8
+          ],
+          [
+            -35.95,
+            -17.95,
+            -15.6,
+            17.95
+          ],
+          [
+            -37.86,
+            -9.64,
+            -23.21,
+            9.64
+          ]
+        ],
+        "height": 81
+      }
+    }
+  ],
+  "vehicles": []
+}

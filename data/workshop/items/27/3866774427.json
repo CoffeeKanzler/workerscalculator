@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3866774427",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-01T12:55:53.129Z",
+  "buildings": [
+    {
+      "id": "3866774427/reichstag",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_SOVIET"
+      ],
+      "workers": 60,
+      "professors": 100,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 5,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Reichstag - Communist Party Headquarters",
+      "workshopId": "3866774427",
+      "modPath": "reichstag",
+      "footprint": {
+        "boxes": [
+          [
+            -64,
+            -70.31,
+            51.52,
+            70.31
+          ],
+          [
+            -60.34,
+            -68.5,
+            48.5,
+            68.5
+          ],
+          [
+            -48.3,
+            -20.5,
+            -42.2,
+            20.5
+          ],
+          [
+            -49.25,
+            -69.25,
+            49.88,
+            69.25
+          ],
+          [
+            -49.25,
+            -69.25,
+            50.25,
+            69.25
+          ],
+          [
+            -50.5,
+            -70.5,
+            50.5,
+            70.5
+          ],
+          [
+            -56.25,
+            -69.15,
+            47.95,
+            69.15
+          ],
+          [
+            -19.35,
+            -19.35,
+            19.35,
+            19.35
+          ],
+          [
+            -44.07,
+            -64.5,
+            44.07,
+            64.5
+          ],
+          [
+            -63.06,
+            -51.42,
+            -51.94,
+            51.42
+          ]
+        ],
+        "height": 53.01
+      }
+    }
+  ],
+  "vehicles": []
+}

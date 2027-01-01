@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3867473298",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-01T12:55:53.416Z",
+  "buildings": [
+    {
+      "id": "3867473298/intraco",
+      "nameId": null,
+      "types": [
+        "TYPE_HOTEL"
+      ],
+      "workers": 120,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": null,
+      "attractiveScore": 4,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Hotel Intraco",
+      "workshopId": "3867473298",
+      "modPath": "intraco",
+      "footprint": {
+        "boxes": [
+          [
+            -32,
+            -34.5,
+            33,
+            33.5
+          ]
+        ],
+        "height": 117.5
+      }
+    },
+    {
+      "id": "3867473298/intraco_urzad",
+      "nameId": null,
+      "types": [
+        "TYPE_CITYHALL"
+      ],
+      "workers": 75,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Urzad Miejski Intraco",
+      "workshopId": "3867473298",
+      "modPath": "intraco_urzad",
+      "footprint": {
+        "boxes": [
+          [
+            -32,
+            -34.5,
+            33,
+            33.5
+          ]
+        ],
+        "height": 117.5
+      }
+    }
+  ],
+  "vehicles": []
+}

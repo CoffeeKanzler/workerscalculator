@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3866796629",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-01T12:55:53.132Z",
+  "buildings": [
+    {
+      "id": "3866796629/palau",
+      "nameId": null,
+      "types": [
+        "TYPE_KINO"
+      ],
+      "workers": 60,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 300,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 25000,
+        "concrete": 4700,
+        "gravel": 1500,
+        "asphalt": 200,
+        "steel": 1870,
+        "bricks": 900,
+        "boards": 420
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Palau de les Arts Reina Sofia",
+      "workshopId": "3866796629",
+      "modPath": "palau",
+      "footprint": {
+        "boxes": [
+          [
+            -37.07,
+            -92,
+            37.07,
+            85
+          ],
+          [
+            -18.22,
+            -108,
+            18.22,
+            115
+          ],
+          [
+            -34.04,
+            -90,
+            34.04,
+            44.75
+          ],
+          [
+            -34,
+            -64,
+            34,
+            74
+          ],
+          [
+            -26.5,
+            -90,
+            26.5,
+            -44
+          ],
+          [
+            -68,
+            -126,
+            68,
+            122
+          ],
+          [
+            -66.6,
+            -112.6,
+            66.6,
+            112.6
+          ]
+        ],
+        "height": 73.01
+      }
+    }
+  ],
+  "vehicles": []
+}

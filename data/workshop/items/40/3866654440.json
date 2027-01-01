@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3866654440",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-01T12:55:53.107Z",
+  "buildings": [
+    {
+      "id": "3866654440/karazin_north",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_TECHNICAL"
+      ],
+      "workers": 200,
+      "professors": 200,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 15,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "concrete": 1040,
+        "gravel": 330,
+        "asphalt": 264,
+        "workers": 14134,
+        "steel": 402,
+        "bricks": 332,
+        "boards": 110
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Technical Academy - Karazin University North Corpus, Kharkiv",
+      "workshopId": "3866654440",
+      "modPath": "karazin_north",
+      "footprint": {
+        "boxes": [
+          [
+            -40.13,
+            -7.5,
+            39.3,
+            53
+          ],
+          [
+            31.3,
+            -53.88,
+            127.4,
+            52.59
+          ],
+          [
+            -127.42,
+            -53.89,
+            -29.1,
+            54.09
+          ],
+          [
+            -128,
+            -54.46,
+            127.93,
+            54.01
+          ],
+          [
+            -107.38,
+            -41.98,
+            65.07,
+            34.93
+          ],
+          [
+            -125.23,
+            -51.38,
+            125.57,
+            53.44
+          ],
+          [
+            -7.15,
+            -12,
+            9.35,
+            54.53
+          ],
+          [
+            -127.13,
+            -53.6,
+            127.13,
+            53.86
+          ],
+          [
+            -63.29,
+            -47.26,
+            65.49,
+            -11.3
+          ],
+          [
+            31.5,
+            -53.6,
+            127.13,
+            33.77
+          ],
+          [
+            -40.13,
+            -3.05,
+            39.27,
+            16.45
+          ],
+          [
+            -106.5,
+            -0.1,
+            107.69,
+            53.86
+          ],
+          [
+            -10,
+            -7.3,
+            12.2,
+            15
+          ],
+          [
+            -127.13,
+            -53.6,
+            -29.3,
+            33.87
+          ]
+        ],
+        "height": 59
+      }
+    }
+  ],
+  "vehicles": []
+}

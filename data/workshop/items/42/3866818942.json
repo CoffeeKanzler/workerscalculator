@@ -1,0 +1,1774 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3866818942",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-01T12:55:53.200Z",
+  "buildings": [
+    {
+      "id": "3866818942/acacia_tree",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 12,
+        "gravel": 1,
+        "bricks": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Acacia Tree",
+      "workshopId": "3866818942",
+      "modPath": "acacia_tree",
+      "footprint": {
+        "boxes": [
+          [
+            -2.5,
+            -2.5,
+            2.5,
+            2.5
+          ],
+          [
+            -0.35,
+            -0.42,
+            0.61,
+            0.36
+          ],
+          [
+            -1.47,
+            -1.35,
+            1.83,
+            1.41
+          ],
+          [
+            -5.74,
+            -4.82,
+            5.97,
+            5.24
+          ]
+        ],
+        "height": 9.44
+      }
+    },
+    {
+      "id": "3866818942/aloe_planter",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 6,
+        "bricks": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Aloe Planter",
+      "workshopId": "3866818942",
+      "modPath": "aloe_planter",
+      "footprint": {
+        "boxes": [
+          [
+            -1.5,
+            -1.5,
+            1.5,
+            1.5
+          ],
+          [
+            -1.14,
+            -1.14,
+            1.13,
+            1.14
+          ],
+          [
+            -1.25,
+            -1.25,
+            1.24,
+            1.25
+          ],
+          [
+            -0.96,
+            -0.79,
+            0.91,
+            0.92
+          ]
+        ],
+        "height": 2.09
+      }
+    },
+    {
+      "id": "3866818942/baobab_tree",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 20,
+        "gravel": 2,
+        "bricks": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Baobab Tree",
+      "workshopId": "3866818942",
+      "modPath": "baobab_tree",
+      "footprint": {
+        "boxes": [
+          [
+            -3.8,
+            -3.8,
+            3.8,
+            3.8
+          ],
+          [
+            -2.13,
+            -2.19,
+            1.98,
+            2.13
+          ],
+          [
+            -5.45,
+            -6.03,
+            5.89,
+            6.12
+          ],
+          [
+            -5.3,
+            -6.03,
+            5.89,
+            5.98
+          ]
+        ],
+        "height": 10.53
+      }
+    },
+    {
+      "id": "3866818942/bench",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 5,
+        "boards": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Bench",
+      "workshopId": "3866818942",
+      "modPath": "bench",
+      "footprint": {
+        "boxes": [
+          [
+            -1.8,
+            -0.85,
+            1.8,
+            0.85
+          ],
+          [
+            -1.35,
+            -0.42,
+            1.35,
+            0.22
+          ],
+          [
+            -1.35,
+            -0.43,
+            1.35,
+            -0.3
+          ]
+        ],
+        "height": 1.36
+      }
+    },
+    {
+      "id": "3866818942/double_street_lamp",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 12,
+        "concrete": 1,
+        "steel": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Double Street Lamp",
+      "workshopId": "3866818942",
+      "modPath": "double_street_lamp",
+      "footprint": {
+        "boxes": [
+          [
+            -0.85,
+            -0.85,
+            0.85,
+            0.85
+          ],
+          [
+            -0.43,
+            -0.43,
+            0.43,
+            0.43
+          ],
+          [
+            -0.58,
+            -0.12,
+            0.58,
+            0.12
+          ],
+          [
+            -2.02,
+            -0.34,
+            2.01,
+            0.34
+          ]
+        ],
+        "height": 8.01
+      }
+    },
+    {
+      "id": "3866818942/faso_dan_fani_weaving_house",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 120,
+      "professors": 0,
+      "production": {
+        "clothes": 0.015
+      },
+      "consumption": {
+        "fabric": 0.03
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 6400,
+        "concrete": 560,
+        "gravel": 260,
+        "asphalt": 150,
+        "boards": 90,
+        "steel": 190,
+        "bricks": 420,
+        "mcomponents": 18,
+        "ecomponents": 6
+      },
+      "electricWorkerFactors": {
+        "living": 1.5
+      },
+      "nameStr": "Faso Dan Fani Weaving House",
+      "workshopId": "3866818942",
+      "modPath": "faso_dan_fani_weaving_house",
+      "footprint": {
+        "boxes": [
+          [
+            -73,
+            -49,
+            73,
+            49
+          ],
+          [
+            -70.44,
+            -40.42,
+            70.9,
+            46.6
+          ],
+          [
+            -73.79,
+            -43.44,
+            74.56,
+            24.05
+          ],
+          [
+            -72.79,
+            -43.13,
+            72.95,
+            22.67
+          ],
+          [
+            -66.18,
+            -37.4,
+            69,
+            17.88
+          ],
+          [
+            25.9,
+            -36.57,
+            33.1,
+            -29.43
+          ]
+        ],
+        "height": 36.57
+      }
+    },
+    {
+      "id": "3866818942/great_river_waterworks",
+      "nameId": null,
+      "types": [
+        "TYPE_MINE_WATER"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "water": 900
+      },
+      "consumption": {},
+      "consumptionPerSecond": {
+        "eletric": 0.4
+      },
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 6800,
+        "concrete": 960,
+        "gravel": 220,
+        "boards": 50,
+        "steel": 240,
+        "bricks": 180,
+        "mcomponents": 22,
+        "ecomponents": 8
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Great River Waterworks",
+      "workshopId": "3866818942",
+      "modPath": "great_river_waterworks",
+      "footprint": {
+        "boxes": [
+          [
+            -59,
+            -37,
+            68.75,
+            51.2
+          ],
+          [
+            -80,
+            -24,
+            72,
+            51.6
+          ],
+          [
+            -53.25,
+            -24,
+            37.4,
+            20.4
+          ],
+          [
+            -55.1,
+            -21.1,
+            -44.9,
+            -10.9
+          ]
+        ],
+        "height": 40.88
+      }
+    },
+    {
+      "id": "3866818942/hammer_and_hoe_flag",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 20,
+        "concrete": 2,
+        "steel": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Hammer and Hoe Flag",
+      "workshopId": "3866818942",
+      "modPath": "hammer_and_hoe_flag",
+      "footprint": {
+        "boxes": [
+          [
+            -1.1,
+            -1.1,
+            1.1,
+            1.1
+          ],
+          [
+            -0.72,
+            -0.72,
+            0.72,
+            0.72
+          ],
+          [
+            -0.11,
+            -0.11,
+            0.11,
+            0.11
+          ],
+          [
+            -3.76,
+            -0.15,
+            0.16,
+            1
+          ]
+        ],
+        "height": 12.18
+      }
+    },
+    {
+      "id": "3866818942/house_of_african_culture",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 15,
+      "qualityOfLiving": null,
+      "attractiveScore": 2,
+      "storages": {},
+      "constructionResources": {
+        "workers": 5200,
+        "concrete": 520,
+        "gravel": 170,
+        "boards": 70,
+        "steel": 95,
+        "bricks": 380,
+        "mcomponents": 4,
+        "ecomponents": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "House of African Culture",
+      "workshopId": "3866818942",
+      "modPath": "house_of_african_culture",
+      "footprint": {
+        "boxes": [
+          [
+            -46,
+            -31,
+            46,
+            40.1
+          ],
+          [
+            -46,
+            -31,
+            46,
+            36.8
+          ],
+          [
+            -39.32,
+            -26.99,
+            39.35,
+            10.34
+          ],
+          [
+            -16.15,
+            -26.12,
+            16.15,
+            6.12
+          ]
+        ],
+        "height": 41.45
+      }
+    },
+    {
+      "id": "3866818942/joe_slovo_estate",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.88,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 16000,
+        "concrete": 1500,
+        "gravel": 260,
+        "asphalt": 60,
+        "boards": 150,
+        "steel": 210,
+        "bricks": 420,
+        "mcomponents": 6,
+        "ecomponents": 6
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Joe Slovo Estate",
+      "workshopId": "3866818942",
+      "modPath": "joe_slovo_estate",
+      "footprint": {
+        "boxes": [
+          [
+            -70,
+            -8.5,
+            80,
+            15.6
+          ],
+          [
+            -65.21,
+            -12.02,
+            75.21,
+            15.69
+          ],
+          [
+            -65.08,
+            -11.97,
+            75.08,
+            12.37
+          ],
+          [
+            -65.08,
+            -11.97,
+            75.08,
+            12.37
+          ],
+          [
+            -65.08,
+            -11.97,
+            75.08,
+            12.37
+          ],
+          [
+            -65.08,
+            -11.97,
+            75.08,
+            12.37
+          ],
+          [
+            -65.4,
+            -11.97,
+            75.4,
+            12.37
+          ],
+          [
+            -33.14,
+            -7.97,
+            44.14,
+            12.37
+          ],
+          [
+            -33.8,
+            -7.97,
+            44.8,
+            12.5
+          ],
+          [
+            -65,
+            -6.2,
+            75,
+            2.2
+          ]
+        ],
+        "height": 69.16
+      }
+    },
+    {
+      "id": "3866818942/liberation_barracks",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.72,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 3600,
+        "concrete": 300,
+        "gravel": 180,
+        "asphalt": 110,
+        "boards": 90,
+        "steel": 50,
+        "bricks": 380,
+        "mcomponents": 1,
+        "ecomponents": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Liberation Barracks",
+      "workshopId": "3866818942",
+      "modPath": "liberation_barracks",
+      "footprint": {
+        "boxes": [
+          [
+            -64,
+            -52,
+            64,
+            52
+          ],
+          [
+            -64.15,
+            -51.35,
+            64.15,
+            49.98
+          ],
+          [
+            -57.22,
+            -44.17,
+            52.17,
+            52.51
+          ],
+          [
+            -52.07,
+            -44.07,
+            52.07,
+            51.83
+          ],
+          [
+            -57.74,
+            -45.41,
+            53.41,
+            49.25
+          ],
+          [
+            -57.9,
+            -38.16,
+            46.16,
+            46.55
+          ],
+          [
+            -36.5,
+            -43.6,
+            36.5,
+            -34.4
+          ]
+        ],
+        "height": 23.48
+      }
+    },
+    {
+      "id": "3866818942/mural_dance_of_freedom",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 60,
+        "concrete": 5,
+        "bricks": 10
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Mural - Dance of Freedom",
+      "workshopId": "3866818942",
+      "modPath": "mural_dance_of_freedom",
+      "footprint": {
+        "boxes": [
+          [
+            -4.5,
+            -0.85,
+            4.5,
+            0.85
+          ],
+          [
+            -4.28,
+            -0.4,
+            4.28,
+            0.42
+          ],
+          [
+            -4.28,
+            -0.4,
+            4.28,
+            0.4
+          ],
+          [
+            -4.3,
+            -0.4,
+            4.3,
+            0.4
+          ]
+        ],
+        "height": 4.78
+      }
+    },
+    {
+      "id": "3866818942/mural_hands_of_unity",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 60,
+        "concrete": 5,
+        "bricks": 10
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Mural - Hands of Unity",
+      "workshopId": "3866818942",
+      "modPath": "mural_hands_of_unity",
+      "footprint": {
+        "boxes": [
+          [
+            -4.5,
+            -0.85,
+            4.5,
+            0.85
+          ],
+          [
+            -4.28,
+            -0.4,
+            4.28,
+            0.42
+          ],
+          [
+            -4.28,
+            -0.4,
+            4.28,
+            0.4
+          ],
+          [
+            -4.3,
+            -0.4,
+            4.3,
+            0.4
+          ]
+        ],
+        "height": 4.78
+      }
+    },
+    {
+      "id": "3866818942/mural_mother_and_child",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 60,
+        "concrete": 5,
+        "bricks": 10
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Mural - Mother and Child",
+      "workshopId": "3866818942",
+      "modPath": "mural_mother_and_child",
+      "footprint": {
+        "boxes": [
+          [
+            -4,
+            -0.85,
+            4,
+            0.85
+          ],
+          [
+            -3.78,
+            -0.4,
+            3.78,
+            0.42
+          ],
+          [
+            -3.78,
+            -0.4,
+            3.78,
+            0.4
+          ],
+          [
+            -3.8,
+            -0.4,
+            3.8,
+            0.4
+          ]
+        ],
+        "height": 4.78
+      }
+    },
+    {
+      "id": "3866818942/mural_painted_homes",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 60,
+        "concrete": 5,
+        "bricks": 10
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Mural - Painted Homes",
+      "workshopId": "3866818942",
+      "modPath": "mural_painted_homes",
+      "footprint": {
+        "boxes": [
+          [
+            -4.5,
+            -0.85,
+            4.5,
+            0.85
+          ],
+          [
+            -4.28,
+            -0.4,
+            4.28,
+            0.42
+          ],
+          [
+            -4.28,
+            -0.4,
+            4.28,
+            0.4
+          ],
+          [
+            -4.3,
+            -0.4,
+            4.3,
+            0.4
+          ]
+        ],
+        "height": 4.78
+      }
+    },
+    {
+      "id": "3866818942/mural_the_harvest",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 60,
+        "concrete": 5,
+        "bricks": 10
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Mural - The Harvest",
+      "workshopId": "3866818942",
+      "modPath": "mural_the_harvest",
+      "footprint": {
+        "boxes": [
+          [
+            -4.5,
+            -0.85,
+            4.5,
+            0.85
+          ],
+          [
+            -4.28,
+            -0.4,
+            4.28,
+            0.42
+          ],
+          [
+            -4.28,
+            -0.4,
+            4.28,
+            0.4
+          ],
+          [
+            -4.3,
+            -0.4,
+            4.3,
+            0.4
+          ]
+        ],
+        "height": 4.78
+      }
+    },
+    {
+      "id": "3866818942/mural_the_lesson",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 60,
+        "concrete": 5,
+        "bricks": 10
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Mural - The Lesson",
+      "workshopId": "3866818942",
+      "modPath": "mural_the_lesson",
+      "footprint": {
+        "boxes": [
+          [
+            -4.5,
+            -0.85,
+            4.5,
+            0.85
+          ],
+          [
+            -4.28,
+            -0.4,
+            4.28,
+            0.42
+          ],
+          [
+            -4.28,
+            -0.4,
+            4.28,
+            0.4
+          ],
+          [
+            -4.3,
+            -0.4,
+            4.3,
+            0.4
+          ]
+        ],
+        "height": 4.78
+      }
+    },
+    {
+      "id": "3866818942/museum_of_the_liberation_wars",
+      "nameId": null,
+      "types": [
+        "TYPE_ATTRACTION"
+      ],
+      "workers": 25,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 15,
+      "qualityOfLiving": null,
+      "attractiveScore": 2,
+      "storages": {},
+      "constructionResources": {
+        "workers": 6000,
+        "concrete": 760,
+        "gravel": 230,
+        "boards": 80,
+        "steel": 170,
+        "bricks": 210,
+        "mcomponents": 5,
+        "ecomponents": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Museum of the Liberation Wars",
+      "workshopId": "3866818942",
+      "modPath": "museum_of_the_liberation_wars",
+      "footprint": {
+        "boxes": [
+          [
+            -66,
+            -41,
+            66,
+            41
+          ],
+          [
+            -58.01,
+            -32.02,
+            58.01,
+            26.45
+          ],
+          [
+            -59.19,
+            -33.22,
+            59.19,
+            24.5
+          ],
+          [
+            -59.19,
+            -33.22,
+            59.19,
+            6.96
+          ],
+          [
+            -12.8,
+            0.48,
+            12.8,
+            5.29
+          ]
+        ],
+        "height": 39.51
+      }
+    },
+    {
+      "id": "3866818942/palm_tree",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 12,
+        "gravel": 1,
+        "bricks": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Palm Tree",
+      "workshopId": "3866818942",
+      "modPath": "palm_tree",
+      "footprint": {
+        "boxes": [
+          [
+            -2.3,
+            -2.3,
+            2.3,
+            2.3
+          ],
+          [
+            -0.4,
+            -0.4,
+            0.4,
+            0.4
+          ],
+          [
+            -0.54,
+            -0.34,
+            0.21,
+            0.23
+          ],
+          [
+            -3.93,
+            -3.68,
+            2.54,
+            3.14
+          ]
+        ],
+        "height": 10.11
+      }
+    },
+    {
+      "id": "3866818942/pan_african_flag",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 20,
+        "concrete": 2,
+        "steel": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Pan-African Flag",
+      "workshopId": "3866818942",
+      "modPath": "pan_african_flag",
+      "footprint": {
+        "boxes": [
+          [
+            -1.1,
+            -1.1,
+            1.1,
+            1.1
+          ],
+          [
+            -0.72,
+            -0.72,
+            0.72,
+            0.72
+          ],
+          [
+            -0.11,
+            -0.11,
+            0.11,
+            0.11
+          ],
+          [
+            -3.8,
+            -0.15,
+            0.16,
+            0.71
+          ]
+        ],
+        "height": 12.18
+      }
+    },
+    {
+      "id": "3866818942/peoples_clinic",
+      "nameId": null,
+      "types": [
+        "TYPE_HOSPITAL"
+      ],
+      "workers": 30,
+      "professors": 20,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 3400,
+        "concrete": 310,
+        "gravel": 90,
+        "asphalt": 30,
+        "boards": 60,
+        "steel": 60,
+        "bricks": 260,
+        "mcomponents": 3,
+        "ecomponents": 3
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "People's Clinic",
+      "workshopId": "3866818942",
+      "modPath": "peoples_clinic",
+      "footprint": {
+        "boxes": [
+          [
+            -40,
+            -27,
+            40,
+            27
+          ],
+          [
+            -39.35,
+            -23.4,
+            37.41,
+            22.4
+          ],
+          [
+            -39.35,
+            -26.36,
+            39.57,
+            25.01
+          ],
+          [
+            -38.93,
+            -26,
+            38.85,
+            23.78
+          ],
+          [
+            -34,
+            -12.9,
+            22.6,
+            19.55
+          ]
+        ],
+        "height": 12.98
+      }
+    },
+    {
+      "id": "3866818942/peoples_market",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 40,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 12,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 2400,
+        "concrete": 240,
+        "gravel": 130,
+        "boards": 55,
+        "steel": 48,
+        "bricks": 170,
+        "fabric": 4
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "People's Market",
+      "workshopId": "3866818942",
+      "modPath": "peoples_market",
+      "footprint": {
+        "boxes": [
+          [
+            -42,
+            -33,
+            42,
+            33
+          ],
+          [
+            -38.5,
+            -27.71,
+            38.5,
+            32.11
+          ],
+          [
+            -41.7,
+            -32.3,
+            41.7,
+            32.11
+          ],
+          [
+            -41.7,
+            -32.3,
+            41.7,
+            32.11
+          ],
+          [
+            -42,
+            -32.6,
+            42,
+            31.51
+          ],
+          [
+            -34.2,
+            -27,
+            34.2,
+            32.44
+          ],
+          [
+            -9.35,
+            21.32,
+            9.36,
+            31.56
+          ]
+        ],
+        "height": 16.06
+      }
+    },
+    {
+      "id": "3866818942/peoples_military_academy",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_TECHNICAL"
+      ],
+      "workers": 60,
+      "professors": 100,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 3,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 9500,
+        "concrete": 880,
+        "gravel": 260,
+        "asphalt": 120,
+        "boards": 130,
+        "steel": 160,
+        "bricks": 560,
+        "mcomponents": 8,
+        "ecomponents": 8
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "People's Military Academy",
+      "workshopId": "3866818942",
+      "modPath": "peoples_military_academy",
+      "footprint": {
+        "boxes": [
+          [
+            -67,
+            -43,
+            67,
+            43
+          ],
+          [
+            -62.42,
+            -30.5,
+            62.42,
+            39.92
+          ],
+          [
+            -62.42,
+            -29.75,
+            62.42,
+            39.75
+          ],
+          [
+            -62.3,
+            -32,
+            62.3,
+            28.2
+          ],
+          [
+            -50.5,
+            -32.25,
+            50.5,
+            -2
+          ],
+          [
+            -7,
+            -32.25,
+            7,
+            -21.75
+          ],
+          [
+            -7.5,
+            -32.75,
+            7.5,
+            -21.25
+          ]
+        ],
+        "height": 46.4
+      }
+    },
+    {
+      "id": "3866818942/peoples_station",
+      "nameId": null,
+      "types": [
+        "TYPE_PASSANGER_STATION",
+        "SUBTYPE_RAIL",
+        "SUBTYPE_RAL"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 500,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 500
+      },
+      "constructionResources": {
+        "workers": 9800,
+        "concrete": 940,
+        "gravel": 520,
+        "asphalt": 60,
+        "boards": 120,
+        "steel": 260,
+        "bricks": 360,
+        "mcomponents": 12,
+        "ecomponents": 10
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "People's Station",
+      "workshopId": "3866818942",
+      "modPath": "peoples_station",
+      "footprint": {
+        "boxes": [
+          [
+            -82,
+            -57.3,
+            82,
+            30
+          ],
+          [
+            -75.5,
+            -49.85,
+            75,
+            27.22
+          ],
+          [
+            -75.2,
+            -13.65,
+            62,
+            27.32
+          ],
+          [
+            -75.2,
+            -13.15,
+            62.8,
+            25.53
+          ],
+          [
+            -75.46,
+            -13,
+            14.49,
+            13.17
+          ],
+          [
+            -75.7,
+            -4.7,
+            -65.3,
+            5.7
+          ]
+        ],
+        "height": 39.02
+      }
+    },
+    {
+      "id": "3866818942/self_reliance_school",
+      "nameId": null,
+      "types": [
+        "TYPE_SCHOOL"
+      ],
+      "workers": 25,
+      "professors": 20,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 15,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 2600,
+        "concrete": 220,
+        "gravel": 90,
+        "boards": 60,
+        "steel": 36,
+        "bricks": 240,
+        "mcomponents": 1,
+        "ecomponents": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Self-Reliance School",
+      "workshopId": "3866818942",
+      "modPath": "self_reliance_school",
+      "footprint": {
+        "boxes": [
+          [
+            -46,
+            -33,
+            46,
+            33
+          ],
+          [
+            -43.41,
+            -29.4,
+            43.41,
+            32.3
+          ],
+          [
+            -43.13,
+            -29.31,
+            43.61,
+            32.35
+          ],
+          [
+            -45.78,
+            -32.14,
+            46.36,
+            31.93
+          ],
+          [
+            -44.3,
+            -30.25,
+            32.9,
+            17.89
+          ],
+          [
+            26.1,
+            -25.9,
+            32.9,
+            -19.1
+          ]
+        ],
+        "height": 18.71
+      }
+    },
+    {
+      "id": "3866818942/street_lamp",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 10,
+        "concrete": 1,
+        "steel": 1
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Street Lamp",
+      "workshopId": "3866818942",
+      "modPath": "street_lamp",
+      "footprint": {
+        "boxes": [
+          [
+            -0.85,
+            -0.85,
+            0.85,
+            0.85
+          ],
+          [
+            -0.43,
+            -0.43,
+            0.43,
+            0.43
+          ],
+          [
+            -0.58,
+            -0.12,
+            0.12,
+            0.12
+          ],
+          [
+            -2.02,
+            -0.34,
+            0.11,
+            0.34
+          ]
+        ],
+        "height": 8.01
+      }
+    },
+    {
+      "id": "3866818942/unity_stadium",
+      "nameId": null,
+      "types": [
+        "TYPE_SPORT"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 12,
+      "qualityOfLiving": null,
+      "attractiveScore": 1.6,
+      "storages": {},
+      "constructionResources": {
+        "workers": 12500,
+        "concrete": 1700,
+        "gravel": 620,
+        "asphalt": 70,
+        "boards": 170,
+        "steel": 260,
+        "bricks": 420,
+        "mcomponents": 8,
+        "ecomponents": 10
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Unity Stadium",
+      "workshopId": "3866818942",
+      "modPath": "unity_stadium",
+      "footprint": {
+        "boxes": [
+          [
+            -84,
+            -68,
+            84,
+            68
+          ],
+          [
+            -74.6,
+            -58.6,
+            74.6,
+            58.6
+          ],
+          [
+            -74,
+            -58,
+            74,
+            58
+          ],
+          [
+            -74,
+            -58,
+            74,
+            58
+          ],
+          [
+            -76.57,
+            -61.13,
+            76.57,
+            61.13
+          ]
+        ],
+        "height": 35.09
+      }
+    },
+    {
+      "id": "3866818942/voice_of_africa_tower",
+      "nameId": null,
+      "types": [
+        "TYPE_BROADCAST",
+        "SUBTYPE_RADIO"
+      ],
+      "workers": 15,
+      "professors": 30,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {
+        "eletric": 0.6
+      },
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 8200,
+        "concrete": 980,
+        "gravel": 120,
+        "boards": 60,
+        "steel": 310,
+        "bricks": 60,
+        "mcomponents": 10,
+        "ecomponents": 25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Voice of Africa Tower",
+      "workshopId": "3866818942",
+      "modPath": "voice_of_africa_tower",
+      "footprint": {
+        "boxes": [
+          [
+            -29,
+            -29,
+            29,
+            29
+          ],
+          [
+            -20.11,
+            -20.11,
+            20.11,
+            25.04
+          ],
+          [
+            -9.31,
+            -9.39,
+            9.31,
+            9.39
+          ],
+          [
+            -9.16,
+            -9.19,
+            9.2,
+            9.19
+          ]
+        ],
+        "height": 110.63
+      }
+    }
+  ],
+  "vehicles": []
+}

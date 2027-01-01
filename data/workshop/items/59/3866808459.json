@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3866808459",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-01T12:55:53.135Z",
+  "buildings": [
+    {
+      "id": "3866808459/palace_cp",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_SOVIET"
+      ],
+      "workers": 80,
+      "professors": 150,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 5,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Palace of Ceausescu - Communist Party Headquarters",
+      "workshopId": "3866808459",
+      "modPath": "palace_cp",
+      "footprint": {
+        "boxes": [
+          [
+            -133.94,
+            -122.7,
+            133.94,
+            114.75
+          ],
+          [
+            -133.94,
+            -122.7,
+            133.94,
+            114.75
+          ],
+          [
+            -135,
+            -123.98,
+            135,
+            116.02
+          ],
+          [
+            -134.51,
+            -123.3,
+            134.51,
+            115.23
+          ],
+          [
+            -134.88,
+            -123.83,
+            80.99,
+            115.88
+          ],
+          [
+            -130.05,
+            -109.74,
+            -28.31,
+            99.47
+          ],
+          [
+            -88.66,
+            -123.83,
+            134.88,
+            115.88
+          ],
+          [
+            29.81,
+            -95.47,
+            130.05,
+            99.47
+          ],
+          [
+            -87.03,
+            -109.74,
+            88.66,
+            40.89
+          ],
+          [
+            -78.47,
+            -101.11,
+            80.12,
+            95.43
+          ],
+          [
+            -39.61,
+            -85.2,
+            37.17,
+            22.71
+          ],
+          [
+            -140.55,
+            -144.25,
+            141.45,
+            145.38
+          ]
+        ],
+        "height": 91.93
+      }
+    }
+  ],
+  "vehicles": []
+}
