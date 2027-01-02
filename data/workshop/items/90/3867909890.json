@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3867909890",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.682Z",
+  "buildings": [
+    {
+      "id": "3867909890/akademie",
+      "nameId": null,
+      "types": [
+        "TYPE_UNIVERSITY",
+        "SUBTYPE_TECHNICAL"
+      ],
+      "workers": 180,
+      "professors": 90,
+      "production": {},
+      "consumption": {
+        "boards": 0.0002,
+        "bricks": 0.0002,
+        "chemicals": 0.0002,
+        "ecomponents": 0.0002,
+        "eletronics": 0.0002,
+        "explosives": 0.0002,
+        "fabric": 0.0002,
+        "food": 0.0002,
+        "mcomponents": 0.0002,
+        "plants": 0.0002,
+        "plastics": 0.0002,
+        "prefabpanels": 0.0002,
+        "steel": 0.0002
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {
+        "lighting": 1.25,
+        "living": 1.5
+      },
+      "nameStr": "Lenin Academy of Sciences",
+      "workshopId": "3867909890",
+      "modPath": "akademie",
+      "footprint": {
+        "boxes": [
+          [
+            14.15,
+            -10.6,
+            41.9,
+            11.1
+          ],
+          [
+            -35.3,
+            -11,
+            14.5,
+            9.1
+          ]
+        ],
+        "height": 22
+      }
+    },
+    {
+      "id": "3867909890/politbuero",
+      "nameId": null,
+      "types": [
+        "TYPE_CITYHALL"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Politburo",
+      "workshopId": "3867909890",
+      "modPath": "politbuero",
+      "footprint": {
+        "boxes": [
+          [
+            -35.8,
+            -16.2,
+            32.9,
+            13.9
+          ]
+        ],
+        "height": 31.95
+      }
+    }
+  ],
+  "vehicles": []
+}

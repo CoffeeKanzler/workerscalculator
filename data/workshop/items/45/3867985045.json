@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3867985045",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.731Z",
+  "buildings": [
+    {
+      "id": "3867985045/WaterworksDam",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 42000
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 101,
+        "gravel": 11,
+        "asphalt": 5,
+        "concrete": 46,
+        "steel": 28,
+        "prefabpanels": 13,
+        "bricks": 1,
+        "mcomponents": 0.5,
+        "ecomponents": 0.25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Dam control house",
+      "workshopId": "3867985045",
+      "modPath": "WaterworksDam"
+    },
+    {
+      "id": "3867985045/WaterworksDamLarge",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 42000
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 101,
+        "gravel": 11,
+        "asphalt": 5,
+        "concrete": 46,
+        "steel": 28,
+        "prefabpanels": 13,
+        "bricks": 1,
+        "mcomponents": 0.5,
+        "ecomponents": 0.25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Large dam control house",
+      "workshopId": "3867985045",
+      "modPath": "WaterworksDamLarge"
+    },
+    {
+      "id": "3867985045/WaterworksDamLargeLeft",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 42000
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 101,
+        "gravel": 11,
+        "asphalt": 5,
+        "concrete": 46,
+        "steel": 28,
+        "prefabpanels": 13,
+        "bricks": 1,
+        "mcomponents": 0.5,
+        "ecomponents": 0.25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Mirrored drive-through dam control house",
+      "workshopId": "3867985045",
+      "modPath": "WaterworksDamLargeLeft"
+    },
+    {
+      "id": "3867985045/WaterworksDamLargeOneWay",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 42000
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 101,
+        "gravel": 11,
+        "asphalt": 5,
+        "concrete": 46,
+        "steel": 28,
+        "prefabpanels": 13,
+        "bricks": 1,
+        "mcomponents": 0.5,
+        "ecomponents": 0.25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Large one-way dam control house",
+      "workshopId": "3867985045",
+      "modPath": "WaterworksDamLargeOneWay"
+    },
+    {
+      "id": "3867985045/WaterworksDamLargeRight",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 42000
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 101,
+        "gravel": 11,
+        "asphalt": 5,
+        "concrete": 46,
+        "steel": 28,
+        "prefabpanels": 13,
+        "bricks": 1,
+        "mcomponents": 0.5,
+        "ecomponents": 0.25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Large drive-through dam control house",
+      "workshopId": "3867985045",
+      "modPath": "WaterworksDamLargeRight"
+    },
+    {
+      "id": "3867985045/WaterworksDamMediumMirror",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 42000
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 101,
+        "gravel": 11,
+        "asphalt": 5,
+        "concrete": 46,
+        "steel": 28,
+        "prefabpanels": 13,
+        "bricks": 1,
+        "mcomponents": 0.5,
+        "ecomponents": 0.25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Mirrored medium one-way dam control house",
+      "workshopId": "3867985045",
+      "modPath": "WaterworksDamMediumMirror"
+    },
+    {
+      "id": "3867985045/WaterworksDamMediumOneWay",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 42000
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 101,
+        "gravel": 11,
+        "asphalt": 5,
+        "concrete": 46,
+        "steel": 28,
+        "prefabpanels": 13,
+        "bricks": 1,
+        "mcomponents": 0.5,
+        "ecomponents": 0.25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Medium one-way dam control house",
+      "workshopId": "3867985045",
+      "modPath": "WaterworksDamMediumOneWay"
+    },
+    {
+      "id": "3867985045/WaterworksDamPlanks",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 42000
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 101,
+        "gravel": 11,
+        "boards": 18,
+        "concrete": 23,
+        "steel": 7,
+        "mcomponents": 0.5
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Timber dam control house (old saves)",
+      "workshopId": "3867985045",
+      "modPath": "WaterworksDamPlanks"
+    },
+    {
+      "id": "3867985045/WaterworksDamSmall",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 42000
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 101,
+        "gravel": 11,
+        "asphalt": 5,
+        "concrete": 46,
+        "steel": 28,
+        "prefabpanels": 13,
+        "bricks": 1,
+        "mcomponents": 0.5,
+        "ecomponents": 0.25
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Small dam control house",
+      "workshopId": "3867985045",
+      "modPath": "WaterworksDamSmall"
+    },
+    {
+      "id": "3867985045/WaterworksDamTimber",
+      "nameId": null,
+      "types": [
+        "TYPE_POWERPLANT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {
+        "eletric": 42000
+      },
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "workers": 101,
+        "gravel": 22,
+        "wood": 10,
+        "concrete": 46,
+        "steel": 21,
+        "boards": 26,
+        "mcomponents": 0.5
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Timber dam control house",
+      "workshopId": "3867985045",
+      "modPath": "WaterworksDamTimber"
+    }
+  ],
+  "vehicles": []
+}

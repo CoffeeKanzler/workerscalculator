@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3867997766",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.792Z",
+  "buildings": [
+    {
+      "id": "3867997766/Pedestrian_100m",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Pedestrian 100m",
+      "workshopId": "3867997766",
+      "modPath": "Pedestrian_100m",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Pedestrian_200m",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Pedestrian 200m",
+      "workshopId": "3867997766",
+      "modPath": "Pedestrian_200m",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Pedestrian_300m",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Pedestrian 300m",
+      "workshopId": "3867997766",
+      "modPath": "Pedestrian_300m",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Pedestrian_40m",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Pedestrian 40m",
+      "workshopId": "3867997766",
+      "modPath": "Pedestrian_40m",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Pedestrian_60m",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Pedestrian 60m",
+      "workshopId": "3867997766",
+      "modPath": "Pedestrian_60m",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Pedestrian_Row",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Autonomous pedestrian lamps",
+      "workshopId": "3867997766",
+      "modPath": "Pedestrian_Row",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Road_100m",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Road 100m",
+      "workshopId": "3867997766",
+      "modPath": "Road_100m",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Road_200m",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Road 200m",
+      "workshopId": "3867997766",
+      "modPath": "Road_200m",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Road_300m",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Road 300m",
+      "workshopId": "3867997766",
+      "modPath": "Road_300m",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Road_40m",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Road 40m",
+      "workshopId": "3867997766",
+      "modPath": "Road_40m",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Road_60m",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Road 60m",
+      "workshopId": "3867997766",
+      "modPath": "Road_60m",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Road_Row",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Autonomous road lamps",
+      "workshopId": "3867997766",
+      "modPath": "Road_Row",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Single_Pedestrian",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Single Pedestrian",
+      "workshopId": "3867997766",
+      "modPath": "Single_Pedestrian",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    },
+    {
+      "id": "3867997766/Single_Road",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Single Road",
+      "workshopId": "3867997766",
+      "modPath": "Single_Road",
+      "footprint": {
+        "boxes": [
+          [
+            -3.11,
+            -0.25,
+            0.18,
+            0.23
+          ]
+        ],
+        "height": 10.46
+      }
+    }
+  ],
+  "vehicles": []
+}

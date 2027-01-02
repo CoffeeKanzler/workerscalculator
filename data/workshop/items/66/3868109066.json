@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3868109066",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.841Z",
+  "buildings": [
+    {
+      "id": "3868109066/atb_l",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "ATB Supermarket (large)",
+      "workshopId": "3868109066",
+      "modPath": "atb_l",
+      "footprint": {
+        "boxes": [
+          [
+            -21.33,
+            -18.25,
+            22.78,
+            18
+          ]
+        ],
+        "height": 8.06
+      }
+    },
+    {
+      "id": "3868109066/atb_s",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 12,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 7,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "ATB Supermarket (small)",
+      "workshopId": "3868109066",
+      "modPath": "atb_s",
+      "footprint": {
+        "boxes": [
+          [
+            -12.04,
+            -12.25,
+            13.65,
+            13.2
+          ]
+        ],
+        "height": 6
+      }
+    }
+  ],
+  "vehicles": []
+}

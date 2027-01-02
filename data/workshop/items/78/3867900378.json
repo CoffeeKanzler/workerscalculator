@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3867900378",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.636Z",
+  "buildings": [
+    {
+      "id": "3867900378/cieplownia",
+      "nameId": null,
+      "types": [
+        "TYPE_HEATING_PLANT"
+      ],
+      "workers": 15,
+      "professors": 0,
+      "production": {
+        "heat": 350
+      },
+      "consumption": {
+        "coal": 0.28
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Cieplownia RAFAKO",
+      "workshopId": "3867900378",
+      "modPath": "cieplownia",
+      "footprint": {
+        "boxes": [
+          [
+            -15.06,
+            -68.3,
+            12.05,
+            23
+          ]
+        ],
+        "height": 45.35
+      }
+    },
+    {
+      "id": "3867900378/magazyn2_kryty",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 1400
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Magazyn 2 kryty RAFAKO",
+      "workshopId": "3867900378",
+      "modPath": "magazyn2_kryty",
+      "footprint": {
+        "boxes": [
+          [
+            -15.57,
+            -77.6,
+            15.15,
+            73.3
+          ]
+        ],
+        "height": 11.65
+      }
+    },
+    {
+      "id": "3867900378/magazyn2_otwarty",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 1500
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Magazyn 2 otwarty RAFAKO",
+      "workshopId": "3867900378",
+      "modPath": "magazyn2_otwarty",
+      "footprint": {
+        "boxes": [
+          [
+            -15.2,
+            -77.6,
+            15.15,
+            73.3
+          ]
+        ],
+        "height": 11.65
+      }
+    },
+    {
+      "id": "3867900378/magazyn3_kryty",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 450
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Magazyn 3 kryty RAFAKO",
+      "workshopId": "3867900378",
+      "modPath": "magazyn3_kryty",
+      "footprint": {
+        "boxes": [
+          [
+            -12.56,
+            -37.2,
+            28.58,
+            34.3
+          ]
+        ],
+        "height": 13.08
+      }
+    },
+    {
+      "id": "3867900378/magazyn3_otwarty",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 500
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Magazyn 3 otwarty RAFAKO",
+      "workshopId": "3867900378",
+      "modPath": "magazyn3_otwarty",
+      "footprint": {
+        "boxes": [
+          [
+            -12.56,
+            -37.2,
+            28.8,
+            34.3
+          ]
+        ],
+        "height": 13.08
+      }
+    },
+    {
+      "id": "3867900378/magazyn_kryty",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 650
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Magazyn kryty RAFAKO",
+      "workshopId": "3867900378",
+      "modPath": "magazyn_kryty",
+      "footprint": {
+        "boxes": [
+          [
+            -42.6,
+            -7.9,
+            42.2,
+            10.15
+          ]
+        ],
+        "height": 16.46
+      }
+    },
+    {
+      "id": "3867900378/magazyn_otwarty",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_OPEN": 700
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Magazyn otwarty RAFAKO",
+      "workshopId": "3867900378",
+      "modPath": "magazyn_otwarty",
+      "footprint": {
+        "boxes": [
+          [
+            -42.6,
+            -7.9,
+            42.2,
+            10.15
+          ]
+        ],
+        "height": 16.46
+      }
+    },
+    {
+      "id": "3867900378/rafako",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 350,
+      "professors": 0,
+      "production": {
+        "mcomponents": 0.1886
+      },
+      "consumption": {
+        "steel": 0.2829
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {
+        "lighting": 1.2,
+        "living": 1.8
+      },
+      "nameStr": "Fabryka Kotlow RAFAKO",
+      "workshopId": "3867900378",
+      "modPath": "rafako",
+      "footprint": {
+        "boxes": [
+          [
+            -83,
+            -59.5,
+            110,
+            76
+          ]
+        ],
+        "height": 30.6
+      }
+    },
+    {
+      "id": "3867900378/rafako_stara_1",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 300,
+      "professors": 0,
+      "production": {
+        "mcomponents": 0.1
+      },
+      "consumption": {
+        "steel": 0.15
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {
+        "lighting": 1.2,
+        "living": 1.8
+      },
+      "nameStr": "Stara Fabryka RAFAKO 1",
+      "workshopId": "3867900378",
+      "modPath": "rafako_stara_1",
+      "footprint": {
+        "boxes": [
+          [
+            -84.5,
+            -92,
+            114.6,
+            69.5
+          ]
+        ],
+        "height": 50.6
+      }
+    },
+    {
+      "id": "3867900378/rafako_stara_2",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 400,
+      "professors": 0,
+      "production": {
+        "mcomponents": 0.1
+      },
+      "consumption": {
+        "steel": 0.15
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {
+        "lighting": 1.2,
+        "living": 1.8
+      },
+      "nameStr": "Stara Fabryka RAFAKO 2",
+      "workshopId": "3867900378",
+      "modPath": "rafako_stara_2",
+      "footprint": {
+        "boxes": [
+          [
+            -83,
+            -134,
+            114,
+            134
+          ]
+        ],
+        "height": 21.65
+      }
+    },
+    {
+      "id": "3867900378/rafako_stara_3",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 200,
+      "professors": 0,
+      "production": {
+        "mcomponents": 0.1
+      },
+      "consumption": {
+        "steel": 0.15
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {
+        "lighting": 1.2,
+        "living": 1.8
+      },
+      "nameStr": "Stara Fabryka RAFAKO 3",
+      "workshopId": "3867900378",
+      "modPath": "rafako_stara_3",
+      "footprint": {
+        "boxes": [
+          [
+            -53,
+            -57,
+            86.6,
+            66
+          ]
+        ],
+        "height": 25.8
+      }
+    },
+    {
+      "id": "3867900378/rafako_stara_3_magazyn",
+      "nameId": null,
+      "types": [
+        "TYPE_STORAGE"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_COVERED": 4000
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Stara Fabryka RAFAKO 3 magazyn",
+      "workshopId": "3867900378",
+      "modPath": "rafako_stara_3_magazyn",
+      "footprint": {
+        "boxes": [
+          [
+            -53,
+            -57,
+            86.6,
+            66
+          ]
+        ],
+        "height": 25.8
+      }
+    }
+  ],
+  "vehicles": []
+}

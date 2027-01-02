@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3860488129",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.473Z",
+  "buildings": [
+    {
+      "id": "3860488129/2",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 75,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.78,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 75
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_2",
+      "workshopId": "3860488129",
+      "modPath": "2",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -19.4,
+            6.2,
+            19.4
+          ],
+          [
+            -6.4,
+            -19.75,
+            6.4,
+            19.75
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/2shop",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 60,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.79,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 60
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_2(used ground floor)",
+      "workshopId": "3860488129",
+      "modPath": "2shop",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -19.4,
+            6.2,
+            19.4
+          ],
+          [
+            -6.4,
+            -19.75,
+            6.4,
+            19.75
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/2side",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 75,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.78,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 75
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_side_2 1",
+      "workshopId": "3860488129",
+      "modPath": "2side",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -19.4,
+            6.2,
+            19.4
+          ],
+          [
+            -6.4,
+            -19.75,
+            6.4,
+            19.75
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/2sideflip",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 75,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.78,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 75
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_side_2 2",
+      "workshopId": "3860488129",
+      "modPath": "2sideflip",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -19.4,
+            6.2,
+            19.4
+          ],
+          [
+            -6.4,
+            -19.75,
+            6.4,
+            19.75
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/3",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 115,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.78,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 115
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_3",
+      "workshopId": "3860488129",
+      "modPath": "3",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -30.15,
+            6.2,
+            30.15
+          ],
+          [
+            -6.4,
+            -30.5,
+            6.4,
+            30.5
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/3shop",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 92,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.79,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 92
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_3(used ground floor)",
+      "workshopId": "3860488129",
+      "modPath": "3shop",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -30.15,
+            6.2,
+            30.15
+          ],
+          [
+            -6.4,
+            -30.5,
+            6.4,
+            30.5
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/3side",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 115,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.78,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 115
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_side_3 1",
+      "workshopId": "3860488129",
+      "modPath": "3side",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -30.15,
+            6.2,
+            30.15
+          ],
+          [
+            -6.4,
+            -30.5,
+            6.4,
+            30.5
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/3sideflip",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 115,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.78,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 115
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_side_3 2",
+      "workshopId": "3860488129",
+      "modPath": "3sideflip",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -30.15,
+            6.2,
+            30.15
+          ],
+          [
+            -6.4,
+            -30.5,
+            6.4,
+            30.5
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/4",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 150,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.78,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_4",
+      "workshopId": "3860488129",
+      "modPath": "4",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -38,
+            6.2,
+            38
+          ],
+          [
+            -6.4,
+            -38.35,
+            6.4,
+            38.35
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/4shop",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 120,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.79,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 120
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_4(used ground floor)",
+      "workshopId": "3860488129",
+      "modPath": "4shop",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -38,
+            6.2,
+            38
+          ],
+          [
+            -6.4,
+            -38.35,
+            6.4,
+            38.35
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/4sides",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 150,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.78,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 150
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_side_4",
+      "workshopId": "3860488129",
+      "modPath": "4sides",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -38,
+            6.2,
+            38
+          ],
+          [
+            -6.4,
+            -38.35,
+            6.4,
+            38.35
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/6",
+      "nameId": null,
+      "types": [
+        "TYPE_LIVING"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 225,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": 0.78,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_PASSANGER": 225
+      },
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_6",
+      "workshopId": "3860488129",
+      "modPath": "6",
+      "footprint": {
+        "boxes": [
+          [
+            -7.3,
+            -56.6,
+            6.2,
+            56.6
+          ],
+          [
+            -6.4,
+            -56.95,
+            6.4,
+            56.95
+          ]
+        ],
+        "height": 19.24
+      }
+    },
+    {
+      "id": "3860488129/bar2",
+      "nameId": null,
+      "types": [
+        "TYPE_PUB"
+      ],
+      "workers": 5,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 4,
+      "qualityOfLiving": null,
+      "attractiveScore": 0,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_Bar",
+      "workshopId": "3860488129",
+      "modPath": "bar2",
+      "footprint": {
+        "boxes": [
+          [
+            -15,
+            -19.35,
+            8,
+            19.35
+          ]
+        ],
+        "height": 5.55
+      }
+    },
+    {
+      "id": "3860488129/lib3",
+      "nameId": null,
+      "types": [
+        "TYPE_KINO"
+      ],
+      "workers": 15,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": 0,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_library_3",
+      "workshopId": "3860488129",
+      "modPath": "lib3",
+      "footprint": {
+        "boxes": [
+          [
+            -15,
+            -15.25,
+            7.8,
+            30.1
+          ]
+        ],
+        "height": 5.39
+      }
+    },
+    {
+      "id": "3860488129/lib4",
+      "nameId": null,
+      "types": [
+        "TYPE_KINO"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": 0,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_library_4",
+      "workshopId": "3860488129",
+      "modPath": "lib4",
+      "footprint": {
+        "boxes": [
+          [
+            -7,
+            -36.05,
+            7.8,
+            30.9
+          ]
+        ],
+        "height": 5.39
+      }
+    },
+    {
+      "id": "3860488129/passfoot",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_pass",
+      "workshopId": "3860488129",
+      "modPath": "passfoot",
+      "footprint": {
+        "boxes": [
+          [
+            -6.05,
+            -3.9,
+            6.05,
+            3.9
+          ],
+          [
+            -6.4,
+            -9.87,
+            6.4,
+            9.88
+          ]
+        ],
+        "height": 18.8
+      }
+    },
+    {
+      "id": "3860488129/passroad",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_Roadpass",
+      "workshopId": "3860488129",
+      "modPath": "passroad",
+      "footprint": {
+        "boxes": [
+          [
+            -6.05,
+            -3.9,
+            6.05,
+            3.9
+          ],
+          [
+            -6.4,
+            -9.87,
+            6.4,
+            9.88
+          ]
+        ],
+        "height": 18.8
+      }
+    },
+    {
+      "id": "3860488129/shop3",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 15,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": 0,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_shop_3",
+      "workshopId": "3860488129",
+      "modPath": "shop3",
+      "footprint": {
+        "boxes": [
+          [
+            -15,
+            -15.25,
+            7.8,
+            30.1
+          ]
+        ],
+        "height": 5.39
+      }
+    },
+    {
+      "id": "3860488129/shop4",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 20,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 8,
+      "qualityOfLiving": null,
+      "attractiveScore": 0,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "1-447_shop_4",
+      "workshopId": "3860488129",
+      "modPath": "shop4",
+      "footprint": {
+        "boxes": [
+          [
+            -15,
+            -37.95,
+            7.8,
+            37.95
+          ]
+        ],
+        "height": 5.39
+      }
+    }
+  ],
+  "vehicles": []
+}

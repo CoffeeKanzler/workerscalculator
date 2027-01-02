@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3868110380",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.845Z",
+  "buildings": [
+    {
+      "id": "3868110380/kulinichi_kiosk",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 2,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 15,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "ÐÑÐ¾ÑÐº-Ð¿ÐµÐºÐ°ÑÐ½Ñ ÐÑÐ»Ð¸Ð½Ð¸ÑÑ",
+      "workshopId": "3868110380",
+      "modPath": "kulinichi_kiosk",
+      "footprint": {
+        "boxes": [
+          [
+            -3.85,
+            -4.5,
+            3.85,
+            5
+          ]
+        ],
+        "height": 5.25
+      }
+    }
+  ],
+  "vehicles": []
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3868106038",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.838Z",
+  "buildings": [
+    {
+      "id": "3868106038/atctower45",
+      "nameId": null,
+      "types": [
+        "TYPE_AIRPLANE_TOWER"
+      ],
+      "workers": 0,
+      "professors": 10,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "ATC Control Tower 45m",
+      "workshopId": "3868106038",
+      "modPath": "atctower45",
+      "footprint": {
+        "boxes": [
+          [
+            -6.97,
+            -6.96,
+            7.06,
+            6.52
+          ],
+          [
+            -6.99,
+            -6.96,
+            7.06,
+            6.99
+          ],
+          [
+            -5.59,
+            -5.32,
+            5.6,
+            6.27
+          ],
+          [
+            -5.85,
+            -5.62,
+            5.56,
+            6.51
+          ],
+          [
+            -6.77,
+            -6.82,
+            6.86,
+            6.96
+          ],
+          [
+            -6.71,
+            -6.75,
+            6.69,
+            6.27
+          ]
+        ],
+        "height": 45
+      }
+    }
+  ],
+  "vehicles": []
+}

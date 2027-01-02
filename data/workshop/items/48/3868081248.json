@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3868081248",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.833Z",
+  "buildings": [
+    {
+      "id": "3868081248/ferry_station",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION",
+        "SUBTYPE_SHIP"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 1
+      },
+      "constructionResources": {
+        "workers": 2250,
+        "concrete": 280,
+        "asphalt": 50,
+        "steel": 50
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Ferry station (large, 30 places)",
+      "workshopId": "3868081248",
+      "modPath": "ferry_station",
+      "footprint": {
+        "boxes": [
+          [
+            -7,
+            -20.15,
+            86,
+            20.15
+          ],
+          [
+            182,
+            -40.3,
+            183.5,
+            40.3
+          ]
+        ],
+        "height": 28.62
+      }
+    },
+    {
+      "id": "3868081248/ferry_station_small",
+      "nameId": null,
+      "types": [
+        "TYPE_CARGO_STATION",
+        "SUBTYPE_SHIP"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {
+        "RESOURCE_TRANSPORT_VEHICLES": 1
+      },
+      "constructionResources": {
+        "workers": 1300,
+        "concrete": 160,
+        "asphalt": 25,
+        "steel": 32
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Ferry station (small, 12 places)",
+      "workshopId": "3868081248",
+      "modPath": "ferry_station_small",
+      "footprint": {
+        "boxes": [
+          [
+            -7,
+            -12.65,
+            58,
+            12.65
+          ],
+          [
+            182,
+            -32.8,
+            183.5,
+            32.8
+          ]
+        ],
+        "height": 28.62
+      }
+    }
+  ],
+  "vehicles": []
+}

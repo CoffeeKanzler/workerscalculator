@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3868273511",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.883Z",
+  "buildings": [
+    {
+      "id": "3868273511/mirror_stream",
+      "nameId": null,
+      "types": [
+        "TYPE_MONUMENT"
+      ],
+      "workers": 0,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Mirror Stream, Kharkiv",
+      "workshopId": "3868273511",
+      "modPath": "mirror_stream",
+      "footprint": {
+        "boxes": [
+          [
+            -8.22,
+            -4.97,
+            8.22,
+            2.86
+          ],
+          [
+            -0.43,
+            -2.98,
+            0.43,
+            -2.75
+          ],
+          [
+            -1.99,
+            -1.99,
+            1.99,
+            1.99
+          ],
+          [
+            -0.01,
+            -0.09,
+            1.6,
+            0.07
+          ],
+          [
+            -2.04,
+            -2.04,
+            2.04,
+            2.04
+          ],
+          [
+            -10.74,
+            4.69,
+            9.56,
+            34.98
+          ],
+          [
+            -12.74,
+            2.31,
+            12.09,
+            36.84
+          ],
+          [
+            -2.02,
+            -2.02,
+            2.02,
+            2.02
+          ],
+          [
+            -1.86,
+            -1.86,
+            1.86,
+            1.86
+          ],
+          [
+            -12.2,
+            -8.78,
+            12.2,
+            5.04
+          ],
+          [
+            -9,
+            -5.17,
+            9,
+            2.95
+          ]
+        ],
+        "height": 15.9
+      }
+    }
+  ],
+  "vehicles": []
+}

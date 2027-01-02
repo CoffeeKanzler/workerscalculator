@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3868111903",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.852Z",
+  "buildings": [
+    {
+      "id": "3868111903/tokyo_tv",
+      "nameId": null,
+      "types": [
+        "TYPE_BROADCAST",
+        "SUBTYPE_TELEVISION"
+      ],
+      "workers": 120,
+      "professors": 70,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {
+        "gravel": 200,
+        "concrete": 180,
+        "steel": 1060,
+        "workers": 9000,
+        "bricks": 60,
+        "boards": 50,
+        "mcomponents": 18,
+        "ecomponents": 12
+      },
+      "electricWorkerFactors": {},
+      "nameStr": "Tokyo Tower",
+      "workshopId": "3868111903",
+      "modPath": "tokyo_tv",
+      "footprint": {
+        "boxes": [
+          [
+            -7.05,
+            -7.01,
+            7.05,
+            7.01
+          ],
+          [
+            -46.39,
+            -46.39,
+            46.39,
+            46.39
+          ],
+          [
+            -39.2,
+            -36,
+            38.7,
+            31
+          ],
+          [
+            -15.34,
+            -15.34,
+            15.34,
+            15.34
+          ],
+          [
+            -16.09,
+            -16.09,
+            16.09,
+            16.09
+          ],
+          [
+            -12.32,
+            -10.15,
+            10.15,
+            10.15
+          ],
+          [
+            -6.51,
+            -6.42,
+            6.42,
+            6.42
+          ],
+          [
+            -38.15,
+            -23.67,
+            37.65,
+            22.06
+          ],
+          [
+            -10.72,
+            -11.07,
+            9.38,
+            10.45
+          ],
+          [
+            -4.79,
+            -4.92,
+            5.19,
+            4.88
+          ],
+          [
+            -9.42,
+            -2.75,
+            2.75,
+            7.97
+          ],
+          [
+            -42.09,
+            -42.09,
+            42.09,
+            42.09
+          ],
+          [
+            -21.15,
+            -21.15,
+            21.15,
+            21.15
+          ],
+          [
+            -9.33,
+            -9.33,
+            9.33,
+            9.33
+          ],
+          [
+            -7.48,
+            -7.48,
+            7.48,
+            7.48
+          ],
+          [
+            -39.25,
+            -30.15,
+            39.7,
+            30
+          ]
+        ],
+        "height": 329.19
+      }
+    }
+  ],
+  "vehicles": []
+}

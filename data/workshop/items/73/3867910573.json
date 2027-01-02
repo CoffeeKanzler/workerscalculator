@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "3867910573",
+  "source": "steamcmd-anonymous",
+  "extractedAt": "2027-01-02T11:34:46.711Z",
+  "buildings": [
+    {
+      "id": "3867910573/bauwerksschutz",
+      "nameId": null,
+      "types": [
+        "TYPE_REPAIR_OFFICE"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Building protection",
+      "workshopId": "3867910573",
+      "modPath": "bauwerksschutz",
+      "footprint": {
+        "boxes": [
+          [
+            -26.4,
+            -24.2,
+            4.6,
+            24.51
+          ],
+          [
+            20.35,
+            -28.6,
+            29.1,
+            -7.4
+          ],
+          [
+            -17,
+            -30.25,
+            19.5,
+            25.25
+          ]
+        ],
+        "height": 19.26
+      }
+    },
+    {
+      "id": "3867910573/hausmeister",
+      "nameId": null,
+      "types": [
+        "TYPE_REPAIR_OFFICE"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Caretakers",
+      "workshopId": "3867910573",
+      "modPath": "hausmeister",
+      "footprint": {
+        "boxes": [
+          [
+            -26.4,
+            -24.2,
+            4.6,
+            24.51
+          ],
+          [
+            20.35,
+            -28.6,
+            29.1,
+            -7.4
+          ],
+          [
+            -17,
+            -30.25,
+            19.5,
+            25.25
+          ]
+        ],
+        "height": 19.26
+      }
+    },
+    {
+      "id": "3867910573/lizenzfertigung",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 40,
+      "professors": 0,
+      "production": {
+        "spezialkomponenten": 0.0125
+      },
+      "consumption": {
+        "ecomponents": 0.001875,
+        "steel": 0.0075,
+        "mcomponents": 0.003125
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {
+        "living": 1.2
+      },
+      "nameStr": "Licensed production of special components",
+      "workshopId": "3867910573",
+      "modPath": "lizenzfertigung",
+      "footprint": {
+        "boxes": [
+          [
+            -34.1,
+            -38.05,
+            34.1,
+            21.75
+          ],
+          [
+            -0.75,
+            38.15,
+            0.75,
+            38.25
+          ]
+        ],
+        "height": 13.45
+      }
+    },
+    {
+      "id": "3867910573/messtechnik",
+      "nameId": null,
+      "types": [
+        "TYPE_REPAIR_OFFICE"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Instrumentation and control",
+      "workshopId": "3867910573",
+      "modPath": "messtechnik",
+      "footprint": {
+        "boxes": [
+          [
+            -26.4,
+            -24.2,
+            4.6,
+            24.51
+          ],
+          [
+            20.35,
+            -28.6,
+            29.1,
+            -7.4
+          ],
+          [
+            -17,
+            -30.25,
+            19.5,
+            25.25
+          ]
+        ],
+        "height": 19.26
+      }
+    },
+    {
+      "id": "3867910573/moebelfabrik",
+      "nameId": null,
+      "types": [
+        "TYPE_FACTORY"
+      ],
+      "workers": 60,
+      "professors": 0,
+      "production": {
+        "moebel": 0.084
+      },
+      "consumption": {
+        "boards": 0.14,
+        "fabric": 0.028
+      },
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {
+        "lighting": 1.25,
+        "living": 1.5
+      },
+      "nameStr": "Furniture factory",
+      "workshopId": "3867910573",
+      "modPath": "moebelfabrik",
+      "footprint": {
+        "boxes": [
+          [
+            -21.91,
+            -25.52,
+            29.43,
+            14.92
+          ],
+          [
+            -38.25,
+            1.68,
+            -21.14,
+            14.92
+          ]
+        ],
+        "height": 22.08
+      }
+    },
+    {
+      "id": "3867910573/moebelhaus",
+      "nameId": null,
+      "types": [
+        "TYPE_SHOP"
+      ],
+      "workers": 10,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 7,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Furniture store",
+      "workshopId": "3867910573",
+      "modPath": "moebelhaus",
+      "footprint": {
+        "boxes": [
+          [
+            -11.35,
+            -11.8,
+            11.5,
+            11.27
+          ]
+        ],
+        "height": 7.63
+      }
+    },
+    {
+      "id": "3867910573/wartungsdienst",
+      "nameId": null,
+      "types": [
+        "TYPE_REPAIR_OFFICE"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Maintenance service",
+      "workshopId": "3867910573",
+      "modPath": "wartungsdienst",
+      "footprint": {
+        "boxes": [
+          [
+            -26.4,
+            -24.2,
+            4.6,
+            24.51
+          ],
+          [
+            20.35,
+            -28.6,
+            29.1,
+            -7.4
+          ],
+          [
+            -17,
+            -30.25,
+            19.5,
+            25.25
+          ]
+        ],
+        "height": 19.26
+      }
+    },
+    {
+      "id": "3867910573/werkzeugdienst",
+      "nameId": null,
+      "types": [
+        "TYPE_REPAIR_OFFICE"
+      ],
+      "workers": 30,
+      "professors": 0,
+      "production": {},
+      "consumption": {},
+      "consumptionPerSecond": {},
+      "livingSpace": 0,
+      "citizenAbleServe": 0,
+      "qualityOfLiving": null,
+      "attractiveScore": null,
+      "storages": {},
+      "constructionResources": {},
+      "electricWorkerFactors": {},
+      "nameStr": "Tool service",
+      "workshopId": "3867910573",
+      "modPath": "werkzeugdienst",
+      "footprint": {
+        "boxes": [
+          [
+            -26.4,
+            -24.2,
+            4.6,
+            24.51
+          ],
+          [
+            20.35,
+            -28.6,
+            29.1,
+            -7.4
+          ],
+          [
+            -17,
+            -30.25,
+            19.5,
+            25.25
+          ]
+        ],
+        "height": 19.26
+      }
+    }
+  ],
+  "vehicles": []
+}
